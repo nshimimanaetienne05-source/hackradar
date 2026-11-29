@@ -1,32 +1,15 @@
 {
-  "updated": "2026-11-28T19:38:42.484Z",
+  "updated": "2026-11-29T06:02:05.815Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (42)",
+    "Unstop": "ok (41)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 1 old)",
     "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "devpost-31826",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Global AI Builder’s Challenge",
-      "url": "https://global-ai-builders-challenge.devpost.com/",
-      "date": "2026-11-28T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Refactor The World",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-31789",
       "type": "hackathon",
@@ -59,22 +42,6 @@
       "tags": [
         "ai",
         "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1831602",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Dry Powder PE Simulation 2026",
-      "url": "https://unstop.com/competitions/dry-powder-pe-simulation-2026-iim-mumbai-1831602",
-      "date": "2026-11-30T16:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Mumbai",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -126,6 +93,22 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-31993",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "IdeaLab Hacks",
+      "url": "https://idealab-hacks.devpost.com/",
+      "date": "2026-11-30T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "IdeaLab",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -197,7 +180,7 @@
       "id": "unstop-1829639",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Novatrix 2026",
+      "name": "NOVATRIX 2026 | Open Innovation Hackathon",
       "url": "https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639",
       "date": "2026-12-02T18:30:00.000Z",
       "location": "Online",
@@ -833,6 +816,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1832178",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "BuildWithBold India 2026 - National Hackathon",
+      "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
+      "date": "2026-12-28T12:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "BuildX",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1828645",
       "type": "hackathon",
       "source": "Unstop",
@@ -882,18 +881,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1830594",
+      "id": "unstop-1829032",
       "type": "competition",
       "source": "Unstop",
-      "name": "Imagica Build: AI Innovation & Product Building Challenge",
-      "url": "https://unstop.com/competitions/imagica-build-ai-innovation-product-building-challenge-httpsbuildimagicacoin-imagica-1830594",
-      "date": "2026-12-31T12:59:00.000Z",
+      "name": "PDH Open Tech & Innovation Challenge 2026",
+      "url": "https://unstop.com/competitions/pdh-tech-ecosystem-chapter-builder-challenge-2026-prayagraj-devhub-1829032",
+      "date": "2026-12-30T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Imagica",
+      "org": "Prayagraj DevHub",
       "tags": [
-        "ai"
+        "web"
       ],
       "rwanda": false
     },
