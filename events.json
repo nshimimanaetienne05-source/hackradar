@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-29T06:02:05.815Z",
+  "updated": "2026-11-29T20:01:09.023Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (41)",
+    "Unstop": "ok (43)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 1 old)",
     "Opportunity Desk": "ok (1)",
-    "Opportunities for Africans": "ok (1)"
+    "Opportunities for Africans": "ok (0)"
   },
   "events": [
     {
@@ -25,23 +25,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32133",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-11-29T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Creators AI ",
-      "tags": [
-        "ai",
-        "fintech"
       ],
       "rwanda": false
     },
@@ -113,18 +96,37 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1832215",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "X-Marketer",
-      "url": "https://unstop.com/competitions/x-marketer-iim-shillong-1832215",
-      "date": "2026-12-01T18:29:25.000Z",
+      "id": "devpost-32133",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Creators AI Winter Challenge",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "date": "2026-11-30T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Indian Institute of Management (IIM), Shillong",
+      "org": "Creators AI ",
       "tags": [
-        "web"
+        "ai",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32222",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
+      "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
+      "date": "2026-11-30T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "AWS SBG COMSATS Sahiwal",
+      "tags": [
+        "ai",
+        "web",
+        "education"
       ],
       "rwanda": false
     },
@@ -161,16 +163,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1832346",
+      "id": "unstop-1834157",
       "type": "competition",
       "source": "Unstop",
-      "name": "Paramarsh",
-      "url": "https://unstop.com/competitions/paramarsh--1832346",
-      "date": "2026-12-02T06:30:00.000Z",
+      "name": "Air to Action",
+      "url": "https://unstop.com/competitions/air-to-action-guru-tegh-bahadur-institute-of-technology-gtbit-new-delhi-1834157",
+      "date": "2026-12-02T12:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Indian Institute of Management (IIM), Raipur",
+      "org": "Guru Tegh Bahadur Institute of Technology (GTBIT), New Delhi",
       "tags": [
         "web"
       ],
@@ -226,16 +228,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1832352",
-      "type": "competition",
+      "id": "unstop-1829467",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "Indian Macro Prediction Challenge",
-      "url": "https://unstop.com/competitions/indian-macro-prediction-challenge-indiastox-1832352",
-      "date": "2026-12-04T19:30:29.000Z",
+      "name": "Infriqa Design. Build. Operate. Challenge",
+      "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+      "date": "2026-12-04T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Indiastox",
+      "org": "Infriqa",
       "tags": [
         "web"
       ],
@@ -327,6 +329,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1834396",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Playground Battle: The Maths Shooter Contest",
+      "url": "https://unstop.com/competitions/playground-battle-the-maths-shooter-contest-mind-race-1834396",
+      "date": "2026-12-06T13:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Mind Race",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1833849",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "OpStakes 2026 - The Operations Management Magazine",
+      "url": "https://unstop.com/competitions/opstakes-2026-the-operations-management-magazine-opsession-trilogy-2026-mdi-1833849",
+      "date": "2026-12-07T12:59:09.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Management Development Institute (MDI), Gurgaon",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31973",
       "type": "hackathon",
       "source": "Devpost",
@@ -389,22 +423,6 @@
       "online": true,
       "prize": "$35,000",
       "org": "reddit",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1829467",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Infriqa Design. Build. Operate. Challenge",
-      "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
-      "date": "2026-12-09T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Infriqa",
       "tags": [
         "web"
       ],
@@ -545,22 +563,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1832649",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Apwa Inter College General Knowledge Quiz 2026",
-      "url": "https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649",
-      "date": "2026-12-11T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "APWA Govt Degree College for Women",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31642",
       "type": "hackathon",
       "source": "Devpost",
@@ -624,6 +626,54 @@
       "online": true,
       "prize": "",
       "org": "NEXORA Navyug",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1833888",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "OfEd Campus Placement Free Mock Test 2026",
+      "url": "https://unstop.com/quiz/ofed-campus-placement-free-mock-test-2026-ofpeople-foundation-1833888",
+      "date": "2026-12-12T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Ofpeople Foundation",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1833848",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "OfEd GATE CS & IT Free Mock Test 2026",
+      "url": "https://unstop.com/quiz/ofed-gate-cs-it-free-mock-test-2026-ofpeople-foundation-1833848",
+      "date": "2026-12-12T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Ofpeople Foundation",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1833681",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "OfEd TNPSC Group 4 Free Mock Test 2026",
+      "url": "https://unstop.com/quiz/ofed-tnpsc-group-4-free-mock-test-2026-ofpeople-foundation-1833681",
+      "date": "2026-12-12T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Ofpeople Foundation",
       "tags": [
         "web"
       ],
@@ -766,6 +816,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1833607",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Beyond The Frame - Reel Making Competition",
+      "url": "https://unstop.com/competitions/beyond-the-frame-reel-making-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1833607",
+      "date": "2026-12-24T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "LNCT Group of Colleges, Bhopal, Madhya Pradesh",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1827866",
       "type": "hackathon",
       "source": "Unstop",
@@ -848,23 +914,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1827472",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Finance Next Hackathon 2026",
-      "url": "https://unstop.com/hackathons/finance-next-hackathon-2026-proton-solutions-1827472",
-      "date": "2026-12-30T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Proton Solutions",
-      "tags": [
-        "web",
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1827967",
       "type": "competition",
       "source": "Unstop",
@@ -877,22 +926,6 @@
       "org": "IAPQB",
       "tags": [
         "ai"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1829032",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "PDH Open Tech & Innovation Challenge 2026",
-      "url": "https://unstop.com/competitions/pdh-tech-ecosystem-chapter-builder-challenge-2026-prayagraj-devhub-1829032",
-      "date": "2026-12-30T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Prayagraj DevHub",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -993,6 +1026,23 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1834166",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Vishleshan: Call for Articles",
+      "url": "https://unstop.com/competitions/vishleshan-call-for-articles-symbiosis-college-of-arts-commerce-scac-pune-1834166",
+      "date": "2027-01-04T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Symbiosis College of Arts & Commerce (SCAC), Pune",
+      "tags": [
+        "health",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1831784",
       "type": "hackathon",
       "source": "Unstop",
@@ -1067,22 +1117,6 @@
       "source": "Opportunity Desk",
       "name": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
       "url": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
-      "date": "2027-01-15T21:59:00.000Z",
-      "location": "",
-      "online": false,
-      "prize": "",
-      "org": "",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "feed-the-harry-frank-guggenheim-african-fellow-awards-2027-2028-for-african-doctoral-",
-      "type": "competition",
-      "source": "Opportunities for Africans",
-      "name": "The Harry Frank Guggenheim African Fellow Awards 2027/2028 for African doctoral candidates (research grants of $10,000)",
-      "url": "https://www.opportunitiesforafricans.com/the-harry-frank-guggenheim-african-fellow-awards-2027-2028/",
       "date": "2027-01-15T21:59:00.000Z",
       "location": "",
       "online": false,
