@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:01:09.023Z",
+  "updated": "2026-11-30T06:43:06.447Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
@@ -10,24 +10,6 @@
     "Opportunities for Africans": "ok (0)"
   },
   "events": [
-    {
-      "id": "devpost-31789",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "STEM2Connect AI Hackathon",
-      "url": "https://stem2connect-online-hackathon.devpost.com/",
-      "date": "2026-11-29T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "STEM2Connect",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-31808",
       "type": "hackathon",
@@ -80,22 +62,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-31993",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "IdeaLab Hacks",
-      "url": "https://idealab-hacks.devpost.com/",
-      "date": "2026-11-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "IdeaLab",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32133",
       "type": "hackathon",
       "source": "Devpost",
@@ -109,6 +75,22 @@
       "tags": [
         "ai",
         "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-31993",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "IdeaLab Hacks",
+      "url": "https://idealab-hacks.devpost.com/",
+      "date": "2026-11-30T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "IdeaLab",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -127,6 +109,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1835031",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "FinSight: Sharpen Your Financial Insight - 12",
+      "url": "https://unstop.com/quiz/finsight-sharpen-your-financial-insight-12-iim-rohtak-1835031",
+      "date": "2026-12-01T18:29:53.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -244,22 +242,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1832354",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Indian Equities Prediction Challenge",
-      "url": "https://unstop.com/competitions/indian-equities-prediction-challenge-indiastox-1832354",
-      "date": "2026-12-04T19:30:33.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indiastox",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31667",
       "type": "hackathon",
       "source": "Devpost",
@@ -272,6 +254,24 @@
       "org": "Kiro",
       "tags": [
         "ai",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-31789",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "STEM2Connect AI Hackathon",
+      "url": "https://stem2connect-online-hackathon.devpost.com/",
+      "date": "2026-12-04T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "STEM2Connect",
+      "tags": [
+        "ai",
+        "web",
         "education"
       ],
       "rwanda": false
@@ -563,6 +563,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1832649",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Apwa Inter College General Knowledge Quiz 2026",
+      "url": "https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649",
+      "date": "2026-12-11T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "APWA Govt Degree College for Women",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31642",
       "type": "hackathon",
       "source": "Devpost",
@@ -626,6 +642,22 @@
       "online": true,
       "prize": "",
       "org": "NEXORA Navyug",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1835137",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Strategy Storm 2027",
+      "url": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137",
+      "date": "2026-12-12T18:29:57.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Guwahati",
       "tags": [
         "web"
       ],
@@ -713,6 +745,24 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1832573",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Synovate: Business Plan Competiton 2026",
+      "url": "https://unstop.com/competitions/synovate-business-plan-competiton-2026-symbiosis-school-of-banking-and-finance-ssbf-maharastra-1832573",
+      "date": "2026-12-14T18:29:25.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Symbiosis School of Banking and Finance (SSBF), Maharastra",
+      "tags": [
+        "health",
+        "fintech",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31083",
       "type": "hackathon",
       "source": "Devpost",
@@ -760,6 +810,22 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1835347",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Mind Race Winter Championship 2026",
+      "url": "https://unstop.com/competitions/mind-race-winter-championship-2026-mind-race-1835347",
+      "date": "2026-12-19T06:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Mind Race",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -1026,6 +1092,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1828018",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Global Equity Investing Competition Season 5",
+      "url": "https://unstop.com/competitions/global-equity-investing-competition-season-5-valuation-master-class-boot-camp-1828018",
+      "date": "2027-01-03T18:38:39.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Valuation Master Class Boot Camp",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1834166",
       "type": "competition",
       "source": "Unstop",
@@ -1142,86 +1224,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1829983",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "YESM - Focalibre (Short Film Making )",
-      "url": "https://unstop.com/competitions/yesm-focalibre-short-film-making-jadavpur-university-kolkata-1829983",
-      "date": "2027-01-22T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Jadavpur University (JU), Kolkata",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1829979",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "YESM - Fiscal Pix ( Photography Competition )",
-      "url": "https://unstop.com/competitions/yesm-fiscal-pix-photography-competition-jadavpur-university-kolkata-1829979",
-      "date": "2027-01-24T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Jadavpur University (JU), Kolkata",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1830018",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "YESM - Artflation (Poster Making Competition)",
-      "url": "https://unstop.com/competitions/yesm-artflation-poster-making-competition-jadavpur-university-kolkata-1830018",
-      "date": "2027-01-25T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Jadavpur University (JU), Kolkata",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1830019",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "YESM - Memesis (Meme Making)",
-      "url": "https://unstop.com/competitions/yesm-memesis-meme-making-jadavpur-university-kolkata-1830019",
-      "date": "2027-01-26T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Jadavpur University (JU), Kolkata",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1829985",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "YESM - Econmotion (Reel Making Competition )",
-      "url": "https://unstop.com/competitions/yesm-econmotion-reel-making-competition-jadavpur-university-kolkata-1829985",
-      "date": "2027-01-26T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Jadavpur University (JU), Kolkata",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
