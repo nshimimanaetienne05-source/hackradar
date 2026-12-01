@@ -1,114 +1,28 @@
 {
-  "updated": "2026-11-30T06:43:06.447Z",
+  "updated": "2026-12-01T01:18:18.389Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (43)",
+    "Unstop": "ok (40)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 1 old)",
     "Opportunity Desk": "ok (1)",
-    "Opportunities for Africans": "ok (0)"
+    "Opportunities for Africans": "ok (1)"
   },
   "events": [
     {
-      "id": "devpost-31808",
+      "id": "unstop-1836060",
       "type": "hackathon",
-      "source": "Devpost",
-      "name": "#BuildHybridAI 2026",
-      "url": "https://firebasehybridaihackathon.devpost.com/",
-      "date": "2026-11-30T23:59:00.000Z",
+      "source": "Unstop",
+      "name": "Java Coding Assessment 01-12-2026",
+      "url": "https://unstop.com/hackathons/java-coding-assessment-01-12-2026-aditya-university-1836060",
+      "date": "2026-12-01T10:30:00.000Z",
       "location": "Online",
       "online": true,
-      "prize": "$30,000",
-      "org": "Google",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-31682",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "CSC Winter Sparkathon",
-      "url": "https://csc-winter-sparkathon.devpost.com/",
-      "date": "2026-11-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$300",
-      "org": "The Webb Schools CSC",
+      "prize": "",
+      "org": "Aditya University",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-31775",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "OBSCURA: Satellite AI Research Challenge",
-      "url": "https://obscura.devpost.com/",
-      "date": "2026-11-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$50",
-      "org": "BTAJI CREW",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32133",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-11-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Creators AI ",
-      "tags": [
-        "ai",
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-31993",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "IdeaLab Hacks",
-      "url": "https://idealab-hacks.devpost.com/",
-      "date": "2026-11-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "IdeaLab",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32222",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
-      "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
-      "date": "2026-11-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "AWS SBG COMSATS Sahiwal",
-      "tags": [
-        "ai",
-        "web",
-        "education"
       ],
       "rwanda": false
     },
@@ -161,22 +75,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1834157",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Air to Action",
-      "url": "https://unstop.com/competitions/air-to-action-guru-tegh-bahadur-institute-of-technology-gtbit-new-delhi-1834157",
-      "date": "2026-12-02T12:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Guru Tegh Bahadur Institute of Technology (GTBIT), New Delhi",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1829639",
       "type": "hackathon",
       "source": "Unstop",
@@ -206,22 +104,6 @@
       "tags": [
         "ai",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1831338",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The Corporate Cipher - An Investigative Corporate Mystery",
-      "url": "https://unstop.com/competitions/the-corporate-cipher-an-investigative-corporate-mystery-kaizen-institute-of-management-accountants-1831338",
-      "date": "2026-12-03T11:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Institute of Management Accountants",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -329,6 +211,71 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1829921",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Dry Run: DSA Challenge",
+      "url": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
+      "date": "2026-12-05T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "ICFAI Business School (IBS), Hyderabad",
+      "tags": [
+        "fintech",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1836280",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Global Stock Market Challenge",
+      "url": "https://unstop.com/competitions/global-stock-market-challenge-global-stock-market-challenge-by-learn-with-leaders-learn-with-leaders-1836280",
+      "date": "2026-12-05T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Learn With Leaders",
+      "tags": [
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1836036",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Agentic AI Weekly Quiz - 2",
+      "url": "https://unstop.com/quiz/agentic-ai-weekly-quiz-2-aspireup-1836036",
+      "date": "2026-12-05T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Aspireup",
+      "tags": [
+        "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1832571",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Kumbh",
+      "url": "https://unstop.com/competitions/kumbh-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832571",
+      "date": "2026-12-06T11:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Jammu",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1834396",
       "type": "competition",
       "source": "Unstop",
@@ -345,16 +292,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1833849",
+      "id": "unstop-1830428",
       "type": "competition",
       "source": "Unstop",
-      "name": "OpStakes 2026 - The Operations Management Magazine",
-      "url": "https://unstop.com/competitions/opstakes-2026-the-operations-management-magazine-opsession-trilogy-2026-mdi-1833849",
-      "date": "2026-12-07T12:59:09.000Z",
+      "name": "Whosthat360 National Talent Hunt for Content Creators",
+      "url": "https://unstop.com/competitions/crp-whosthat360-national-talent-hunt-for-content-creators-whosthat360-1830428",
+      "date": "2026-12-06T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Management Development Institute (MDI), Gurgaon",
+      "org": "Whosthat360",
       "tags": [
         "web"
       ],
@@ -409,6 +356,38 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1836040",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "DataVista",
+      "url": "https://unstop.com/competitions/datavista-dattansh-2027-symbiosis-center-for-information-technology-scit-pune-1836040",
+      "date": "2026-12-08T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Symbiosis Center for Information Technology (SCIT), Pune",
+      "tags": [
+        "health"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1829913",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Humanova",
+      "url": "https://unstop.com/competitions/humanova-competition-dattansh-2027-symbiosis-center-for-information-technology-scit-pune-1829913",
+      "date": "2026-12-08T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Symbiosis Center for Information Technology (SCIT), Pune",
+      "tags": [
+        "health"
       ],
       "rwanda": false
     },
@@ -477,6 +456,22 @@
       "tags": [
         "web",
         "security"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1835891",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "ThinkTank 2026:Tulane University Case Study Competition",
+      "url": "https://unstop.com/competitions/thinktank-2026tulane-university-case-study-competition-gradright-inc-1835891",
+      "date": "2026-12-10T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GradRight Inc.",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -563,18 +558,20 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1832649",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Apwa Inter College General Knowledge Quiz 2026",
-      "url": "https://unstop.com/quiz/apwa-inter-college-general-knowledge-quiz-2026-apwa-govt-degree-college-for-women-1832649",
-      "date": "2026-12-11T18:30:00.000Z",
+      "id": "devpost-32024",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Relate by Neo4j Hackathon",
+      "url": "https://relate.devpost.com/",
+      "date": "2026-12-11T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "APWA Govt Degree College for Women",
+      "org": "Neo4j",
       "tags": [
-        "web"
+        "ai",
+        "web",
+        "education"
       ],
       "rwanda": false
     },
@@ -597,41 +594,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32024",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Relate by Neo4j Hackathon",
-      "url": "https://relate.devpost.com/",
-      "date": "2026-12-11T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Neo4j",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1829921",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Dry Run: DSA Challenge",
-      "url": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
-      "date": "2026-12-12T16:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "ICFAI Business School (IBS), Hyderabad",
-      "tags": [
-        "fintech",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1817824",
       "type": "hackathon",
       "source": "Unstop",
@@ -642,22 +604,6 @@
       "online": true,
       "prize": "",
       "org": "NEXORA Navyug",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1835137",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Strategy Storm 2027",
-      "url": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137",
-      "date": "2026-12-12T18:29:57.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology (IIT), Guwahati",
       "tags": [
         "web"
       ],
@@ -680,32 +626,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1833848",
-      "type": "competition",
+      "id": "unstop-1836017",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "OfEd GATE CS & IT Free Mock Test 2026",
-      "url": "https://unstop.com/quiz/ofed-gate-cs-it-free-mock-test-2026-ofpeople-foundation-1833848",
-      "date": "2026-12-12T18:30:00.000Z",
+      "name": "Ghanex End-Of-Year Buildathon 2026",
+      "url": "https://unstop.com/hackathons/ghanex-end-of-year-buildathon-2026-ghanextech-1836017",
+      "date": "2026-12-13T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Ofpeople Foundation",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1833681",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "OfEd TNPSC Group 4 Free Mock Test 2026",
-      "url": "https://unstop.com/quiz/ofed-tnpsc-group-4-free-mock-test-2026-ofpeople-foundation-1833681",
-      "date": "2026-12-12T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Ofpeople Foundation",
+      "org": "Ghanextech",
       "tags": [
         "web"
       ],
@@ -797,6 +727,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1835137",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Strategy Storm 2027",
+      "url": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137",
+      "date": "2026-12-17T18:29:57.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Guwahati",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31480",
       "type": "hackathon",
       "source": "Devpost",
@@ -824,6 +770,22 @@
       "online": true,
       "prize": "",
       "org": "Mind Race",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32261",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "STEM For Tomorrow",
+      "url": "https://stem-for-tomorrow.devpost.com/",
+      "date": "2026-12-19T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GlobalInnovationLeague",
       "tags": [
         "web"
       ],
@@ -898,18 +860,19 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1827866",
+      "id": "devpost-32017",
       "type": "hackathon",
-      "source": "Unstop",
-      "name": "CodePulse 48 - National Hackathon",
-      "url": "https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866",
-      "date": "2026-12-25T00:36:26.000Z",
+      "source": "Devpost",
+      "name": "Inceptrix 3.0",
+      "url": "https://inceptrix-hackathon.devpost.com/",
+      "date": "2026-12-24T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "WeCodeCoders",
+      "org": "Tech Council - Jain Univeristy",
       "tags": [
-        "web"
+        "web",
+        "education"
       ],
       "rwanda": false
     },
@@ -976,22 +939,6 @@
       "org": "InteractUp",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1827967",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "AI Output Check Quiz: Find What the AI Got Wrong",
-      "url": "https://unstop.com/quiz/ai-output-check-quiz-find-what-the-ai-got-wrong-iapqb-1827967",
-      "date": "2026-12-30T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "IAPQB",
-      "tags": [
-        "ai"
       ],
       "rwanda": false
     },
@@ -1240,6 +1187,22 @@
       "org": "Cyber HX",
       "tags": [
         "security"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "feed-the-merck-group-innovation-cup-2027-for-postgraduate-students-worldwide-25-000-p",
+      "type": "competition",
+      "source": "Opportunities for Africans",
+      "name": "The Merck Group Innovation Cup 2027 for postgraduate students Worldwide (€25,000 prize and fully funded trip to Darmstadt, Germany)",
+      "url": "https://www.opportunitiesforafricans.com/merck-group-innovation-cup-2027-for-postgraduate-studentts/",
+      "date": "2027-01-31T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
+        "education"
       ],
       "rwanda": false
     },
