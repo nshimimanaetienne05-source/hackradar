@@ -1,32 +1,15 @@
 {
-  "updated": "2026-12-05T06:28:49.200Z",
+  "updated": "2026-12-05T19:58:21.276Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (27)",
+    "Unstop": "ok (31)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "devpost-32133",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-12-05T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Creators AI ",
-      "tags": [
-        "ai",
-        "fintech"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1843257",
       "type": "competition",
@@ -59,6 +42,23 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32133",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Creators AI Winter Challenge",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "date": "2026-12-06T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Creators AI ",
+      "tags": [
+        "ai",
+        "fintech"
       ],
       "rwanda": false
     },
@@ -127,6 +127,22 @@
       "org": "reddit",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1844789",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "AI Daily Quiz Challenge 2026",
+      "url": "https://unstop.com/quiz/ai-daily-quiz-challenge-2026-quiznex-1844789",
+      "date": "2026-12-09T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "QuizNex",
+      "tags": [
+        "ai"
       ],
       "rwanda": false
     },
@@ -200,22 +216,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1844092",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "OpsQuest - Articleship Competition",
-      "url": "https://unstop.com/competitions/opsquest-articleship-competition--1844092",
-      "date": "2026-12-10T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Raipur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31994",
       "type": "hackathon",
       "source": "Devpost",
@@ -260,6 +260,38 @@
       "online": true,
       "prize": "",
       "org": "HackathonForEveryone",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1844856",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Indian Equities Prediction Challenge",
+      "url": "https://unstop.com/competitions/indian-equities-prediction-challenge-indiastox-1844856",
+      "date": "2026-12-11T19:30:22.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indiastox",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1844876",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Indian Macro Prediction Challenge",
+      "url": "https://unstop.com/competitions/indian-macro-prediction-challenge-indiastox-1844876",
+      "date": "2026-12-11T19:30:38.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indiastox",
       "tags": [
         "web"
       ],
@@ -334,6 +366,23 @@
       "rwanda": false
     },
     {
+      "id": "devpost-31297",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "BUILD 4 ALL",
+      "url": "https://build4all.devpost.com/",
+      "date": "2026-12-12T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "CS4ALL",
+      "tags": [
+        "ai",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32072",
       "type": "hackathon",
       "source": "Devpost",
@@ -382,19 +431,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1836876",
-      "type": "hackathon",
+      "id": "unstop-1843748",
+      "type": "competition",
       "source": "Unstop",
-      "name": "Odisha Energy Innovation Challenge & Hackathon 2027",
-      "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+      "name": "The 5-Minute Mystery Hunt: National Logic & Puzzle Quiz",
+      "url": "https://unstop.com/quiz/the-5-minute-mystery-hunt-national-logic-puzzle-quiz-ambedkar-delhi-skill-and-entrepreneurship-university-dseu-shak-1843748",
       "date": "2026-12-15T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "PanIIT Alumni India",
+      "org": "Ambedkar Delhi Skill and Entrepreneurship University (DSEU), Shakarpur Campus- I, Delhi",
       "tags": [
-        "web",
-        "climate"
+        "fintech"
       ],
       "rwanda": false
     },
@@ -483,6 +531,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1844873",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Mind Your Business – The Young Innovators Challenge",
+      "url": "https://unstop.com/quiz/mind-your-business-the-young-innovators-challenge-project-elevate-1844873",
+      "date": "2026-12-18T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Project Elevate",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31480",
       "type": "hackathon",
       "source": "Devpost",
@@ -495,22 +559,6 @@
       "org": "HETIC",
       "tags": [
         "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32265",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Innovate for Impact",
-      "url": "https://innovate-for-impact-32265.devpost.com/",
-      "date": "2026-12-18T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
         "education"
       ],
       "rwanda": false
@@ -633,6 +681,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1839490",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "The Great Debate: Delimitation and The Future of Political Representation",
+      "url": "https://unstop.com/competitions/the-great-debate-delimitation-and-the-future-of-political-representation-interactup-1839490",
+      "date": "2026-12-23T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "InteractUp",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1845083",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Codestroam challenge",
+      "url": "https://unstop.com/competitions/codestroam-challenge-panimalar-institute-of-technology-pit-chennai-1845083",
+      "date": "2026-12-24T04:52:40.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Panimalar Institute Of Technology (PIT), Chennai",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32093",
       "type": "hackathon",
       "source": "Devpost",
@@ -699,22 +779,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1838869",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Clone Hackathon",
-      "url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
-      "date": "2026-12-29T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "haX baby",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -811,24 +875,6 @@
       "org": "Binnovative",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1839499",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Winter Data Science Hackathon",
-      "url": "https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499",
-      "date": "2027-01-03T06:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Gradient Learnings",
-      "tags": [
-        "data",
-        "web",
-        "education"
       ],
       "rwanda": false
     },
@@ -936,6 +982,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1845013",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "CodeOfDuty Hackathon",
+      "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+      "date": "2027-01-25T23:00:28.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "WeCodeCoders",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31893",
       "type": "hackathon",
       "source": "Devpost",
@@ -964,6 +1026,22 @@
       "online": false,
       "prize": "",
       "org": "",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1844080",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Beyond Limits 2027",
+      "url": "https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080",
+      "date": "2027-01-31T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Beunwrapd",
       "tags": [
         "web"
       ],
