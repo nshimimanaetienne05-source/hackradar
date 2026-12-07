@@ -1,51 +1,15 @@
 {
-  "updated": "2026-12-06T19:57:59.032Z",
+  "updated": "2026-12-07T06:43:43.330Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (31)",
+    "Unstop": "ok (32)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "devpost-32009",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-      "url": "https://ai-for-medicine.devpost.com/",
-      "date": "2026-12-06T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Open Health AI Collective",
-      "tags": [
-        "health",
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32133",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-12-06T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Creators AI ",
-      "tags": [
-        "ai",
-        "fintech"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1786652",
       "type": "hackathon",
@@ -93,6 +57,23 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32133",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Creators AI Winter Challenge",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "date": "2026-12-07T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Creators AI ",
+      "tags": [
+        "ai",
+        "fintech"
       ],
       "rwanda": false
     },
@@ -397,24 +378,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1840412",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
-      "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
-      "date": "2026-12-15T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Ofpeople Foundation",
-      "tags": [
-        "ai",
-        "data",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31083",
       "type": "hackathon",
       "source": "Devpost",
@@ -614,6 +577,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1845083",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Codestroam challenge",
+      "url": "https://unstop.com/competitions/codestroam-challenge-panimalar-institute-of-technology-pit-chennai-1845083",
+      "date": "2026-12-24T04:52:40.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Panimalar Institute Of Technology (PIT), Chennai",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32093",
       "type": "hackathon",
       "source": "Devpost",
@@ -682,6 +661,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1845343",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "The National Marketing Case Competition",
+      "url": "https://unstop.com/competitions/national-marketing-case-competition-indian-institute-of-management-iim-kozhikode-kochi-campus-1845343",
+      "date": "2026-12-26T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31787",
       "type": "hackathon",
       "source": "Devpost",
@@ -700,6 +695,22 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32335",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "NeuroQuest - Exploring the Science of the Mind",
+      "url": "https://neuro-quest.devpost.com/",
+      "date": "2026-12-26T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GlobalInnovationLeague",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32285",
       "type": "hackathon",
       "source": "Devpost",
@@ -712,6 +723,22 @@
       "org": "GlobalInnovationLeague",
       "tags": [
         "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32282",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "UrbanForge: Engineering Tomorrow's Cities",
+      "url": "https://urbanforge.devpost.com/",
+      "date": "2026-12-28T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GlobalInnovationLeague",
+      "tags": [
+        "education"
       ],
       "rwanda": false
     },
@@ -758,38 +785,6 @@
       "online": true,
       "prize": "",
       "org": "Rungta College Of Engineering & Technology",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1845329",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "CloudQuest - Chandigarh University (Quiz)",
-      "url": "https://unstop.com/quiz/cloudquest-chandigarh-university-quiz-chandigarh-university-cu-ajitgarh-punjab-1845329",
-      "date": "2026-12-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Chandigarh University (CU), Ajitgarh, Punjab",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1845328",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Cloud Quest - Central University of Karnataka (Quiz)",
-      "url": "https://unstop.com/quiz/cloud-quest-central-university-of-karnataka-quiz-central-university-of-karnataka-1845328",
-      "date": "2026-12-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Central University of Karnataka",
       "tags": [
         "web"
       ],
@@ -1159,6 +1154,22 @@
       "org": "Teens in AI",
       "tags": [
         "ai",
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1839978",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "CODEX  Buildathon 2026",
+      "url": "https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978",
+      "date": "2027-11-30T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "XEROX",
+      "tags": [
         "web"
       ],
       "rwanda": false
