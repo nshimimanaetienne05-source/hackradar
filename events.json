@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-12T05:19:39.136Z",
+  "updated": "2026-12-12T21:43:10.334Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (19)",
+    "Unstop": "ok (29)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
@@ -61,6 +61,25 @@
       "rwanda": false
     },
     {
+      "id": "devpost-31552",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "UGREEN Hackathon 2026 on AI NAS",
+      "url": "https://ugreenhackathon.devpost.com/",
+      "date": "2026-12-13T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$46,000",
+      "org": "UGREEN",
+      "tags": [
+        "ai",
+        "web",
+        "climate",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32072",
       "type": "hackathon",
       "source": "Devpost",
@@ -77,32 +96,34 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1856496",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "URJA – Understanding, Responsibility, Judgement and Action",
-      "url": "https://unstop.com/competitions/urja-understanding-responsibility-judgement-and-action-guru-tegh-bahadur-institute-of-technology-gtbit-new--1856496",
-      "date": "2026-12-14T12:30:00.000Z",
+      "id": "devpost-32378",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Global AI and Robotics Hackathon 2026",
+      "url": "https://aimlhacktathon2026.devpost.com/",
+      "date": "2026-12-13T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Guru Tegh Bahadur Institute of Technology (GTBIT), New Delhi",
+      "org": "IEEE RAS Studendent Branch at COMSAT ATD",
       "tags": [
-        "web"
+        "ai",
+        "web",
+        "education"
       ],
       "rwanda": false
     },
     {
-      "id": "unstop-1856424",
-      "type": "competition",
+      "id": "unstop-1848590",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "Free Mood Indigo 2026 Passes Giveaway | IIT Bombay 🎟️",
-      "url": "https://unstop.com/competitions/free-mood-indigo-2026-passes-giveaway-iit-bombay-chandigarh-university-cu-ajitgarh-punjab-1856424",
-      "date": "2026-12-14T18:30:00.000Z",
+      "name": "Zero To One - Product Management Hackathon",
+      "url": "https://unstop.com/competitions/zero-to-one-product-management-hackathon-iim-mumbai-1848590",
+      "date": "2026-12-15T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Chandigarh University (CU), Ajitgarh, Punjab",
+      "org": "Indian Institute of Management (IIM), Mumbai",
       "tags": [
         "web"
       ],
@@ -143,25 +164,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-31552",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "UGREEN Hackathon 2026 on AI NAS",
-      "url": "https://ugreenhackathon.devpost.com/",
-      "date": "2026-12-16T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$46,000",
-      "org": "UGREEN",
-      "tags": [
-        "ai",
-        "web",
-        "climate",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31960",
       "type": "hackathon",
       "source": "Devpost",
@@ -175,23 +177,6 @@
       "tags": [
         "ai",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1851398",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
-      "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398",
-      "date": "2026-12-18T11:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "klymb AI",
-      "tags": [
-        "ai",
-        "web"
       ],
       "rwanda": false
     },
@@ -216,7 +201,7 @@
       "id": "unstop-1847407",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Sherlock'D : A Detective-Themed CTF",
+      "name": "Sherlock'D : A Detective-Themed CTF Challenge",
       "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
       "date": "2026-12-18T18:29:00.000Z",
       "location": "Online",
@@ -225,6 +210,22 @@
       "org": "R.V. College of Engineering (RVCE), Bangalore",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1856535",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Poonji Vidhya Mock Stock Challenge 2026 - For School Students",
+      "url": "https://unstop.com/competitions/poonji-vidhya-finance-challenge-2026-for-class-12-students-poonji-vidya-technologies-private-limited-1856535",
+      "date": "2026-12-18T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Poonji Vidya Technologies Private Limited",
+      "tags": [
+        "education"
       ],
       "rwanda": false
     },
@@ -297,6 +298,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1857702",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "BrandStorm - Prelims(Haryana)",
+      "url": "https://unstop.com/competitions/brandstorm-prelimsharyana-hires27-iit-roorkee-1857702",
+      "date": "2026-12-19T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Roorkee",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32261",
       "type": "hackathon",
       "source": "Devpost",
@@ -344,22 +361,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32218",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Global Perceive Drawing Challenge",
-      "url": "https://perceive-drawing-challenge.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$50",
-      "org": "Perceive",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -530,6 +531,70 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1855192",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Arthat 6.0 - Case Study Competition",
+      "url": "https://unstop.com/competitions/arthat-60-case-study-competition-iim-kashipur-1855192",
+      "date": "2026-12-25T18:29:54.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Kashipur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1859127",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Baloon National Hackathon 2.0",
+      "url": "https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127",
+      "date": "2026-12-25T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Baloon",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1858558",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "CFA Level 1 Fixed Income Live Mock Test",
+      "url": "https://unstop.com/quiz/cfa-level-1-fixed-income-live-mock-test-poonji-vidya-technologies-private-limited-1858558",
+      "date": "2026-12-25T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Poonji Vidya Technologies Private Limited",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1858548",
+      "type": "competition",
+      "source": "Unstop",
+      "name": ".Net Assessment Portal 2026",
+      "url": "https://unstop.com/quiz/net-assessment-portal-2026-ramco-institute-of-technology-rit-tamil-nadu-1858548",
+      "date": "2026-12-25T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Ramco Institute of Technology (RIT), Tamil Nadu",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31972",
       "type": "hackathon",
       "source": "Devpost",
@@ -544,6 +609,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1849929",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Operacle 8.0",
+      "url": "https://unstop.com/competitions/operacle-80-iim-kashipur-1849929",
+      "date": "2026-12-26T06:29:22.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Kashipur",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -647,6 +728,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1856637",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "First Orbit — Build using Kepler",
+      "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
+      "date": "2026-12-29T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "AI Charge labs",
+      "tags": [
+        "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1858882",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Call for Articles: 'Beyond The Screen'",
+      "url": "https://unstop.com/competitions/call-for-articles-beyond-the-screen-iim-rohtak-1858882",
+      "date": "2026-12-29T18:29:20.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32228",
       "type": "hackathon",
       "source": "Devpost",
@@ -660,6 +773,22 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1857835",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Web & Coding Basics",
+      "url": "https://unstop.com/quiz/web-coding-basics-nimblux-1857835",
+      "date": "2026-12-30T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "NIMBLUX",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -847,6 +976,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1856255",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Earn Your First Income Challenge Wave 02",
+      "url": "https://unstop.com/competitions/earn-your-first-income-challenge-wave-02-polygnan-foundation-1856255",
+      "date": "2027-01-19T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Polygnan Foundation",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
