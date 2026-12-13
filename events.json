@@ -1,84 +1,15 @@
 {
-  "updated": "2026-12-12T21:43:10.334Z",
+  "updated": "2026-12-13T12:02:13.205Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (29)",
+    "Unstop": "ok (34)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (0)"
   },
   "events": [
-    {
-      "id": "devpost-31297",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "BUILD 4 ALL",
-      "url": "https://build4all.devpost.com/",
-      "date": "2026-12-12T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "CS4ALL",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32133",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-12-12T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Creators AI ",
-      "tags": [
-        "ai",
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-12T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-31552",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "UGREEN Hackathon 2026 on AI NAS",
-      "url": "https://ugreenhackathon.devpost.com/",
-      "date": "2026-12-13T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$46,000",
-      "org": "UGREEN",
-      "tags": [
-        "ai",
-        "web",
-        "climate",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-32072",
       "type": "hackathon",
@@ -96,16 +27,16 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32378",
+      "id": "devpost-32272",
       "type": "hackathon",
       "source": "Devpost",
-      "name": "Global AI and Robotics Hackathon 2026",
-      "url": "https://aimlhacktathon2026.devpost.com/",
+      "name": "AI Sprouts Winter Hackathon",
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
       "date": "2026-12-13T23:59:00.000Z",
       "location": "Online",
       "online": true,
-      "prize": "",
-      "org": "IEEE RAS Studendent Branch at COMSAT ATD",
+      "prize": "$100",
+      "org": "AI Sprouts",
       "tags": [
         "ai",
         "web",
@@ -181,23 +112,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1856385",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "AWS AI Challenge 2026 | Learn AI, Take Quizzes & Win Exciting Prizes",
-      "url": "https://unstop.com/quiz/aws-ai-challenge-2026-learn-ai-take-quizzes-win-exciting-prizes-gautam-buddha-university-gbu-greater-noida-1856385",
-      "date": "2026-12-18T12:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Gautam Buddha University (GBU), Greater Noida",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1847407",
       "type": "hackathon",
       "source": "Unstop",
@@ -226,6 +140,22 @@
       "org": "Poonji Vidya Technologies Private Limited",
       "tags": [
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1859720",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Indian Equities Prediction Challenge",
+      "url": "https://unstop.com/competitions/indian-equities-prediction-challenge-indiastox-1859720",
+      "date": "2026-12-18T19:30:28.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indiastox",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -361,6 +291,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32218",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Global Perceive Drawing Challenge",
+      "url": "https://perceive-drawing-challenge.devpost.com/",
+      "date": "2026-12-20T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$50",
+      "org": "Perceive",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -510,23 +456,6 @@
       "tags": [
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1852831",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "AI AGENT HACKATHON 2026",
-      "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
-      "date": "2026-12-25T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Cosmicraft Labs",
-      "tags": [
-        "ai",
-        "web"
       ],
       "rwanda": false
     },
@@ -845,6 +774,56 @@
       "rwanda": false
     },
     {
+      "id": "devpost-31734",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+      "url": "https://305codefestdec2026.devpost.com/",
+      "date": "2026-12-31T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "COLORSTACKatFIU",
+      "tags": [
+        "web",
+        "education",
+        "security"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32267",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Global Open source competition (Elite Coders Winter of Code)",
+      "url": "https://ecwoc.devpost.com/",
+      "date": "2026-12-31T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "elite coders",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1859609",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "ASIA Hackathon",
+      "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+      "date": "2027-01-02T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "DevHarbour",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31108",
       "type": "hackathon",
       "source": "Devpost",
@@ -980,6 +959,23 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1856898",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
+      "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
+      "date": "2027-01-19T11:58:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "HiDevs",
+      "tags": [
+        "ai",
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1856255",
       "type": "competition",
       "source": "Unstop",
@@ -1032,18 +1028,36 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1853268",
+      "id": "unstop-1859718",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "AARAMBH -The HR Hackathon",
-      "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268",
-      "date": "2027-01-30T18:30:00.000Z",
+      "name": "Hack On-Line",
+      "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
+      "date": "2027-01-30T07:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Mishuk Labs",
+      "org": "Hack On-Line",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-31924",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "HACKRISE'26",
+      "url": "https://hackrise-26.devpost.com/",
+      "date": "2027-01-31T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "₹ 1,000",
+      "org": "Mulearn MBCCET ",
+      "tags": [
+        "ai",
+        "web",
+        "education"
       ],
       "rwanda": false
     },
@@ -1078,6 +1092,54 @@
       "org": "BranchOut!",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1860597",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Operations - Chain Compass: Operations & SCM Challenge",
+      "url": "https://unstop.com/competitions/operations-chain-compass-operations-scm-challenge-loyola-institute-of-business-administration-liba-chennai-1860597",
+      "date": "2027-02-12T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1860381",
+      "type": "pitch",
+      "source": "Unstop",
+      "name": "Nova: The Resurrection Pitch — North Star: REVIVE",
+      "url": "https://unstop.com/competitions/nova-the-resurrection-pitch-north-star-revive-loyola-institute-of-business-administration-liba-chennai-1860381",
+      "date": "2027-02-12T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1860271",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Rewrite Reality",
+      "url": "https://unstop.com/competitions/rewrite-reality-loyola-institute-of-business-administration-liba-chennai-1860271",
+      "date": "2027-02-12T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "tags": [
+        "fintech"
       ],
       "rwanda": false
     },
