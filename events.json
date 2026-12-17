@@ -1,47 +1,15 @@
 {
-  "updated": "2026-12-16T23:49:20.352Z",
+  "updated": "2026-12-17T04:56:21.183Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (33)",
+    "Unstop": "ok (30)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (0)",
     "Opportunities for Africans": "ok (0)"
   },
   "events": [
-    {
-      "id": "devpost-32339",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Meltdown Hacks",
-      "url": "https://meltdown-hacks.devpost.com/",
-      "date": "2026-12-16T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Markham Hackers",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1866404",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Code Craft",
-      "url": "https://unstop.com/hackathons/code-craft-anurag-university-1866404",
-      "date": "2026-12-17T02:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Anurag University",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1845918",
       "type": "hackathon",
@@ -53,22 +21,6 @@
       "online": true,
       "prize": "",
       "org": "Indian Institute of Technology (IIT), Hyderabad",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1867890",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "SuperKreatives Buildathon",
-      "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
-      "date": "2026-12-17T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "superkreatives",
       "tags": [
         "web"
       ],
@@ -108,16 +60,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1860632",
+      "id": "unstop-1867655",
       "type": "competition",
       "source": "Unstop",
-      "name": "Tech Titans - ProdExpo 6.0",
-      "url": "https://unstop.com/quiz/tech-titans-prodexpo-60-prodexpo-60-iim-calcutta-1860632",
-      "date": "2026-12-18T12:30:00.000Z",
+      "name": "FinSight: Sharpen Your Financial Insight - 14",
+      "url": "https://unstop.com/quiz/finsight-sharpen-your-financial-insight-14-iim-rohtak-1867655",
+      "date": "2026-12-18T18:29:35.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Indian Institute of Management (IIM), Calcutta",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "web"
       ],
@@ -208,6 +160,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1867890",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "SuperKreatives Buildathon",
+      "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
+      "date": "2026-12-20T04:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "superkreatives",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1867646",
       "type": "hackathon",
       "source": "Unstop",
@@ -224,16 +192,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1867692",
-      "type": "competition",
+      "id": "unstop-1866438",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "CODE-A-NOVA Competitive Aptitude Quiz Competition 2026",
-      "url": "https://unstop.com/quiz/code-a-nova-competitive-aptitude-quiz-competition-2026-code-a-nova-1867692",
-      "date": "2026-12-20T18:30:00.000Z",
+      "name": "The CodeSolstice",
+      "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
+      "date": "2026-12-20T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Code-A-Nova",
+      "org": "Netaji Subhas University of Technology (NSUT), Delhi",
       "tags": [
         "web"
       ],
@@ -972,6 +940,23 @@
       "org": "Twilio",
       "tags": [
         "ai",
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32141",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "unihacks",
+      "url": "https://unihacks-youth.devpost.com/",
+      "date": "2027-01-25T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "VidOpt LLC",
+      "tags": [
         "web",
         "education"
       ],
