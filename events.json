@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T21:51:36.118Z",
+  "updated": "2026-12-18T04:19:01.690Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (36)",
+    "Unstop": "ok (37)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (0)",
@@ -39,23 +39,6 @@
       "org": "HETIC",
       "tags": [
         "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32057",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Ryze Hacks 2026",
-      "url": "https://ryzehacks.devpost.com/",
-      "date": "2026-12-18T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "ryze",
-      "tags": [
-        "web",
         "education"
       ],
       "rwanda": false
@@ -139,6 +122,23 @@
       "prize": "",
       "org": "ACM Student Chapter, XIM University",
       "tags": [
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32057",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Ryze Hacks 2026",
+      "url": "https://ryzehacks.devpost.com/",
+      "date": "2026-12-19T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "ryze",
+      "tags": [
+        "web",
         "education"
       ],
       "rwanda": false
@@ -698,6 +698,22 @@
       "online": true,
       "prize": "",
       "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1871071",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Day 5 Quiz – The Indo-Pacific Chessboard",
+      "url": "https://unstop.com/quiz/day-5-quiz-the-indo-pacific-chessboard-iim-rohtak-1871071",
+      "date": "2026-12-31T18:30:56.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "web"
       ],
