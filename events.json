@@ -1,31 +1,15 @@
 {
-  "updated": "2026-12-18T12:07:58.202Z",
+  "updated": "2026-12-18T21:40:56.542Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (41)",
+    "Unstop": "ok (36)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
-    "Opportunity Desk": "ok (2)",
+    "Opportunity Desk": "failed: The operation was aborted due to timeout (kept 2 old)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "unstop-1870336",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "CONSUMER INTELLIGENCE LEAGUE - Retail Analytics",
-      "url": "https://unstop.com/quiz/consumer-intelligence-league-retail-analytics-iim-rohtak-1870336",
-      "date": "2026-12-18T14:30:46.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "data"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-31480",
       "type": "hackathon",
@@ -160,22 +144,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1870818",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Competitive Aptitude Quiz Competition 2026",
-      "url": "https://unstop.com/quiz/competitive-aptitude-quiz-competition-2026-code-a-nova-1870818",
-      "date": "2026-12-20T04:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Code-A-Nova",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1871384",
       "type": "competition",
       "source": "Unstop",
@@ -192,22 +160,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1870558",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Start Thinking in Policy Challenge (STIP-C) | December 2026",
-      "url": "https://unstop.com/competitions/start-thinking-in-policy-challenge-stip-c-december-2026-india-house-1870558",
-      "date": "2026-12-20T17:59:52.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "India house",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1867646",
       "type": "hackathon",
       "source": "Unstop",
@@ -218,22 +170,6 @@
       "online": true,
       "prize": "",
       "org": "Cosmino",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1845929",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Pulse Quest",
-      "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
-      "date": "2026-12-20T21:11:27.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology (IIT), Hyderabad",
       "tags": [
         "web"
       ],
@@ -291,6 +227,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1873292",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Nexus: TechVerse",
+      "url": "https://unstop.com/quiz/nexus-techverse-vit-vellore-1873292",
+      "date": "2026-12-21T03:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Vellore Institute of Technology (VIT), Vellore",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-30789",
       "type": "hackathon",
       "source": "Devpost",
@@ -305,6 +257,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1873299",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Nexus: BizVerse",
+      "url": "https://unstop.com/quiz/nexus-bizverse-vellore-institute-of-technology-vit-vellore-1873299",
+      "date": "2026-12-22T03:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Vellore Institute of Technology (VIT), Vellore",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -338,6 +306,38 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1873301",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Nexus: EcoVerse",
+      "url": "https://unstop.com/quiz/nexus-ecoverse-vit-vellore-1873301",
+      "date": "2026-12-23T03:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Vellore Institute of Technology (VIT), Vellore",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1872300",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Cyberspark 2026 – Innovation & Project Presentation",
+      "url": "https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300",
+      "date": "2026-12-23T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Sri Venkateswara College of Engineering",
+      "tags": [
+        "security"
       ],
       "rwanda": false
     },
@@ -392,6 +392,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1870928",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "JoyStix Winter Game Jam",
+      "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+      "date": "2026-12-25T19:05:29.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31972",
       "type": "hackathon",
       "source": "Devpost",
@@ -406,39 +422,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1868053",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Coding in Christmas",
-      "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
-      "date": "2026-12-26T06:30:32.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Unstop Igniters Club SRM AP",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1867330",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Agentic AI Hackathon",
-      "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
-      "date": "2026-12-26T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Product Space",
-      "tags": [
-        "ai",
-        "web"
       ],
       "rwanda": false
     },
@@ -542,22 +525,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1870999",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Design Odyssey",
-      "url": "https://unstop.com/competitions/design-odyssey-e-summit27-indian-institute-of-technology-iit-patna-1870999",
-      "date": "2026-12-27T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology (IIT), Patna",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1867451",
       "type": "hackathon",
       "source": "Unstop",
@@ -570,22 +537,6 @@
       "org": "Product Space",
       "tags": [
         "ai",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1870500",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The Trailblazers 2027",
-      "url": "https://unstop.com/competitions/the-trailblazers-2027-national-youth-day-youthisthan-foundation-1870500",
-      "date": "2026-12-27T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Youthisthan Foundation",
-      "tags": [
         "web"
       ],
       "rwanda": false
@@ -623,6 +574,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1872460",
+      "type": "pitch",
+      "source": "Unstop",
+      "name": "Vision & Anthem 2027: Design Your Year, Make Your Beat & 60s Pitch",
+      "url": "https://unstop.com/competitions/vision-anthem-2027-design-your-year-make-your-beat-60s-pitch-ambedkar-delhi-skill-and-entrepreneurship-univ-1872460",
+      "date": "2026-12-28T13:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Ambedkar Delhi Skill and Entrepreneurship University (DSEU), Shakarpur Campus- I, Delhi",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1869836",
       "type": "hackathon",
       "source": "Unstop",
@@ -651,22 +618,6 @@
       "org": "GlobalInnovationLeague",
       "tags": [
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1867112",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
-      "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
-      "date": "2026-12-29T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -704,22 +655,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1870727",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Riko Labs & Research Quiz -1",
-      "url": "https://unstop.com/quiz/riko-labs-research-quiz-1-riko-labs-and-research-private-limited-1870727",
-      "date": "2026-12-30T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Riko Labs and Research  Private Limited",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1871733",
       "type": "competition",
       "source": "Unstop",
@@ -736,16 +671,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1869843",
+      "id": "unstop-1872331",
       "type": "competition",
       "source": "Unstop",
-      "name": "NextGen Tech Quiz 2026",
-      "url": "https://unstop.com/quiz/nextgen-tech-quiz-2026-inspire-leap-pvt-ltd-1869843",
-      "date": "2026-12-31T07:00:26.000Z",
+      "name": "CloudQuest - Guru nanak university hyderabad",
+      "url": "https://unstop.com/quiz/cloudquest-guru-nanak-university-hyderabad-guru-nanak-university-secunderabad-telangana-1872331",
+      "date": "2026-12-31T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Inspire Leap Pvt Ltd",
+      "org": "Guru Nanak University, Secunderabad, Telangana",
       "tags": [
         "web"
       ],
@@ -781,22 +716,6 @@
       "tags": [
         "health",
         "ai"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1871071",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Day 5 Quiz – The Indo-Pacific Chessboard",
-      "url": "https://unstop.com/quiz/day-5-quiz-the-indo-pacific-chessboard-iim-rohtak-1871071",
-      "date": "2026-12-31T18:30:56.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -871,6 +790,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1871073",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Inner Circle Hack '26",
+      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+      "date": "2027-01-01T18:15:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Jaypee Institute of Information Technology (JIIT), Noida",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1843561",
       "type": "competition",
       "source": "Unstop",
@@ -903,18 +838,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1845849",
+      "id": "unstop-1870723",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Enigma CTF",
-      "url": "https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderabad-1845849",
-      "date": "2027-01-03T18:29:09.000Z",
+      "name": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+      "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
+      "date": "2027-01-03T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Indian Institute of Technology (IIT), Hyderabad",
+      "org": "WEFARO",
       "tags": [
-        "web"
+        "ai"
       ],
       "rwanda": false
     },
@@ -947,24 +882,6 @@
       "org": "Code-A-Nova",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32343",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "AI in Finance: Investing & Financial Decisions",
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "date": "2027-01-10T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Open Health AI Collective",
-      "tags": [
-        "ai",
-        "fintech",
-        "education"
       ],
       "rwanda": false
     },
@@ -1031,6 +948,22 @@
       "online": true,
       "prize": "",
       "org": "JustCode",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1872634",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Open Source Quiz",
+      "url": "https://unstop.com/quiz/open-source-quiz-jb-institute-of-engineering-and-technology-1872634",
+      "date": "2027-01-14T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "JB Institute of Engineering and Technology",
       "tags": [
         "web"
       ],
@@ -1274,22 +1207,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1870807",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Finance -Equity Research Challenge",
-      "url": "https://unstop.com/competitions/finance-equity-research-challenge-loyola-institute-of-business-administration-liba-chennai-1870807",
-      "date": "2027-02-12T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Loyola Institute of Business Administration (LIBA), Chennai",
-      "tags": [
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31905",
       "type": "hackathon",
       "source": "Devpost",
@@ -1319,6 +1236,24 @@
       "org": "",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32197",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Nebius AI Builder Hackathon",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "date": "2027-03-11T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$50,000",
+      "org": "nebius",
+      "tags": [
+        "ai",
+        "web",
+        "education"
       ],
       "rwanda": false
     }
