@@ -1,64 +1,15 @@
 {
-  "updated": "2026-12-19T04:13:40.539Z",
+  "updated": "2026-12-19T11:36:40.867Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (36)",
+    "Unstop": "ok (37)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (2)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "unstop-1861107",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "ShipFast",
-      "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
-      "date": "2026-12-19T11:00:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "ACM Student Chapter, XIM University",
-      "tags": [
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32057",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Ryze Hacks 2026",
-      "url": "https://ryzehacks.devpost.com/",
-      "date": "2026-12-19T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "ryze",
-      "tags": [
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32261",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "STEM For Tomorrow",
-      "url": "https://stem-for-tomorrow.devpost.com/",
-      "date": "2026-12-19T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$100",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1867890",
       "type": "hackathon",
@@ -70,22 +21,6 @@
       "online": true,
       "prize": "",
       "org": "superkreatives",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1871384",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Lights , Camera , Action: Quiz 2: Stand Out or Sit Down",
-      "url": "https://unstop.com/quiz/lights-camera-action-quiz-2-stand-out-or-sit-down-iim-rohtak-1871384",
-      "date": "2026-12-20T14:25:50.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "web"
       ],
@@ -125,6 +60,39 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32261",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "STEM For Tomorrow",
+      "url": "https://stem-for-tomorrow.devpost.com/",
+      "date": "2026-12-20T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$100",
+      "org": "GlobalInnovationLeague",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32133",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Creators AI Winter Challenge",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "date": "2026-12-20T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Creators AI ",
+      "tags": [
+        "ai",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32161",
       "type": "hackathon",
       "source": "Devpost",
@@ -157,6 +125,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2026-12-20T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Hackspire AI",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -243,6 +227,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1872300",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Cyberspark 2026 – Innovation & Project Presentation",
+      "url": "https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300",
+      "date": "2026-12-22T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Sri Venkateswara College of Engineering",
+      "tags": [
+        "security"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31572",
       "type": "hackathon",
       "source": "Devpost",
@@ -276,32 +276,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1872300",
+      "id": "unstop-1873894",
       "type": "competition",
       "source": "Unstop",
-      "name": "Cyberspark 2026 – Innovation & Project Presentation",
-      "url": "https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300",
-      "date": "2026-12-23T18:29:00.000Z",
+      "name": "Coding Contest",
+      "url": "https://unstop.com/quiz/coding-contest-centurion-university-of-technology-and-management-cutm-odisha-1873894",
+      "date": "2026-12-24T18:31:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Sri Venkateswara College of Engineering",
-      "tags": [
-        "security"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1871738",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Markopolis - 14th Edition",
-      "url": "https://unstop.com/competitions/markopolis-14th-edition-narsee-monjee-institute-of-management-studies-nmims-bengaluru-1871738",
-      "date": "2026-12-24T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Narsee Monjee Institute of Management Studies (NMIMS), Bengaluru",
+      "org": "Centurion University of Technology and Management (CUTM), Odisha",
       "tags": [
         "web"
       ],
@@ -342,16 +326,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1870928",
-      "type": "hackathon",
+      "id": "unstop-1873216",
+      "type": "competition",
       "source": "Unstop",
-      "name": "JoyStix Winter Game Jam",
-      "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-      "date": "2026-12-25T19:05:29.000Z",
+      "name": "Executive Desk 2027",
+      "url": "https://unstop.com/competitions/executive-desk-2027-indian-institute-of-technology-iit-patna-1873216",
+      "date": "2026-12-25T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Delhi Technological University (DTU), New Delhi",
+      "org": "Indian Institute of Technology (IIT), Patna",
       "tags": [
         "web"
       ],
@@ -372,6 +356,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1868053",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Coding in Christmas",
+      "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
+      "date": "2026-12-26T06:30:32.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Unstop Igniters Club SRM AP",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -459,38 +459,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32372",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Smart Infrastructure",
-      "url": "https://smart-infrastructure.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1867352",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "AI Product Buildathon",
-      "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352",
-      "date": "2026-12-27T06:29:41.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Product Space",
-      "tags": [
-        "ai"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1867451",
       "type": "hackathon",
       "source": "Unstop",
@@ -520,24 +488,6 @@
       "org": "GlobalInnovationLeague",
       "tags": [
         "ai"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32274",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "NeuroAI Hackathon",
-      "url": "https://neuroai-hackathon.devpost.com/",
-      "date": "2026-12-27T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$50",
-      "org": "NeuroAI Initiative",
-      "tags": [
-        "ai",
-        "web",
-        "education"
       ],
       "rwanda": false
     },
@@ -623,32 +573,32 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1871382",
-      "type": "competition",
+      "id": "unstop-1873615",
+      "type": "pitch",
       "source": "Unstop",
-      "name": "NATIONAL BIO-INNOVATION CHALLENGE 2026",
-      "url": "https://unstop.com/competitions/national-bio-innovation-challenge-2026-fakir-mohan-university-balasore-odisha-1871382",
-      "date": "2026-12-30T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Fakir Mohan University, Balasore, Odisha",
-      "tags": [
-        "health"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1871733",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "BRICK & BOLD | Design Surma's First Retail Store",
-      "url": "https://unstop.com/competitions/brick-bold-design-surmas-first-retail-store-surma-1871733",
+      "name": "National Level Startup Ecosystem Challenge 2026 (Online)",
+      "url": "https://unstop.com/competitions/national-level-startup-ecosystem-challenge-2026-online-interactup-1873615",
       "date": "2026-12-30T18:31:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Surma",
+      "org": "InteractUp",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1870928",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "JoyStix DTU Winter 2026 Game Jam",
+      "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+      "date": "2026-12-30T19:05:29.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
       "tags": [
         "web"
       ],
@@ -683,23 +633,6 @@
       "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1871553",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Tao Labs Case Competition",
-      "url": "https://unstop.com/competitions/tao-labs-case-competition-symbiosis-artificial-intelligence-institute-1871553",
-      "date": "2026-12-31T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Symbiosis Artificial Intelligence Institute",
-      "tags": [
-        "health",
-        "ai"
       ],
       "rwanda": false
     },
@@ -790,18 +723,98 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1843561",
+      "id": "unstop-1874216",
       "type": "competition",
       "source": "Unstop",
-      "name": "Cyber Security Quiz 2027",
-      "url": "https://unstop.com/quiz/cyber-security-quiz-2027-team-null-origin-1843561",
-      "date": "2027-01-01T23:30:00.000Z",
+      "name": "Decode’27: The Analytics Case Challenge",
+      "url": "https://unstop.com/competitions/decode27-the-analytics-case-challenge-infusion-2027-iim-rohtak-1874216",
+      "date": "2027-01-01T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Team Null Origin",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
-        "security"
+        "data"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874212",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "ProdStrat: Product Management Case Competition – Wazir",
+      "url": "https://unstop.com/competitions/prodstrat-product-management-case-competition-wazir-infusion-2027-iim-rohtak-1874212",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874209",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Marketing Ace – Marque",
+      "url": "https://unstop.com/competitions/marketing-ace-marque-infusion-2027-iim-rohtak-1874209",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874211",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Peak Load: Operations When Demand Outruns Supply – OpsCentrix",
+      "url": "https://unstop.com/competitions/peak-load-operations-when-demand-outruns-supply-opscentrix-infusion-2027-iim-rohtak-1874211",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874208",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Blue Ocean Business Model Case Competition",
+      "url": "https://unstop.com/competitions/blue-ocean-business-model-case-competition-e-cell-infusion-2027-iim-rohtak-1874208",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1873649",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Tier 2/ Tier 3 College Transformation Project at National Level",
+      "url": "https://unstop.com/competitions/tier-2-tier-3-college-transformation-project-at-national-level-interactup-1873649",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "InteractUp",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -838,18 +851,36 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1841678",
-      "type": "pitch",
+      "id": "unstop-1874026",
+      "type": "competition",
       "source": "Unstop",
-      "name": "Propel Pitchfest27",
-      "url": "https://unstop.com/competitions/crp-propel-pitchfest27-bml-munjal-university-bmu-gurgaon-1841678",
-      "date": "2027-01-07T18:29:00.000Z",
+      "name": "Strategy Sprint-Off 4.0",
+      "url": "https://unstop.com/competitions/strategy-sprint-off-40-stratvision-2027-mdi-1874026",
+      "date": "2027-01-04T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "BML Munjal University (BMU), Gurgaon",
+      "org": "Management Development Institute (MDI), Gurgaon",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32062",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "date": "2027-01-06T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "CodeTheCure",
+      "tags": [
+        "health",
+        "web",
+        "education"
       ],
       "rwanda": false
     },
@@ -1221,6 +1252,22 @@
       "org": "Teens in AI",
       "tags": [
         "ai",
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1873616",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "LinkedIn Launchpad: Build Your Professional Brand (Online Competition)",
+      "url": "https://unstop.com/competitions/linkedin-launchpad-build-your-professional-brand-online-competition-interactup-1873616",
+      "date": "2027-02-19T20:14:25.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "InteractUp",
+      "tags": [
         "web"
       ],
       "rwanda": false
