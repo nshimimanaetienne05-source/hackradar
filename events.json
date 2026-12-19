@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T11:36:40.867Z",
+  "updated": "2026-12-19T16:38:10.851Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (37)",
+    "Unstop": "ok (39)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (2)",
@@ -37,6 +37,22 @@
       "online": true,
       "prize": "",
       "org": "Cosmino",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1845929",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Pulse Quest",
+      "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+      "date": "2026-12-20T21:11:27.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Hyderabad",
       "tags": [
         "web"
       ],
@@ -227,22 +243,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1872300",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Cyberspark 2026 – Innovation & Project Presentation",
-      "url": "https://unstop.com/competitions/cyberspark-2026-innovation-project-presentation-sri-venkateswara-college-of-engineering-1872300",
-      "date": "2026-12-22T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Sri Venkateswara College of Engineering",
-      "tags": [
-        "security"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31572",
       "type": "hackathon",
       "source": "Devpost",
@@ -270,6 +270,22 @@
       "online": true,
       "prize": "",
       "org": "Vellore Institute of Technology (VIT), Vellore",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874325",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "DSA CHALLENGE 2026",
+      "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
+      "date": "2026-12-23T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Sri Venkateswara College of Engineering",
       "tags": [
         "web"
       ],
@@ -326,22 +342,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1873216",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Executive Desk 2027",
-      "url": "https://unstop.com/competitions/executive-desk-2027-indian-institute-of-technology-iit-patna-1873216",
-      "date": "2026-12-25T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology (IIT), Patna",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31972",
       "type": "hackathon",
       "source": "Devpost",
@@ -356,22 +356,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1868053",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Coding in Christmas",
-      "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
-      "date": "2026-12-26T06:30:32.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Unstop Igniters Club SRM AP",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -556,6 +540,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1873216",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Executive Desk 2027",
+      "url": "https://unstop.com/competitions/executive-desk-2027-indian-institute-of-technology-iit-patna-1873216",
+      "date": "2026-12-29T04:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Patna",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32228",
       "type": "hackathon",
       "source": "Devpost",
@@ -599,22 +599,6 @@
       "online": true,
       "prize": "",
       "org": "Delhi Technological University (DTU), New Delhi",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1872331",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "CloudQuest - Guru nanak university hyderabad",
-      "url": "https://unstop.com/quiz/cloudquest-guru-nanak-university-hyderabad-guru-nanak-university-secunderabad-telangana-1872331",
-      "date": "2026-12-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Guru Nanak University, Secunderabad, Telangana",
       "tags": [
         "web"
       ],
@@ -717,6 +701,38 @@
       "online": true,
       "prize": "",
       "org": "Jaypee Institute of Information Technology (JIIT), Noida",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874014",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Hindi Voice Recording Project (AI Training)",
+      "url": "https://unstop.com/competitions/hindi-voice-recording-project-ai-training-iit-delhi-1874014",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Delhi",
+      "tags": [
+        "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874204",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "EcoNova Case Competition 2027",
+      "url": "https://unstop.com/competitions/econova-case-competition-2027-infusion-2027-iim-rohtak-1874204",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "web"
       ],
@@ -901,20 +917,18 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32343",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "AI in Finance: Investing & Financial Decisions",
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "date": "2027-01-10T23:59:00.000Z",
+      "id": "unstop-1863331",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "The AI Quiz",
+      "url": "https://unstop.com/quiz/the-ai-quiz-devengers-1863331",
+      "date": "2027-01-10T13:16:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Open Health AI Collective",
+      "org": "Devengers",
       "tags": [
-        "ai",
-        "fintech",
-        "education"
+        "ai"
       ],
       "rwanda": false
     },
@@ -1098,6 +1112,23 @@
       "org": "Syntax Hacks Team",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-30455",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Cosmo Hacks 2026",
+      "url": "https://cosmohacks.devpost.com/",
+      "date": "2027-01-18T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$705",
+      "org": "Cosmo Hacks",
+      "tags": [
+        "web",
+        "education"
       ],
       "rwanda": false
     },
