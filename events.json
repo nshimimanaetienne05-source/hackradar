@@ -1,83 +1,15 @@
 {
-  "updated": "2026-12-18T21:40:56.542Z",
+  "updated": "2026-12-19T04:13:40.539Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
     "Unstop": "ok (36)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
-    "Opportunity Desk": "failed: The operation was aborted due to timeout (kept 2 old)",
+    "Opportunity Desk": "ok (2)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "devpost-31480",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "AI Agents for Founders Challenge — HETIC 2026",
-      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-      "date": "2026-12-18T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "€1,000",
-      "org": "HETIC",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32133",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-12-18T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Creators AI ",
-      "tags": [
-        "ai",
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32318",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Hack4Service: AcessHack",
-      "url": "https://hack4service-neurohack.devpost.com/",
-      "date": "2026-12-18T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$35",
-      "org": "Hack4Service",
-      "tags": [
-        "health",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-18T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1861107",
       "type": "hackathon",
@@ -203,6 +135,24 @@
       "online": true,
       "prize": "$2,930",
       "org": "Hackstead",
+      "tags": [
+        "ai",
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32132",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "OVO Hack 48",
+      "url": "https://ovo-hack-48.devpost.com/",
+      "date": "2026-12-20T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Ovo Talent",
       "tags": [
         "ai",
         "web",
@@ -509,6 +459,22 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32372",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Smart Infrastructure",
+      "url": "https://smart-infrastructure.devpost.com/",
+      "date": "2026-12-26T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GlobalInnovationLeague",
+      "tags": [
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1867352",
       "type": "hackathon",
       "source": "Unstop",
@@ -554,6 +520,24 @@
       "org": "GlobalInnovationLeague",
       "tags": [
         "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32274",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "NeuroAI Hackathon",
+      "url": "https://neuroai-hackathon.devpost.com/",
+      "date": "2026-12-27T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$50",
+      "org": "NeuroAI Initiative",
+      "tags": [
+        "ai",
+        "web",
+        "education"
       ],
       "rwanda": false
     },
@@ -882,6 +866,24 @@
       "org": "Code-A-Nova",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32343",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "AI in Finance: Investing & Financial Decisions",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "date": "2027-01-10T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Open Health AI Collective",
+      "tags": [
+        "ai",
+        "fintech",
+        "education"
       ],
       "rwanda": false
     },
