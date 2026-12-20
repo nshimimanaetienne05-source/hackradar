@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-20T11:44:27.582Z",
+  "updated": "2026-12-20T16:57:15.593Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (37)",
+    "Unstop": "ok (30)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (2)",
@@ -27,6 +27,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1845929",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Pulse Quest",
+      "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+      "date": "2026-12-20T21:11:27.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Hyderabad",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31795",
       "type": "hackathon",
       "source": "Devpost",
@@ -40,23 +56,6 @@
       "tags": [
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32133",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Creators AI ",
-      "tags": [
-        "ai",
-        "fintech"
       ],
       "rwanda": false
     },
@@ -79,40 +78,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32132",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "OVO Hack 48",
-      "url": "https://ovo-hack-48.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Ovo Talent",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-30789",
       "type": "hackathon",
       "source": "Devpost",
@@ -131,16 +96,33 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1873299",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Nexus: BizVerse",
-      "url": "https://unstop.com/quiz/nexus-bizverse-vellore-institute-of-technology-vit-vellore-1873299",
-      "date": "2026-12-22T03:30:00.000Z",
+      "id": "devpost-32133",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Creators AI Winter Challenge",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "date": "2026-12-21T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Vellore Institute of Technology (VIT), Vellore",
+      "org": "Creators AI ",
+      "tags": [
+        "ai",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2026-12-21T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Hackspire AI",
       "tags": [
         "web"
       ],
@@ -190,22 +172,6 @@
       "online": true,
       "prize": "",
       "org": "Sri Venkateswara College of Engineering",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1873894",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Coding Contest",
-      "url": "https://unstop.com/quiz/coding-contest-centurion-university-of-technology-and-management-cutm-odisha-1873894",
-      "date": "2026-12-24T18:31:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Centurion University of Technology and Management (CUTM), Odisha",
       "tags": [
         "web"
       ],
@@ -397,23 +363,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1867451",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Agentic Product Hackathon",
-      "url": "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451",
-      "date": "2026-12-27T18:29:25.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Product Space",
-      "tags": [
-        "ai",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32285",
       "type": "hackathon",
       "source": "Devpost",
@@ -426,6 +375,24 @@
       "org": "GlobalInnovationLeague",
       "tags": [
         "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32274",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "NeuroAI Hackathon",
+      "url": "https://neuroai-hackathon.devpost.com/",
+      "date": "2026-12-27T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$50",
+      "org": "NeuroAI Initiative",
+      "tags": [
+        "ai",
+        "web",
+        "education"
       ],
       "rwanda": false
     },
@@ -693,22 +660,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1874211",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Peak Load: Operations When Demand Outruns Supply – OpsCentrix",
-      "url": "https://unstop.com/competitions/peak-load-operations-when-demand-outruns-supply-opscentrix-infusion-2027-iim-rohtak-1874211",
-      "date": "2027-01-01T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1874208",
       "type": "competition",
       "source": "Unstop",
@@ -725,18 +676,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1873649",
+      "id": "unstop-1876155",
       "type": "competition",
       "source": "Unstop",
-      "name": "Tier 2/ Tier 3 College Transformation Project at National Level",
-      "url": "https://unstop.com/competitions/tier-2-tier-3-college-transformation-project-at-national-level-interactup-1873649",
-      "date": "2027-01-01T18:30:00.000Z",
+      "name": "National Mathematics Day – Math Mania 2026",
+      "url": "https://unstop.com/quiz/national-mathematics-day-math-mania-2026-iste-student-chapter-1876155",
+      "date": "2027-01-02T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "InteractUp",
+      "org": "ISTE Student chapter",
       "tags": [
-        "web"
+        "education"
       ],
       "rwanda": false
     },
@@ -769,6 +720,22 @@
       "org": "WEFARO",
       "tags": [
         "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1876112",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Skillumni Medical Coding Assesment",
+      "url": "https://unstop.com/quiz/skillumni-medical-coding-assesment-skillumni-1876112",
+      "date": "2027-01-03T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Skillumni",
+      "tags": [
+        "health"
       ],
       "rwanda": false
     },
@@ -819,22 +786,6 @@
       "org": "Code-A-Nova",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1863331",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The AI Quiz",
-      "url": "https://unstop.com/quiz/the-ai-quiz-devengers-1863331",
-      "date": "2027-01-10T13:16:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Devengers",
-      "tags": [
-        "ai"
       ],
       "rwanda": false
     },
@@ -956,22 +907,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1868247",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "HackBeyondBorders Hackathon",
-      "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
-      "date": "2027-01-16T18:30:28.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "WeCodeCoders",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -1207,22 +1142,6 @@
       "org": "Teens in AI",
       "tags": [
         "ai",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1873616",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "LinkedIn Launchpad: Build Your Professional Brand (Online Competition)",
-      "url": "https://unstop.com/competitions/linkedin-launchpad-build-your-professional-brand-online-competition-interactup-1873616",
-      "date": "2027-02-19T20:14:25.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "InteractUp",
-      "tags": [
         "web"
       ],
       "rwanda": false
