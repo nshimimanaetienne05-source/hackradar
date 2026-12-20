@@ -1,31 +1,15 @@
 {
-  "updated": "2026-12-20T16:57:15.593Z",
+  "updated": "2026-12-20T21:11:46.012Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (30)",
+    "Unstop": "ok (27)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (2)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "unstop-1867646",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Cosmothon Junior",
-      "url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
-      "date": "2026-12-20T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Cosmino",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1845929",
       "type": "hackathon",
@@ -129,6 +113,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1876652",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Nexus BizVerse",
+      "url": "https://unstop.com/quiz/nexus-bizverse-vit-vellore-1876652",
+      "date": "2026-12-22T03:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Vellore Institute of Technology (VIT), Vellore",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1872132",
       "type": "hackathon",
       "source": "Unstop",
@@ -172,6 +172,22 @@
       "online": true,
       "prize": "",
       "org": "Sri Venkateswara College of Engineering",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1876399",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Lights, Camera, Action : Quiz 3 : Star Struck Sales",
+      "url": "https://unstop.com/quiz/lights-camera-action-quiz-3-star-struck-sales-iim-rohtak-1876399",
+      "date": "2026-12-23T18:29:14.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "web"
       ],
@@ -363,6 +379,24 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32319",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "ForgeHacks December 2026",
+      "url": "https://forgehacks-december-2026.devpost.com/",
+      "date": "2026-12-27T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$30,901",
+      "org": "ForgeHacks",
+      "tags": [
+        "ai",
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32285",
       "type": "hackathon",
       "source": "Devpost",
@@ -379,19 +413,19 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32274",
+      "id": "devpost-32284",
       "type": "hackathon",
       "source": "Devpost",
-      "name": "NeuroAI Hackathon",
-      "url": "https://neuroai-hackathon.devpost.com/",
+      "name": "Global FinTech Innovation Challenge 2026",
+      "url": "https://global-fintech-2026.devpost.com/",
       "date": "2026-12-27T23:59:00.000Z",
       "location": "Online",
       "online": true,
-      "prize": "$50",
-      "org": "NeuroAI Initiative",
+      "prize": "",
+      "org": "GlobalInnovationLeague",
       "tags": [
         "ai",
-        "web",
+        "fintech",
         "education"
       ],
       "rwanda": false
@@ -458,38 +492,6 @@
       "tags": [
         "ai",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1874479",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Quizarc's 2026 Wrapped Quiz",
-      "url": "https://unstop.com/quiz/quizarcs-2026-wrapped-quizarc-1874479",
-      "date": "2026-12-30T14:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Quizarc",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1874225",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "FinFUSION - The Finance Challenge | GLIM Chennai x IIT Madras",
-      "url": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225",
-      "date": "2026-12-30T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Great Lakes Institute of Management (GLIM), Chennai",
-      "tags": [
-        "fintech"
       ],
       "rwanda": false
     },
@@ -608,22 +610,6 @@
       "org": "Indian Institute of Technology (IIT), Delhi",
       "tags": [
         "ai"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1874204",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "EcoNova Case Competition 2027",
-      "url": "https://unstop.com/competitions/econova-case-competition-2027-infusion-2027-iim-rohtak-1874204",
-      "date": "2027-01-01T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -790,24 +776,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32343",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "AI in Finance: Investing & Financial Decisions",
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "date": "2027-01-10T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Open Health AI Collective",
-      "tags": [
-        "ai",
-        "fintech",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1868952",
       "type": "hackathon",
       "source": "Unstop",
@@ -907,6 +875,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1868247",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "HackBeyondBorders Hackathon",
+      "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
+      "date": "2027-01-16T18:30:28.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "WeCodeCoders",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
