@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-20T03:57:00.287Z",
+  "updated": "2026-12-20T11:44:27.582Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (40)",
+    "Unstop": "ok (37)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (2)",
@@ -27,24 +27,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-31789",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "STEM2Connect AI Hackathon",
-      "url": "https://stem2connect-online-hackathon.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "STEM2Connect",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31795",
       "type": "hackathon",
       "source": "Devpost",
@@ -58,22 +40,6 @@
       "tags": [
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32261",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "STEM For Tomorrow",
-      "url": "https://stem-for-tomorrow.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$100",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -147,38 +113,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32218",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Global Perceive Drawing Challenge",
-      "url": "https://perceive-drawing-challenge.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$50",
-      "org": "Perceive",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1874217",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "FinSight: Sharpen Your Financial Insight - 15",
-      "url": "https://unstop.com/quiz/finsight-sharpen-your-financial-insight-15-iim-rohtak-1874217",
-      "date": "2026-12-21T18:29:28.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-30789",
       "type": "hackathon",
       "source": "Devpost",
@@ -193,6 +127,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1873299",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Nexus: BizVerse",
+      "url": "https://unstop.com/quiz/nexus-bizverse-vellore-institute-of-technology-vit-vellore-1873299",
+      "date": "2026-12-22T03:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Vellore Institute of Technology (VIT), Vellore",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -415,6 +365,38 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32218",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Global Perceive Drawing Challenge",
+      "url": "https://perceive-drawing-challenge.devpost.com/",
+      "date": "2026-12-26T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$50",
+      "org": "Perceive",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32369",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Computational Science Challenge",
+      "url": "https://computational-science.devpost.com/",
+      "date": "2026-12-26T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GlobalInnovationLeague",
+      "tags": [
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1867451",
       "type": "hackathon",
       "source": "Unstop",
@@ -539,22 +521,6 @@
       "online": true,
       "prize": "",
       "org": "Great Lakes Institute of Management (GLIM), Chennai",
-      "tags": [
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1873615",
-      "type": "pitch",
-      "source": "Unstop",
-      "name": "National Level Startup Ecosystem Challenge 2026 (Online)",
-      "url": "https://unstop.com/competitions/national-level-startup-ecosystem-challenge-2026-online-interactup-1873615",
-      "date": "2026-12-30T18:31:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "InteractUp",
       "tags": [
         "fintech"
       ],
@@ -775,22 +741,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1874216",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Decode’27: The Analytics Case Challenge",
-      "url": "https://unstop.com/competitions/decode27-the-analytics-case-challenge-infusion-2027-iim-rohtak-1874216",
-      "date": "2027-01-01T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "data"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31108",
       "type": "hackathon",
       "source": "Devpost",
@@ -819,22 +769,6 @@
       "org": "WEFARO",
       "tags": [
         "ai"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1874026",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Strategy Sprint-Off 4.0",
-      "url": "https://unstop.com/competitions/strategy-sprint-off-40-stratvision-2027-mdi-1874026",
-      "date": "2027-01-04T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Management Development Institute (MDI), Gurgaon",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -901,6 +835,24 @@
       "org": "Devengers",
       "tags": [
         "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32343",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "AI in Finance: Investing & Financial Decisions",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "date": "2027-01-10T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Open Health AI Collective",
+      "tags": [
+        "ai",
+        "fintech",
+        "education"
       ],
       "rwanda": false
     },
@@ -1008,22 +960,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1869009",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "HackForTomorrow Hackathon",
-      "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
-      "date": "2027-01-16T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "JustCode",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1868247",
       "type": "hackathon",
       "source": "Unstop",
@@ -1034,22 +970,6 @@
       "online": true,
       "prize": "",
       "org": "WeCodeCoders",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1870113",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "BuildWithPrompts Hackathon",
-      "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113",
-      "date": "2027-01-17T04:30:39.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "BuildX",
       "tags": [
         "web"
       ],
@@ -1119,6 +1039,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874736",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "HackWithUs India 2026 – National Hackathon",
+      "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
+      "date": "2027-01-21T06:31:08.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "WeCodeCoders",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
