@@ -1,66 +1,15 @@
 {
-  "updated": "2026-12-20T21:11:46.012Z",
+  "updated": "2026-12-21T04:25:41.206Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (27)",
+    "Unstop": "ok (24)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (2)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "unstop-1845929",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Pulse Quest",
-      "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
-      "date": "2026-12-20T21:11:27.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology (IIT), Hyderabad",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-31795",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "AccessED Hacks",
-      "url": "https://accessed-hacks.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$225",
-      "org": "AccessEDnpo",
-      "tags": [
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32161",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Hackstead: Winterfest",
-      "url": "https://hackstead.devpost.com/",
-      "date": "2026-12-20T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$2,930",
-      "org": "Hackstead",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-30789",
       "type": "hackathon",
@@ -431,6 +380,24 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32274",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "NeuroAI Hackathon",
+      "url": "https://neuroai-hackathon.devpost.com/",
+      "date": "2026-12-27T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$50",
+      "org": "NeuroAI Initiative",
+      "tags": [
+        "ai",
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1870094",
       "type": "hackathon",
       "source": "Unstop",
@@ -630,38 +597,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1874209",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Marketing Ace – Marque",
-      "url": "https://unstop.com/competitions/marketing-ace-marque-infusion-2027-iim-rohtak-1874209",
-      "date": "2027-01-01T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1874208",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Blue Ocean Business Model Case Competition",
-      "url": "https://unstop.com/competitions/blue-ocean-business-model-case-competition-e-cell-infusion-2027-iim-rohtak-1874208",
-      "date": "2027-01-01T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1876155",
       "type": "competition",
       "source": "Unstop",
@@ -772,6 +707,24 @@
       "org": "Code-A-Nova",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32343",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "AI in Finance: Investing & Financial Decisions",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "date": "2027-01-10T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Open Health AI Collective",
+      "tags": [
+        "ai",
+        "fintech",
+        "education"
       ],
       "rwanda": false
     },
