@@ -1,31 +1,15 @@
 {
-  "updated": "2026-12-22T00:08:59.185Z",
+  "updated": "2026-12-22T13:37:56.219Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (28)",
+    "Unstop": "ok (37)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (0)",
-    "Opportunities for Africans": "failed: The operation was aborted due to timeout (kept 1 old)"
+    "Opportunities for Africans": "ok (3)"
   },
   "events": [
-    {
-      "id": "unstop-1867646",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Cosmothon Junior",
-      "url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
-      "date": "2026-12-22T06:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Cosmino",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1880128",
       "type": "hackathon",
@@ -93,34 +77,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1874325",
-      "type": "hackathon",
+      "id": "unstop-1881633",
+      "type": "competition",
       "source": "Unstop",
-      "name": "DSA CHALLENGE 2026",
-      "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
+      "name": "Prompt Challenge: Ideation Challenge",
+      "url": "https://unstop.com/competitions/prompt-challenge-ideation-challenge-thinknest-1881633",
       "date": "2026-12-23T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Sri Venkateswara College of Engineering",
+      "org": "Thinknest",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1874207",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "YSecCyber Beginner CTF — 20 Challenges, One Night",
-      "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
-      "date": "2026-12-24T12:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "YSecCyber Institute",
-      "tags": [
-        "security"
       ],
       "rwanda": false
     },
@@ -159,6 +127,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1875005",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Data-Tales",
+      "url": "https://unstop.com/competitions/data-tales-detox-1875005",
+      "date": "2026-12-25T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "DETOX",
+      "tags": [
+        "data"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874777",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Beat the Market Odds: The Weekly Forecasting Challenge",
+      "url": "https://unstop.com/competitions/beat-the-market-odds-the-weekly-forecasting-challenge-indiastox-1874777",
+      "date": "2026-12-25T18:33:25.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indiastox",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31972",
       "type": "hackathon",
       "source": "Devpost",
@@ -177,32 +177,33 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1827598",
-      "type": "pitch",
+      "id": "unstop-1881048",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "Campus Ambassador",
-      "url": "https://unstop.com/competitions/campus-ambassador-our-startup-freelancer-1827598",
-      "date": "2026-12-26T14:54:05.000Z",
+      "name": "Winter Data analytics Hackathon",
+      "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
+      "date": "2026-12-26T18:31:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Our Startup Freelancer",
+      "org": "Product Space",
       "tags": [
-        "fintech"
+        "data",
+        "web"
       ],
       "rwanda": false
     },
     {
-      "id": "unstop-1875106",
-      "type": "competition",
+      "id": "unstop-1880853",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "LogicLeap:2026-",
-      "url": "https://unstop.com/quiz/logicleap2026-dtu-new-delhi-1875106",
-      "date": "2026-12-26T20:18:56.000Z",
+      "name": "DREAMSPARK 2026 –  Open Innovation Hackathon",
+      "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
+      "date": "2026-12-26T18:31:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Delhi Technological University (DTU), New Delhi",
+      "org": "InfoTechiezz",
       "tags": [
         "web"
       ],
@@ -238,7 +239,9 @@
       "prize": "",
       "org": "GlobalInnovationLeague",
       "tags": [
-        "web"
+        "health",
+        "ai",
+        "education"
       ],
       "rwanda": false
     },
@@ -254,6 +257,7 @@
       "prize": "",
       "org": "GlobalInnovationLeague",
       "tags": [
+        "health",
         "education"
       ],
       "rwanda": false
@@ -303,23 +307,8 @@
       "prize": "",
       "org": "GlobalInnovationLeague",
       "tags": [
+        "ai",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32370",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Future Materials",
-      "url": "https://future-materials.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -370,7 +359,8 @@
       "prize": "",
       "org": "GlobalInnovationLeague",
       "tags": [
-        "ai"
+        "ai",
+        "education"
       ],
       "rwanda": false
     },
@@ -411,18 +401,20 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1869836",
+      "id": "devpost-32395",
       "type": "hackathon",
-      "source": "Unstop",
-      "name": "BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge",
-      "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836",
-      "date": "2026-12-28T18:30:00.000Z",
+      "source": "Devpost",
+      "name": "checkpoint x lineage — unfinished business",
+      "url": "https://checkpoint-x-lineage.devpost.com/",
+      "date": "2026-12-27T23:59:00.000Z",
       "location": "Online",
       "online": true,
-      "prize": "",
-      "org": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
+      "prize": "$25,563",
+      "org": "Checkpoint",
       "tags": [
-        "health"
+        "ai",
+        "fintech",
+        "education"
       ],
       "rwanda": false
     },
@@ -438,6 +430,7 @@
       "prize": "",
       "org": "GlobalInnovationLeague",
       "tags": [
+        "ai",
         "education"
       ],
       "rwanda": false
@@ -460,22 +453,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1867332",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "IT Challenge 2026 – Advanced Technical Quiz",
-      "url": "https://unstop.com/quiz/it-challenge-2026-advanced-technical-quiz-zeitgeist-retail-private-limited-1867332",
-      "date": "2026-12-30T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Zeitgeist Retail Private Limited",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1878816",
       "type": "hackathon",
       "source": "Unstop",
@@ -486,22 +463,6 @@
       "online": true,
       "prize": "",
       "org": "Indian Institute of Information Technology (IIIT), Allahabad",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1875003",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Prodcap - A Product Case Competition",
-      "url": "https://unstop.com/competitions/prodcap-a-product-case-competition-iit-kanpur-1875003",
-      "date": "2026-12-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "IIT Kanpur",
       "tags": [
         "web"
       ],
@@ -578,18 +539,50 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1879900",
+      "id": "unstop-1880847",
       "type": "competition",
       "source": "Unstop",
-      "name": "Antah Prerna 2027: The Business Quiz",
-      "url": "https://unstop.com/quiz/antah-prerna-2027-the-business-quiz-udgam27-iit-guwahati-1879900",
-      "date": "2027-01-01T18:29:00.000Z",
+      "name": "Consult School 5.0",
+      "url": "https://unstop.com/competitions/consult-school-50-iit-madras-1880847",
+      "date": "2027-01-01T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Indian Institute of Technology (IIT), Guwahati",
+      "org": "Indian Institute of Technology (IIT), Madras",
       "tags": [
-        "fintech"
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874207",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "YSEC ARENA 2027 — 10-Hour Capture The Flag Championship",
+      "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
+      "date": "2027-01-02T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "YSecCyber Institute",
+      "tags": [
+        "security"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1876796",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "BidWars | IIT Bombay",
+      "url": "https://unstop.com/competitions/bidwars-iit-bombay-iit-bombay-1876796",
+      "date": "2027-01-02T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Bombay",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -626,34 +619,101 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1870723",
-      "type": "hackathon",
+      "id": "unstop-1875210",
+      "type": "competition",
       "source": "Unstop",
-      "name": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
-      "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
-      "date": "2027-01-03T18:30:00.000Z",
+      "name": "Skin in the Game",
+      "url": "https://unstop.com/competitions/skin-in-the-game-saarang-2027-sibm-pune-1875210",
+      "date": "2027-01-03T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "WEFARO",
+      "org": "Symbiosis Institute of Business Management (SIBM), Pune",
       "tags": [
-        "ai"
+        "health",
+        "fintech"
       ],
       "rwanda": false
     },
     {
-      "id": "unstop-1879411",
+      "id": "unstop-1875207",
       "type": "competition",
       "source": "Unstop",
-      "name": "Kahani Apno Ki: Experiential Learning (Senior Citizen Life Learning )",
-      "url": "https://unstop.com/competitions/kahani-apno-ki-experiential-learning-senior-citizen-life-learning-devadiya-foundation-1879411",
-      "date": "2027-01-03T18:30:00.000Z",
+      "name": "Haat To Hashtag",
+      "url": "https://unstop.com/competitions/haat-to-hashtag-saarang-2027-sibm-pune-1875207",
+      "date": "2027-01-03T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Devadiya Foundation",
+      "org": "Symbiosis Institute of Business Management (SIBM), Pune",
       "tags": [
-        "education"
+        "health",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1874968",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Pact & Profit",
+      "url": "https://unstop.com/competitions/pact-profit-saarang-2027-sibm-pune-1874968",
+      "date": "2027-01-04T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Symbiosis Institute of Business Management (SIBM), Pune",
+      "tags": [
+        "health",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1880905",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "DataMania 2k27",
+      "url": "https://unstop.com/competitions/datamania-2k27-national-institute-of-technology-nit-jamshedpur-1880905",
+      "date": "2027-01-04T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "National Institute of Technology (NIT), Jamshedpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1881159",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Escape the Office at 2 AM: Free Online Game, Win Rs 1,100",
+      "url": "https://unstop.com/competitions/escape-the-office-at-2-am-free-online-game-win-rs-1100-logicwiz-1881159",
+      "date": "2027-01-05T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "LogicWiz",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1880509",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Kaustubham Pinnacle 2.0 – National HR Article Writing Competition",
+      "url": "https://unstop.com/competitions/kaustubham-pinnacle-20-national-hr-article-writing-competition-tata-institute-of-social-sciences-tiss-mumba-1880509",
+      "date": "2027-01-05T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Tata Institute of Social Sciences (TISS), Mumbai",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -668,22 +728,6 @@
       "online": true,
       "prize": "",
       "org": "HackHire",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1874821",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
-      "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
-      "date": "2027-01-05T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
       "tags": [
         "web"
       ],
@@ -708,18 +752,35 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1872022",
-      "type": "hackathon",
+      "id": "unstop-1876685",
+      "type": "pitch",
       "source": "Unstop",
-      "name": "WE - Women In Engineering Hackathon",
-      "url": "https://unstop.com/quiz/we-women-in-engineering-hackathon-noobsync-innovations-1872022",
+      "name": "Corporate Delusion: The Ultimate Office Pitch",
+      "url": "https://unstop.com/competitions/corporate-delusion-the-ultimate-office-pitch-saarang-2027-sibm-pune-1876685",
+      "date": "2027-01-08T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Symbiosis Institute of Business Management (SIBM), Pune",
+      "tags": [
+        "health",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1877276",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Geofleet Last-Mile Challenge: A Hiring Competition",
+      "url": "https://unstop.com/competitions/geofleet-last-mile-challenge-a-hiring-competition-geofleetai-1877276",
       "date": "2027-01-09T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "NoobSync Innovations",
+      "org": "geofleet.ai",
       "tags": [
-        "web"
+        "ai"
       ],
       "rwanda": false
     },
@@ -738,22 +799,6 @@
         "ai",
         "fintech",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1868952",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "QuantFest",
-      "url": "https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952",
-      "date": "2027-01-11T18:29:17.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -794,6 +839,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1881087",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "All India GATE CS mock test",
+      "url": "https://unstop.com/competitions/all-india-gate-cs-mock-test-masters-up-1881087",
+      "date": "2027-01-14T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Masters Up",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-30764",
       "type": "hackathon",
       "source": "Devpost",
@@ -807,6 +868,23 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1880744",
+      "type": "pitch",
+      "source": "Unstop",
+      "name": "GramBasket Startup Growth & Sustainability Challenge",
+      "url": "https://unstop.com/competitions/grambasket-startup-growth-sustainability-challenge-grambasket-pvt-ltd-1880744",
+      "date": "2027-01-15T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Grambasket pvt ltd",
+      "tags": [
+        "fintech",
+        "climate"
       ],
       "rwanda": false
     },
@@ -853,7 +931,7 @@
       "date": "2027-01-18T23:59:00.000Z",
       "location": "Online",
       "online": true,
-      "prize": "$700",
+      "prize": "$1,700",
       "org": "Cosmo Hacks",
       "tags": [
         "web",
@@ -862,16 +940,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1878954",
-      "type": "competition",
+      "id": "unstop-1881636",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "ARTHAVISTAAR: CALL FOR ARTICLES",
-      "url": "https://unstop.com/competitions/arthavistaar-call-for-articles-pgdav-college-du-delhi-1878954",
-      "date": "2027-01-19T18:30:00.000Z",
+      "name": "BuildAndBreak India National Hackathon",
+      "url": "https://unstop.com/hackathons/buildandbreak-india-national-hackathon-buildx-1881636",
+      "date": "2027-01-19T04:30:39.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Pannalal Girdharlal Dayanand Anglo-Vedic (PGDAV) College, University of Delhi (DU), Delhi",
+      "org": "BuildX",
       "tags": [
         "web"
       ],
@@ -945,6 +1023,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1881178",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "XYRON FLAGFALL 2027",
+      "url": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
+      "date": "2027-01-25T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Xyron.one",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31893",
       "type": "hackathon",
       "source": "Devpost",
@@ -980,22 +1074,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1874279",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027",
-      "url": "https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279",
-      "date": "2027-01-28T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hirext Intelligence Private Limited",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1877113",
       "type": "hackathon",
       "source": "Unstop",
@@ -1006,6 +1084,38 @@
       "online": true,
       "prize": "",
       "org": "Catalyst Crew Dev Community",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1881176",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Think Fast, Win Big!",
+      "url": "https://unstop.com/quiz/think-fast-win-big-national-institute-of-technology-nit-srinagar-1881176",
+      "date": "2027-01-30T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "National Institute of Technology (NIT), Srinagar",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "feed-the-2026-2027-unesco-kalinga-prize-for-the-popularization-of-science-us-40-000-m",
+      "type": "competition",
+      "source": "Opportunities for Africans",
+      "name": "The 2026/2027 UNESCO Kalinga Prize for the Popularization of Science (US$40,000 monetary award)",
+      "url": "https://www.opportunitiesforafricans.com/the-2026-2027-unesco-kalinga-prize-for-the-popularization-of-science/",
+      "date": "2027-01-31T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
       "tags": [
         "web"
       ],
@@ -1038,7 +1148,7 @@
       "date": "2027-02-01T23:59:00.000Z",
       "location": "Online",
       "online": true,
-      "prize": "$65,000",
+      "prize": "$66,000",
       "org": "XR Bootcamp",
       "tags": [
         "ai",
@@ -1058,6 +1168,38 @@
       "online": true,
       "prize": "$3,000",
       "org": "BranchOut!",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1881125",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "UI/UX Showdown",
+      "url": "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125",
+      "date": "2027-02-06T18:29:17.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1868404",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "NeuraMorphix HackForge 2.0",
+      "url": "https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-science-and-technology-kattankulathur-chennai-1868404",
+      "date": "2027-02-09T18:29:03.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
       "tags": [
         "web"
       ],
@@ -1099,18 +1241,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1809208",
+      "id": "feed-the-2027-unesco-prize-for-global-citizenship-education-50-000-usd",
       "type": "competition",
-      "source": "Unstop",
-      "name": "eDC's Blueprint 7.O",
-      "url": "https://unstop.com/competitions/edcs-blueprint-7o-iit-delhi-1809208",
-      "date": "2027-03-14T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
+      "source": "Opportunities for Africans",
+      "name": "The 2027 UNESCO Prize for Global Citizenship Education (50,000 USD)",
+      "url": "https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education/",
+      "date": "2027-03-23T21:59:00.000Z",
+      "location": "",
+      "online": false,
       "prize": "",
-      "org": "Indian Institute of Technology (IIT), Delhi",
+      "org": "",
       "tags": [
-        "web"
+        "education"
       ],
       "rwanda": false
     }
