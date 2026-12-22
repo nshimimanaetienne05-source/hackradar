@@ -1,45 +1,28 @@
 {
-  "updated": "2026-12-22T13:37:56.219Z",
+  "updated": "2026-12-22T22:48:54.696Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (37)",
+    "Unstop": "ok (32)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
-    "Opportunity Desk": "ok (0)",
-    "Opportunities for Africans": "ok (3)"
+    "Opportunity Desk": "failed: The operation was aborted due to timeout (kept 0 old)",
+    "Opportunities for Africans": "ok (2)"
   },
   "events": [
     {
-      "id": "unstop-1880128",
-      "type": "hackathon",
+      "id": "unstop-1881633",
+      "type": "competition",
       "source": "Unstop",
-      "name": "kode kurio",
-      "url": "https://unstop.com/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128",
-      "date": "2026-12-22T18:31:00.000Z",
+      "name": "Prompt Challenge: Ideation Challenge",
+      "url": "https://unstop.com/competitions/prompt-challenge-ideation-challenge-thinknest-1881633",
+      "date": "2026-12-23T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Anil Neerukonda Institute of Technology and Sciences",
+      "org": "Thinknest",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-31572",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Codegeist 2026: Build with context. Ship with confidence.",
-      "url": "https://codegeist2026.devpost.com/",
-      "date": "2026-12-22T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$120,000",
-      "org": "Atlassian",
-      "tags": [
-        "ai",
-        "education"
       ],
       "rwanda": false
     },
@@ -49,7 +32,7 @@
       "source": "Devpost",
       "name": "Creators AI Winter Challenge",
       "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-12-22T23:59:00.000Z",
+      "date": "2026-12-23T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
@@ -66,27 +49,11 @@
       "source": "Devpost",
       "name": "Dev Winter of Creativity",
       "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-22T23:59:00.000Z",
+      "date": "2026-12-23T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
       "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1881633",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Prompt Challenge: Ideation Challenge",
-      "url": "https://unstop.com/competitions/prompt-challenge-ideation-challenge-thinknest-1881633",
-      "date": "2026-12-23T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Thinknest",
       "tags": [
         "web"
       ],
@@ -127,22 +94,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1875005",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Data-Tales",
-      "url": "https://unstop.com/competitions/data-tales-detox-1875005",
-      "date": "2026-12-25T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "DETOX",
-      "tags": [
-        "data"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1874777",
       "type": "competition",
       "source": "Unstop",
@@ -173,6 +124,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1882101",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "AIML QUIZ COMPETITION",
+      "url": "https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101",
+      "date": "2026-12-26T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Biforgence Private Limited",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -330,6 +297,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1875005",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Data-Tales",
+      "url": "https://unstop.com/competitions/data-tales-detox-1875005",
+      "date": "2026-12-27T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "DETOX",
+      "tags": [
+        "data"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32319",
       "type": "hackathon",
       "source": "Devpost",
@@ -383,24 +366,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32274",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "NeuroAI Hackathon",
-      "url": "https://neuroai-hackathon.devpost.com/",
-      "date": "2026-12-27T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$50",
-      "org": "NeuroAI Initiative",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32395",
       "type": "hackathon",
       "source": "Devpost",
@@ -414,6 +379,24 @@
       "tags": [
         "ai",
         "fintech",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32274",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "NeuroAI Hackathon",
+      "url": "https://neuroai-hackathon.devpost.com/",
+      "date": "2026-12-27T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$50",
+      "org": "NeuroAI Initiative",
+      "tags": [
+        "ai",
+        "web",
         "education"
       ],
       "rwanda": false
@@ -539,26 +522,10 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1880847",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Consult School 5.0",
-      "url": "https://unstop.com/competitions/consult-school-50-iit-madras-1880847",
-      "date": "2027-01-01T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology (IIT), Madras",
-      "tags": [
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1874207",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "YSEC ARENA 2027 — 10-Hour Capture The Flag Championship",
+      "name": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
       "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
       "date": "2027-01-02T18:29:00.000Z",
       "location": "Online",
@@ -619,23 +586,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1875210",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Skin in the Game",
-      "url": "https://unstop.com/competitions/skin-in-the-game-saarang-2027-sibm-pune-1875210",
-      "date": "2027-01-03T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Symbiosis Institute of Business Management (SIBM), Pune",
-      "tags": [
-        "health",
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1875207",
       "type": "competition",
       "source": "Unstop",
@@ -670,6 +620,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1881755",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Trivia Clash 2026 – The Ultimate Speed Quiz",
+      "url": "https://unstop.com/quiz/trivia-clash-2026-the-ultimate-speed-quiz-mindspark-trivia-community-1881755",
+      "date": "2027-01-04T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Mindspark Trivia Community",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1880905",
       "type": "competition",
       "source": "Unstop",
@@ -696,22 +662,6 @@
       "online": true,
       "prize": "",
       "org": "LogicWiz",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1880509",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Kaustubham Pinnacle 2.0 – National HR Article Writing Competition",
-      "url": "https://unstop.com/competitions/kaustubham-pinnacle-20-national-hr-article-writing-competition-tata-institute-of-social-sciences-tiss-mumba-1880509",
-      "date": "2027-01-05T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Tata Institute of Social Sciences (TISS), Mumbai",
       "tags": [
         "web"
       ],
@@ -842,7 +792,7 @@
       "id": "unstop-1881087",
       "type": "competition",
       "source": "Unstop",
-      "name": "All India GATE CS mock test",
+      "name": "MastersUp All-India GATE CS Mock Test 2027",
       "url": "https://unstop.com/competitions/all-india-gate-cs-mock-test-masters-up-1881087",
       "date": "2027-01-14T18:30:00.000Z",
       "location": "Online",
@@ -956,16 +906,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1874819",
-      "type": "hackathon",
+      "id": "unstop-1881830",
+      "type": "competition",
       "source": "Unstop",
-      "name": "HackTheThrone Hackathon",
-      "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
-      "date": "2027-01-20T07:30:48.000Z",
+      "name": "Global Equity Valuation Competition (Season 4)",
+      "url": "https://unstop.com/competitions/global-equity-valuation-competition-season-4-astotz-investment-research-1881830",
+      "date": "2027-01-20T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "HackWithPune",
+      "org": "A.Stotz Investment Research",
       "tags": [
         "web"
       ],
@@ -1006,19 +956,18 @@
       "rwanda": false
     },
     {
-      "id": "feed-the-cassava-technologies-aisca-africa-aipreneur-prize-2027-for-african-ai-entrep",
+      "id": "unstop-1882106",
       "type": "competition",
-      "source": "Opportunities for Africans",
-      "name": "The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize)",
-      "url": "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/",
-      "date": "2027-01-22T21:59:00.000Z",
-      "location": "",
-      "online": false,
+      "source": "Unstop",
+      "name": "MastersUp All-India GATE DA Mock Test 2027",
+      "url": "https://unstop.com/competitions/mastersup-all-india-gate-da-mock-test-2027-masters-up-1882106",
+      "date": "2027-01-21T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
       "prize": "",
-      "org": "",
+      "org": "Masters Up",
       "tags": [
-        "ai",
-        "fintech"
+        "web"
       ],
       "rwanda": false
     },
@@ -1052,6 +1001,23 @@
       "tags": [
         "ai",
         "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32423",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Learn AR with SPECS",
+      "url": "https://learn-specs.devpost.com/",
+      "date": "2027-01-25T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$2,500",
+      "org": "Devpost",
+      "tags": [
+        "ai",
         "education"
       ],
       "rwanda": false
