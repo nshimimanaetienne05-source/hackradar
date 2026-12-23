@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T22:48:54.696Z",
+  "updated": "2026-12-23T05:05:04.460Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (32)",
+    "Unstop": "ok (33)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "failed: The operation was aborted due to timeout (kept 0 old)",
@@ -54,6 +54,22 @@
       "online": true,
       "prize": "",
       "org": "Hackspire AI",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1882627",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Votes, Power and Money | The Quiz",
+      "url": "https://unstop.com/quiz/votes-power-and-money-the-quiz-iim-rohtak-1882627",
+      "date": "2026-12-24T11:30:08.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "web"
       ],
@@ -124,22 +140,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1882101",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "AIML QUIZ COMPETITION",
-      "url": "https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101",
-      "date": "2026-12-26T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Biforgence Private Limited",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -522,6 +522,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1880847",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Consult School 5.0",
+      "url": "https://unstop.com/competitions/consult-school-50-iit-madras-1880847",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Madras",
+      "tags": [
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1874207",
       "type": "hackathon",
       "source": "Unstop",
@@ -582,23 +598,6 @@
       "org": "Invoqe",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1875207",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Haat To Hashtag",
-      "url": "https://unstop.com/competitions/haat-to-hashtag-saarang-2027-sibm-pune-1875207",
-      "date": "2027-01-03T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Symbiosis Institute of Business Management (SIBM), Pune",
-      "tags": [
-        "health",
-        "fintech"
       ],
       "rwanda": false
     },
@@ -1050,6 +1049,22 @@
       "online": true,
       "prize": "",
       "org": "Catalyst Crew Dev Community",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1882785",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Sheet Surfer Cup #1: a 45-minute Excel challenge",
+      "url": "https://unstop.com/competitions/sheet-surfer-cup-1-a-45-minute-excel-challenge-sheet-surfer-1882785",
+      "date": "2027-01-30T11:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Sheet Surfer",
       "tags": [
         "web"
       ],
