@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24T13:24:32.698Z",
+  "updated": "2026-12-24T22:33:35.927Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (26)",
+    "Unstop": "ok (36)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
@@ -28,12 +28,30 @@
       "rwanda": false
     },
     {
+      "id": "devpost-31972",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "SLAY HACKS",
+      "url": "https://slayy-hacks.devpost.com/",
+      "date": "2026-12-25T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$4,500",
+      "org": "cite & slayy",
+      "tags": [
+        "ai",
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32133",
       "type": "hackathon",
       "source": "Devpost",
       "name": "Creators AI Winter Challenge",
       "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "date": "2026-12-24T23:59:00.000Z",
+      "date": "2026-12-25T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
@@ -50,31 +68,13 @@
       "source": "Devpost",
       "name": "Dev Winter of Creativity",
       "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-24T23:59:00.000Z",
+      "date": "2026-12-25T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
       "org": "Hackspire AI",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-31972",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "SLAY HACKS",
-      "url": "https://slayy-hacks.devpost.com/",
-      "date": "2026-12-25T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$4,500",
-      "org": "cite & slayy",
-      "tags": [
-        "ai",
-        "web",
-        "education"
       ],
       "rwanda": false
     },
@@ -182,18 +182,19 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1885257",
+      "id": "unstop-1888370",
       "type": "competition",
       "source": "Unstop",
-      "name": "Create Your Way In: 48-Hour Creative Challenge",
-      "url": "https://unstop.com/competitions/create-your-way-in-48-hour-creative-challenge-superkreatives-1885257",
-      "date": "2026-12-27T03:30:00.000Z",
+      "name": "Thesis: The National Finance Quiz - Capital, Code, and Conviction",
+      "url": "https://unstop.com/competitions/thesis-the-national-finance-quiz-capital-code-and-conviction-school-of-business-iit-guwahati-1888370",
+      "date": "2026-12-27T21:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "superkreatives",
+      "org": "School of Business, IIT Guwahati",
       "tags": [
-        "web"
+        "fintech",
+        "education"
       ],
       "rwanda": false
     },
@@ -304,6 +305,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1887875",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "MergeX",
+      "url": "https://unstop.com/competitions/mergex-ethos-2027-iim-sambalpur-1887875",
+      "date": "2026-12-29T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1881184",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Road to Bharat - A Marketing Case Competition",
+      "url": "https://unstop.com/competitions/road-to-bharat-a-marketing-case-competition-iim-tiruchirappalli-trichy-1881184",
+      "date": "2026-12-29T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Tiruchirappalli (Trichy)",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1883172",
       "type": "hackathon",
       "source": "Unstop",
@@ -337,16 +370,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1885921",
+      "id": "unstop-1888104",
       "type": "competition",
       "source": "Unstop",
-      "name": "ENTROX 1.0",
-      "url": "https://unstop.com/competitions/entrox-10-detox-1885921",
-      "date": "2026-12-30T18:29:42.000Z",
+      "name": "StockSprint",
+      "url": "https://unstop.com/competitions/stocksprint-iim-sambalpur-1888104",
+      "date": "2026-12-30T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "DETOX",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
       "tags": [
         "web"
       ],
@@ -369,6 +402,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1888336",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "FloraQuest: The Ultimate Botany Challenge",
+      "url": "https://unstop.com/quiz/floraquest-the-ultimate-botany-challenge-johnson-grammar-school-secunderabad-hyderabad-telangana-1888336",
+      "date": "2026-12-30T18:31:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Johnson Grammar School, Secunderabad, Hyderabad, Telangana",
+      "tags": [
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-30359",
       "type": "hackathon",
       "source": "Devpost",
@@ -386,6 +435,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1887247",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Campus Ambassador",
+      "url": "https://unstop.com/competitions/campus-ambassador-kaizen27-iit-delhi-1887247",
+      "date": "2026-12-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32231",
       "type": "hackathon",
       "source": "Devpost",
@@ -396,24 +461,6 @@
       "online": true,
       "prize": "$15,000",
       "org": "Zyrelyx",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32230",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "HackTheFashion Global'26",
-      "url": "https://hackthefashion-global-26.devpost.com/",
-      "date": "2026-12-31T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$5,000",
-      "org": "AI SKILLS LAB KIET",
       "tags": [
         "ai",
         "web",
@@ -472,55 +519,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1880129",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Neural Téchne: The AI Poster and Video Competition | Neural Nexus'27",
-      "url": "https://unstop.com/competitions/neural-techne-the-ai-poster-and-video-competition-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ra-1880129",
-      "date": "2027-01-01T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-      "tags": [
-        "ai"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1814354",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "India AI Fest 2027 | AI Hackathon",
-      "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
-      "date": "2027-01-02T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Internet and Mobile Association of India",
-      "tags": [
-        "ai",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1883713",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "DataQuest 2027",
-      "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
-      "date": "2027-01-02T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology (IIT), Kharagpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1875971",
       "type": "hackathon",
       "source": "Unstop",
@@ -553,6 +551,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1888330",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Gita Gauntlet - A Bhagavad Gita Quiz Module 2",
+      "url": "https://unstop.com/quiz/gita-gauntlet-a-bhagavad-gita-quiz-module-2-vrindavan-chandrodaya-mandir-vrindavan-1888330",
+      "date": "2027-01-03T04:30:22.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Vrindavan Chandrodaya Mandir, Vrindavan",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1883353",
       "type": "hackathon",
       "source": "Unstop",
@@ -569,16 +583,32 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1875513",
+      "id": "unstop-1888106",
       "type": "competition",
       "source": "Unstop",
-      "name": "Consigliere 13.0",
-      "url": "https://unstop.com/competitions/consigliere-130-narsee-monjee-institute-of-management-studies-nmims-mumbai-1875513",
-      "date": "2027-01-03T18:29:00.000Z",
+      "name": "Dataviz 4.0",
+      "url": "https://unstop.com/competitions/dataviz-40-iim-sambalpur-1888106",
+      "date": "2027-01-03T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888111",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Unravel 7.0",
+      "url": "https://unstop.com/competitions/unravel-70-iim-sambalpur-1888111",
+      "date": "2027-01-04T16:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
       "tags": [
         "web"
       ],
@@ -601,48 +631,80 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1879273",
-      "type": "hackathon",
+      "id": "unstop-1888167",
+      "type": "competition",
       "source": "Unstop",
-      "name": "OpenGrid 1.0",
-      "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
-      "date": "2027-01-05T18:30:00.000Z",
+      "name": "Smart Beta: Finance Case Study Competition",
+      "url": "https://unstop.com/competitions/smart-beta-finance-case-study-competition-infusion-2027-iim-rohtak-1888167",
+      "date": "2027-01-06T06:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "HackHire",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1885609",
-      "type": "pitch",
-      "source": "Unstop",
-      "name": "GitSyn – 60-Second Startup Pitch Challenge 2027 | ₹10,000 Prize Pool",
-      "url": "https://unstop.com/competitions/gitsyn-60-second-startup-pitch-challenge-2027-rs10000-prize-pool-gitsyn-1885609",
-      "date": "2027-01-05T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Gitsyn",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "fintech"
       ],
       "rwanda": false
     },
     {
-      "id": "unstop-1875506",
-      "type": "competition",
+      "id": "unstop-1888373",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "TradeOffs 6.0",
-      "url": "https://unstop.com/competitions/tradeoffs-60-narsee-monjee-institute-of-management-studies-nmims-mumbai-1875506",
-      "date": "2027-01-06T18:29:44.000Z",
+      "name": "0xTi 2.0",
+      "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+      "date": "2027-01-06T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai",
+      "org": "Rajalakshmi Engineering College (REC), Chennai",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888221",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "OPS'TIMATO 3.0",
+      "url": "https://unstop.com/competitions/opstimato-30-iim-sambalpur-1888221",
+      "date": "2027-01-06T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888130",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Product Decipher 3.0",
+      "url": "https://unstop.com/competitions/product-decipher-30-iim-sambalpur-1888130",
+      "date": "2027-01-06T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888121",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "E-Stratega",
+      "url": "https://unstop.com/competitions/e-stratega-iim-sambalpur-1888121",
+      "date": "2027-01-06T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
       "tags": [
         "web"
       ],
@@ -667,6 +729,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1888216",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "HACK-A-THON 7.0",
+      "url": "https://unstop.com/hackathons/hack-a-thon-70-iim-sambalpur-1888216",
+      "date": "2027-01-07T17:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888117",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Think Tanked",
+      "url": "https://unstop.com/competitions/think-tanked-iim-sambalpur-1888117",
+      "date": "2027-01-08T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "feed-the-paradigm-initiative-pin-20-essay-competition-for-young-africans",
       "type": "competition",
       "source": "Opportunities for Africans",
@@ -677,6 +771,54 @@
       "online": false,
       "prize": "",
       "org": "",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888123",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "The Ultimate PM 3.0",
+      "url": "https://unstop.com/competitions/the-ultimate-pm-30-iim-sambalpur-1888123",
+      "date": "2027-01-09T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888814",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "CTF – Capture The Flag",
+      "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
+      "date": "2027-01-09T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888132",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Pronigma 8.0",
+      "url": "https://unstop.com/competitions/pronigma-80-iim-sambalpur-1888132",
+      "date": "2027-01-10T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
       "tags": [
         "web"
       ],
@@ -737,6 +879,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1872189",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "CodeDreamer Hackathon",
+      "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "JustCode",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1886554",
       "type": "hackathon",
       "source": "Unstop",
@@ -789,6 +947,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1869009",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "HackForTomorrow Hackathon",
+      "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
+      "date": "2027-01-16T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "JustCode",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32103",
       "type": "hackathon",
       "source": "Devpost",
@@ -822,22 +996,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1883952",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "LNMHacks 9.0: CTF 4.O",
-      "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
-      "date": "2027-01-20T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32071",
       "type": "hackathon",
       "source": "Devpost",
@@ -852,6 +1010,40 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32230",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "HackTheFashion Global'26",
+      "url": "https://hackthefashion-global-26.devpost.com/",
+      "date": "2027-01-21T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$5,000",
+      "org": "AI SKILLS LAB KIET",
+      "tags": [
+        "ai",
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1887116",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "CodeOrCope Hackathon",
+      "url": "https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116",
+      "date": "2027-01-23T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "JustCode",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -924,22 +1116,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1886480",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Frontend Debugging Quiz: Find the Cause of 3 UI Bugs",
-      "url": "https://unstop.com/quiz/frontend-debugging-quiz-find-the-cause-of-3-ui-bugs-frontendatlas-1886480",
-      "date": "2027-01-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "FrontendAtlas",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31924",
       "type": "hackathon",
       "source": "Devpost",
@@ -986,54 +1162,6 @@
       "online": true,
       "prize": "$3,000",
       "org": "BranchOut!",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1881125",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "UI/UX Showdown",
-      "url": "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125",
-      "date": "2027-02-06T18:29:17.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1868404",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "NeuraMorphix HackForge 2.0",
-      "url": "https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-science-and-technology-kattankulathur-chennai-1868404",
-      "date": "2027-02-09T18:29:03.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1877958",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
-      "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
-      "date": "2027-02-13T18:31:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Zetheta Algorithms Pvt. Ltd",
       "tags": [
         "web"
       ],
