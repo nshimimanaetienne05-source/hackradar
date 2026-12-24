@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24T05:12:07.610Z",
+  "updated": "2026-12-24T13:24:32.698Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (27)",
+    "Unstop": "ok (26)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
@@ -45,23 +45,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32017",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Inceptrix 3.0",
-      "url": "https://inceptrix-hackathon.devpost.com/",
-      "date": "2026-12-24T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Tech Council - Jain Univeristy",
-      "tags": [
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32134",
       "type": "hackathon",
       "source": "Devpost",
@@ -92,23 +75,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1881048",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Winter Data analytics Hackathon",
-      "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
-      "date": "2026-12-26T18:31:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Product Space",
-      "tags": [
-        "data",
-        "web"
       ],
       "rwanda": false
     },
@@ -149,6 +115,22 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32218",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Global Perceive Drawing Challenge",
+      "url": "https://perceive-drawing-challenge.devpost.com/",
+      "date": "2026-12-26T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$50",
+      "org": "Perceive",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32337",
       "type": "hackathon",
       "source": "Devpost",
@@ -162,22 +144,6 @@
       "tags": [
         "health",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32218",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Global Perceive Drawing Challenge",
-      "url": "https://perceive-drawing-challenge.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$50",
-      "org": "Perceive",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -212,6 +178,22 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1885257",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Create Your Way In: 48-Hour Creative Challenge",
+      "url": "https://unstop.com/competitions/create-your-way-in-48-hour-creative-challenge-superkreatives-1885257",
+      "date": "2026-12-27T03:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "superkreatives",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -355,6 +337,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1885921",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "ENTROX 1.0",
+      "url": "https://unstop.com/competitions/entrox-10-detox-1885921",
+      "date": "2026-12-30T18:29:42.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "DETOX",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1884022",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "The Grand Logo Design Challenge 2027",
+      "url": "https://unstop.com/competitions/the-grand-logo-design-challenge-2027-loyal-string-international-pvt-ltd-1884022",
+      "date": "2026-12-30T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Loyal String International Pvt. Ltd.",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-30359",
       "type": "hackathon",
       "source": "Devpost",
@@ -442,18 +456,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1886194",
-      "type": "competition",
+      "id": "unstop-1874525",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "Brain Blitz 1.0",
-      "url": "https://unstop.com/quiz/brain-blitz-10-kambium-institute-of-education-and-development-1886194",
+      "name": "Beyond Tomorrow Summit Chapter 2",
+      "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
       "date": "2027-01-01T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Kambium Institute of Education and Development",
+      "org": "DataNovathon",
       "tags": [
-        "education"
+        "web"
       ],
       "rwanda": false
     },
@@ -507,22 +521,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1875904",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
-      "date": "2027-01-02T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "ABES Engineering College",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1875971",
       "type": "hackathon",
       "source": "Unstop",
@@ -555,32 +553,32 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1877348",
+      "id": "unstop-1883353",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
-      "date": "2027-01-03T18:30:00.000Z",
+      "name": "SOZO",
+      "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
+      "date": "2027-01-03T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "ABES Engineering College",
+      "org": "Honda Digital Innovation India Private Ltd",
       "tags": [
         "web"
       ],
       "rwanda": false
     },
     {
-      "id": "unstop-1877356",
-      "type": "hackathon",
+      "id": "unstop-1875513",
+      "type": "competition",
       "source": "Unstop",
-      "name": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
-      "date": "2027-01-03T18:30:00.000Z",
+      "name": "Consigliere 13.0",
+      "url": "https://unstop.com/competitions/consigliere-130-narsee-monjee-institute-of-management-studies-nmims-mumbai-1875513",
+      "date": "2027-01-03T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "ABES Engineering College",
+      "org": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai",
       "tags": [
         "web"
       ],
@@ -631,6 +629,22 @@
       "org": "Gitsyn",
       "tags": [
         "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1875506",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "TradeOffs 6.0",
+      "url": "https://unstop.com/competitions/tradeoffs-60-narsee-monjee-institute-of-management-studies-nmims-mumbai-1875506",
+      "date": "2027-01-06T18:29:44.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -723,17 +737,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1883857",
-      "type": "competition",
+      "id": "unstop-1886554",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "The Ergons Files",
-      "url": "https://unstop.com/competitions/the-ergons-files-ergons-community-1883857",
+      "name": "Blinkpals AI Hackathon",
+      "url": "https://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554",
       "date": "2027-01-14T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Ergons community",
+      "org": "Blinkpals",
       "tags": [
+        "ai",
         "web"
       ],
       "rwanda": false
@@ -752,22 +767,6 @@
       "tags": [
         "ai",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1885402",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "LogicVeda Code & Logic Quiz",
-      "url": "https://unstop.com/quiz/logicveda-code-logic-quiz-logicveda-technologies-1885402",
-      "date": "2027-01-15T17:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "LogicVeda Technologies",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -823,22 +822,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1881636",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "BuildAndBreak India National Hackathon",
-      "url": "https://unstop.com/hackathons/buildandbreak-india-national-hackathon-buildx-1881636",
-      "date": "2027-01-19T04:30:39.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "BuildX",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1883952",
       "type": "hackathon",
       "source": "Unstop",
@@ -873,18 +856,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1881178",
-      "type": "hackathon",
+      "id": "unstop-1883939",
+      "type": "competition",
       "source": "Unstop",
-      "name": "XYRON FLAGFALL 2027",
-      "url": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
-      "date": "2027-01-25T18:29:00.000Z",
+      "name": "Shri Ram Finance Olympiad",
+      "url": "https://unstop.com/quiz/shri-ram-finance-olympiad-srcc-du-1883939",
+      "date": "2027-01-24T06:30:50.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Xyron.one",
+      "org": "Shri Ram College of Commerce, University of Delhi",
       "tags": [
-        "web"
+        "fintech"
       ],
       "rwanda": false
     },
@@ -920,6 +903,39 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32141",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "unihacks",
+      "url": "https://unihacks-youth.devpost.com/",
+      "date": "2027-01-25T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "VidOpt LLC",
+      "tags": [
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1886480",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Frontend Debugging Quiz: Find the Cause of 3 UI Bugs",
+      "url": "https://unstop.com/quiz/frontend-debugging-quiz-find-the-cause-of-3-ui-bugs-frontendatlas-1886480",
+      "date": "2027-01-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "FrontendAtlas",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -1035,6 +1051,24 @@
       "prize": "",
       "org": "Teens in AI",
       "tags": [
+        "ai",
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1886805",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "CUREX 2k27:  36-Hour National-Level Online Hackathon 2027",
+      "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+      "date": "2027-02-24T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "MatruCare AI",
+      "tags": [
+        "health",
         "ai",
         "web"
       ],
