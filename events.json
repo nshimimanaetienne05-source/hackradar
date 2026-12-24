@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T22:38:40.111Z",
+  "updated": "2026-12-24T05:12:07.610Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (30)",
+    "Unstop": "ok (27)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
-    "Opportunity Desk": "ok (0)",
+    "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (2)"
   },
   "events": [
@@ -108,22 +108,6 @@
       "org": "Product Space",
       "tags": [
         "data",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1880853",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "DREAMSPARK 2026 –  Open Innovation Hackathon",
-      "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
-      "date": "2026-12-26T18:31:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "InfoTechiezz",
-      "tags": [
         "web"
       ],
       "rwanda": false
@@ -458,6 +442,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1886194",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Brain Blitz 1.0",
+      "url": "https://unstop.com/quiz/brain-blitz-10-kambium-institute-of-education-and-development-1886194",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Kambium Institute of Education and Development",
+      "tags": [
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1880129",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Neural Téchne: The AI Poster and Video Competition | Neural Nexus'27",
+      "url": "https://unstop.com/competitions/neural-techne-the-ai-poster-and-video-competition-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ra-1880129",
+      "date": "2027-01-01T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "tags": [
+        "ai"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1814354",
       "type": "hackathon",
       "source": "Unstop",
@@ -615,22 +631,6 @@
       "org": "Gitsyn",
       "tags": [
         "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1883341",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The Big Student Challenge 2027",
-      "url": "https://unstop.com/quiz/the-big-student-challenge-2027-gitsyn-1883341",
-      "date": "2027-01-05T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Gitsyn",
-      "tags": [
-        "education"
       ],
       "rwanda": false
     },
@@ -873,22 +873,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1885223",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Braille code-Techsrijan'27",
-      "url": "https://unstop.com/quiz/braille-code-techsrijan27-mmmut-gorakhpur-1885223",
-      "date": "2027-01-24T07:20:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Madan Mohan Malaviya University of Technology (MMMUT), Gorakhpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1881178",
       "type": "hackathon",
       "source": "Unstop",
@@ -1070,6 +1054,22 @@
       "tags": [
         "ai",
         "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "feed-unesco-prize-for-global-citizenship-education-2027-up-to-50-000",
+      "type": "competition",
+      "source": "Opportunity Desk",
+      "name": "UNESCO Prize for Global Citizenship Education 2027 (up to $50,000)",
+      "url": "https://opportunitydesk.org/2026/12/24/unesco-prize-for-global-citizenship-education-2027/",
+      "date": "2027-03-23T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
         "education"
       ],
       "rwanda": false
