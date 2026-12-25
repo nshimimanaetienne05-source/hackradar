@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T04:56:44.434Z",
+  "updated": "2026-12-25T13:12:58.272Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (34)",
+    "Unstop": "ok (37)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
@@ -454,6 +454,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1888373",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "0xTi 2.0",
+      "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+      "date": "2027-01-01T06:42:53.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Rajalakshmi Engineering College (REC), Chennai",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1874525",
       "type": "hackathon",
       "source": "Unstop",
@@ -550,6 +566,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1888111",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Unravel 7.0",
+      "url": "https://unstop.com/competitions/unravel-70-iim-sambalpur-1888111",
+      "date": "2027-01-04T16:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1883068",
       "type": "hackathon",
       "source": "Unstop",
@@ -578,22 +610,6 @@
       "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1888373",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "0xTi 2.0",
-      "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
-      "date": "2027-01-06T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Rajalakshmi Engineering College (REC), Chennai",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -635,6 +651,22 @@
       "source": "Unstop",
       "name": "E-Stratega",
       "url": "https://unstop.com/competitions/e-stratega-iim-sambalpur-1888121",
+      "date": "2027-01-06T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888170",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "The Mela Quiz",
+      "url": "https://unstop.com/quiz/the-mela-quiz-iim-sambalpur-1888170",
       "date": "2027-01-06T18:30:00.000Z",
       "location": "Online",
       "online": true,
@@ -792,6 +824,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1888131",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Brandbaazi 9.0",
+      "url": "https://unstop.com/competitions/brandbaazi-90-iim-sambalpur-1888131",
+      "date": "2027-01-10T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32343",
       "type": "hackathon",
       "source": "Devpost",
@@ -889,6 +937,23 @@
       "online": true,
       "prize": "",
       "org": "Student Organization",
+      "tags": [
+        "ai",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32296",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "12 days of AI",
+      "url": "https://12-days-of-ai.devpost.com/",
+      "date": "2027-01-14T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Westwood AI Club",
       "tags": [
         "ai",
         "education"
@@ -1066,19 +1131,20 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32141",
+      "id": "unstop-1886805",
       "type": "hackathon",
-      "source": "Devpost",
-      "name": "unihacks",
-      "url": "https://unihacks-youth.devpost.com/",
-      "date": "2027-01-25T23:59:00.000Z",
+      "source": "Unstop",
+      "name": "CUREX 2k27:  36-Hour National-Level Online Hackathon 2027",
+      "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+      "date": "2027-01-30T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "VidOpt LLC",
+      "org": "MatruCare AI",
       "tags": [
-        "web",
-        "education"
+        "health",
+        "ai",
+        "web"
       ],
       "rwanda": false
     },
@@ -1135,6 +1201,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1877958",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+      "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
+      "date": "2027-02-13T18:31:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Zetheta Algorithms Pvt. Ltd",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31905",
       "type": "hackathon",
       "source": "Devpost",
@@ -1146,24 +1228,6 @@
       "prize": "",
       "org": "Teens in AI",
       "tags": [
-        "ai",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1886805",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "CUREX 2k27:  36-Hour National-Level Online Hackathon 2027",
-      "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
-      "date": "2027-02-24T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "MatruCare AI",
-      "tags": [
-        "health",
         "ai",
         "web"
       ],
