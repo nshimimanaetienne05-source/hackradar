@@ -1,32 +1,15 @@
 {
-  "updated": "2026-12-24T22:33:35.927Z",
+  "updated": "2026-12-25T04:56:44.434Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (36)",
+    "Unstop": "ok (34)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (2)"
   },
   "events": [
-    {
-      "id": "devpost-32093",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "FRONTIER//26",
-      "url": "https://frontier26.devpost.com/",
-      "date": "2026-12-24T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "LoveHack",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-31972",
       "type": "hackathon",
@@ -321,22 +304,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1881184",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Road to Bharat - A Marketing Case Competition",
-      "url": "https://unstop.com/competitions/road-to-bharat-a-marketing-case-competition-iim-tiruchirappalli-trichy-1881184",
-      "date": "2026-12-29T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Tiruchirappalli (Trichy)",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1883172",
       "type": "hackathon",
       "source": "Unstop",
@@ -380,22 +347,6 @@
       "online": true,
       "prize": "",
       "org": "Indian Institute of Management (IIM), Sambalpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1884022",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The Grand Logo Design Challenge 2027",
-      "url": "https://unstop.com/competitions/the-grand-logo-design-challenge-2027-loyal-string-international-pvt-ltd-1884022",
-      "date": "2026-12-30T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Loyal String International Pvt. Ltd.",
       "tags": [
         "web"
       ],
@@ -599,22 +550,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1888111",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Unravel 7.0",
-      "url": "https://unstop.com/competitions/unravel-70-iim-sambalpur-1888111",
-      "date": "2027-01-04T16:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Sambalpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1883068",
       "type": "hackathon",
       "source": "Unstop",
@@ -745,6 +680,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1888217",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Adwiteeya",
+      "url": "https://unstop.com/competitions/adwiteeya-iim-sambalpur-1888217",
+      "date": "2027-01-07T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1888117",
       "type": "competition",
       "source": "Unstop",
@@ -803,6 +754,22 @@
       "online": true,
       "prize": "",
       "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1888165",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Policy Crossroads 2027: The Billion Dollar Bargain",
+      "url": "https://unstop.com/competitions/policy-crossroads-2027-the-billion-dollar-bargain-iim-sambalpur-1888165",
+      "date": "2027-01-10T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Sambalpur",
       "tags": [
         "web"
       ],
@@ -963,6 +930,22 @@
       "rwanda": false
     },
     {
+      "id": "feed-hospital-partnerships-alliance-global-innovation-challenge-2027-up-to-1-5-millio",
+      "type": "pitch",
+      "source": "Opportunity Desk",
+      "name": "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
+      "url": "https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/",
+      "date": "2027-01-17T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
+        "health"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32103",
       "type": "hackathon",
       "source": "Devpost",
@@ -1044,22 +1027,6 @@
       "org": "JustCode",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1883939",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Shri Ram Finance Olympiad",
-      "url": "https://unstop.com/quiz/shri-ram-finance-olympiad-srcc-du-1883939",
-      "date": "2027-01-24T06:30:50.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Shri Ram College of Commerce, University of Delhi",
-      "tags": [
-        "fintech"
       ],
       "rwanda": false
     },
@@ -1216,22 +1183,6 @@
       "tags": [
         "ai",
         "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "feed-unesco-prize-for-global-citizenship-education-2027-up-to-50-000",
-      "type": "competition",
-      "source": "Opportunity Desk",
-      "name": "UNESCO Prize for Global Citizenship Education 2027 (up to $50,000)",
-      "url": "https://opportunitydesk.org/2026/12/24/unesco-prize-for-global-citizenship-education-2027/",
-      "date": "2027-03-23T21:59:00.000Z",
-      "location": "",
-      "online": false,
-      "prize": "",
-      "org": "",
-      "tags": [
         "education"
       ],
       "rwanda": false
