@@ -1,31 +1,15 @@
 {
-  "updated": "2026-12-26T04:54:43.895Z",
+  "updated": "2026-12-26T12:35:19.097Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
-    "Unstop": "ok (35)",
+    "Unstop": "ok (29)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (2)"
   },
   "events": [
-    {
-      "id": "unstop-1891657",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Lights, Camera, Action : Quiz 5: Sequel Syndrome & Nostalgia Bait",
-      "url": "https://unstop.com/quiz/lights-camera-action-quiz-5-sequel-syndrome-nostalgia-bait-iim-rohtak-1891657",
-      "date": "2026-12-26T18:29:14.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-31787",
       "type": "hackathon",
@@ -61,57 +45,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32335",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "NeuroQuest - Exploring the Science of the Mind",
-      "url": "https://neuro-quest.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "health",
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32218",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Global Perceive Drawing Challenge",
-      "url": "https://perceive-drawing-challenge.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$50",
-      "org": "Perceive",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32337",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "GenomeX: Decoding the Blueprint of Life",
-      "url": "https://genomex.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "health",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32334",
       "type": "hackathon",
       "source": "Devpost",
@@ -125,39 +58,6 @@
       "tags": [
         "health",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32369",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Computational Science Challenge",
-      "url": "https://computational-science.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1891691",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Lights, Camera, Action : Quiz 6: Tease Me, Trail Me",
-      "url": "https://unstop.com/quiz/lights-camera-action-quiz-6-tease-me-trail-me-iim-rohtak-1891691",
-      "date": "2026-12-27T18:29:14.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -251,6 +151,22 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32060",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Silicon Valley Buildathon",
+      "url": "https://silicon-valley-buildathon.devpost.com/",
+      "date": "2026-12-28T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$500",
+      "org": "Silicon Hacks Team",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32282",
       "type": "hackathon",
       "source": "Devpost",
@@ -268,38 +184,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1889760",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The 2026 Recap Quiz",
-      "url": "https://unstop.com/quiz/the-2026-recap-quiz-lnm-institute-of-information-technology-lnmiit-jaipur-1889760",
-      "date": "2026-12-29T18:10:51.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1883172",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "DV Python Debugging Test",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
-      "date": "2026-12-29T18:31:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "ABES Engineering College",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32228",
       "type": "hackathon",
       "source": "Devpost",
@@ -311,6 +195,40 @@
       "prize": "$500",
       "org": "LeapOn",
       "tags": [
+        "ai",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1891550",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Prodhive: Product Management Case Competition",
+      "url": "https://unstop.com/competitions/prodhive-product-management-case-competition-bash-90-business-associates-special-hours-iit-bhu-1891550",
+      "date": "2026-12-30T18:31:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology, Banaras Hindu University (IIT - BHU)",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32335",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "NeuroQuest - Exploring the Science of the Mind",
+      "url": "https://neuro-quest.devpost.com/",
+      "date": "2026-12-30T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GlobalInnovationLeague",
+      "tags": [
+        "health",
         "ai",
         "education"
       ],
@@ -350,32 +268,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1889793",
-      "type": "competition",
+      "id": "unstop-1889920",
+      "type": "hackathon",
       "source": "Unstop",
-      "name": "CaseCrux : The Case Study Challenge",
-      "url": "https://unstop.com/competitions/casecrux-the-case-study-challenge-indian-institute-of-technology-iit-patna-1889793",
-      "date": "2026-12-31T18:29:00.000Z",
+      "name": "Craft N Code Gujarat",
+      "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920",
+      "date": "2026-12-31T18:29:17.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Indian Institute of Technology (IIT), Patna",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1889192",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Battle of Brain's 2027",
-      "url": "https://unstop.com/quiz/battle-of-brains-2027-battle-of-brains-2027-web2hub-1889192",
-      "date": "2026-12-31T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "web2hub",
+      "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
       "tags": [
         "web"
       ],
@@ -434,6 +336,23 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32350",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "CSAI RESEARCH | WINTER 26",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "date": "2026-12-31T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$1,000",
+      "org": "Cal Poly San Luis Obispo",
+      "tags": [
+        "ai",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1888373",
       "type": "hackathon",
       "source": "Unstop",
@@ -446,6 +365,22 @@
       "org": "Rajalakshmi Engineering College (REC), Chennai",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1890631",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "PROMPT TO PROFIT – Turn Waste into Worth with AI",
+      "url": "https://unstop.com/competitions/prompt-to-profit-turn-waste-into-worth-with-ai-pragati-engineering-college-pec-surampalem-1890631",
+      "date": "2027-01-01T15:26:06.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Pragati Engineering College (PEC), Surampalem",
+      "tags": [
+        "ai"
       ],
       "rwanda": false
     },
@@ -546,38 +481,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1888221",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "OPS'TIMATO 3.0",
-      "url": "https://unstop.com/competitions/opstimato-30-iim-sambalpur-1888221",
-      "date": "2027-01-06T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Sambalpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1888130",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Product Decipher 3.0",
-      "url": "https://unstop.com/competitions/product-decipher-30-iim-sambalpur-1888130",
-      "date": "2027-01-06T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Sambalpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32062",
       "type": "hackathon",
       "source": "Devpost",
@@ -606,6 +509,22 @@
       "online": true,
       "prize": "",
       "org": "Indian Institute of Management (IIM), Sambalpur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1889827",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Insight Ignite 2.0",
+      "url": "https://unstop.com/competitions/insight-ignite-20-lal-bahadur-shastri-institute-of-management-lbsim-delhi-1889827",
+      "date": "2027-01-07T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Lal Bahadur Shastri Institute of Management (LBSIM), Delhi",
       "tags": [
         "web"
       ],
@@ -644,22 +563,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1888123",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The Ultimate PM 3.0",
-      "url": "https://unstop.com/competitions/the-ultimate-pm-30-iim-sambalpur-1888123",
-      "date": "2027-01-09T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Sambalpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1888814",
       "type": "hackathon",
       "source": "Unstop",
@@ -676,18 +579,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1888165",
+      "id": "unstop-1891410",
       "type": "competition",
       "source": "Unstop",
-      "name": "Policy Crossroads 2027: The Billion Dollar Bargain",
-      "url": "https://unstop.com/competitions/policy-crossroads-2027-the-billion-dollar-bargain-iim-sambalpur-1888165",
-      "date": "2027-01-10T18:29:00.000Z",
+      "name": "Vimarsh-2027",
+      "url": "https://unstop.com/competitions/vimarsh-2027-delhi-school-of-economics-dse-new-delhi-1891410",
+      "date": "2027-01-10T18:29:16.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Indian Institute of Management (IIM), Sambalpur",
+      "org": "Delhi School of Economics (DSE), New Delhi",
       "tags": [
-        "web"
+        "education"
       ],
       "rwanda": false
     },
@@ -875,6 +778,22 @@
       "online": true,
       "prize": "",
       "org": "JustCode",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1891199",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Bengaluru Hacks 2027",
+      "url": "https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199",
+      "date": "2027-01-17T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "DotRepo Corp.",
       "tags": [
         "web"
       ],
@@ -1148,6 +1067,23 @@
       "org": "BranchOut!",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-31641",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "AGENTRA 2K26",
+      "url": "https://agentra-2k26.devpost.com/",
+      "date": "2027-02-12T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Innovation Hacks",
+      "tags": [
+        "ai",
+        "education"
       ],
       "rwanda": false
     },
