@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:32:36.254Z",
+  "updated": "2026-12-26T04:54:43.895Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
@@ -10,6 +10,22 @@
     "Opportunities for Africans": "ok (2)"
   },
   "events": [
+    {
+      "id": "unstop-1891657",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Lights, Camera, Action : Quiz 5: Sequel Syndrome & Nostalgia Bait",
+      "url": "https://unstop.com/quiz/lights-camera-action-quiz-5-sequel-syndrome-nostalgia-bait-iim-rohtak-1891657",
+      "date": "2026-12-26T18:29:14.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Rohtak",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
     {
       "id": "devpost-31787",
       "type": "hackathon",
@@ -25,6 +41,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2026-12-26T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Hackspire AI",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -114,35 +146,18 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32370",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Future Materials",
-      "url": "https://future-materials.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1888370",
+      "id": "unstop-1891691",
       "type": "competition",
       "source": "Unstop",
-      "name": "Thesis: The National Finance Quiz - Capital, Code, and Conviction",
-      "url": "https://unstop.com/competitions/thesis-the-national-finance-quiz-capital-code-and-conviction-school-of-business-iit-guwahati-1888370",
-      "date": "2026-12-27T21:30:00.000Z",
+      "name": "Lights, Camera, Action : Quiz 6: Tease Me, Trail Me",
+      "url": "https://unstop.com/quiz/lights-camera-action-quiz-6-tease-me-trail-me-iim-rohtak-1891691",
+      "date": "2026-12-27T18:29:14.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "School of Business, IIT Guwahati",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
-        "fintech",
-        "education"
+        "web"
       ],
       "rwanda": false
     },
@@ -329,6 +344,22 @@
       "online": true,
       "prize": "",
       "org": "Indian Institute of Management (IIM), Indore",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1889793",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "CaseCrux : The Case Study Challenge",
+      "url": "https://unstop.com/competitions/casecrux-the-case-study-challenge-indian-institute-of-technology-iit-patna-1889793",
+      "date": "2026-12-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Technology (IIT), Patna",
       "tags": [
         "web"
       ],
@@ -597,22 +628,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1888117",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Think Tanked",
-      "url": "https://unstop.com/competitions/think-tanked-iim-sambalpur-1888117",
-      "date": "2027-01-08T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Sambalpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "feed-the-paradigm-initiative-pin-20-essay-competition-for-young-africans",
       "type": "competition",
       "source": "Opportunities for Africans",
@@ -666,22 +681,6 @@
       "source": "Unstop",
       "name": "Policy Crossroads 2027: The Billion Dollar Bargain",
       "url": "https://unstop.com/competitions/policy-crossroads-2027-the-billion-dollar-bargain-iim-sambalpur-1888165",
-      "date": "2027-01-10T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Sambalpur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1888132",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Pronigma 8.0",
-      "url": "https://unstop.com/competitions/pronigma-80-iim-sambalpur-1888132",
       "date": "2027-01-10T18:29:00.000Z",
       "location": "Online",
       "online": true,
