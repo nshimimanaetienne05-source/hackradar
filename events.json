@@ -1,65 +1,15 @@
 {
-  "updated": "2026-12-27T12:47:09.273Z",
+  "updated": "2026-12-27T21:56:24.732Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (40)",
-    "Unstop": "ok (22)",
+    "Devpost": "ok (39)",
+    "Unstop": "ok (13)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
-    "Opportunities for Africans": "ok (2)"
+    "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "unstop-1892667",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "My 2027: Make It Happen Night",
-      "url": "https://unstop.com/hackathons/my-2027-make-it-happen-night-madhav-institute-of-technology-and-science-1892667",
-      "date": "2026-12-27T18:30:52.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Madhav Institute of Technology and Science",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32319",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "ForgeHacks December 2026",
-      "url": "https://forgehacks-december-2026.devpost.com/",
-      "date": "2026-12-27T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$33,001",
-      "org": "ForgeHacks",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-27T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-32274",
       "type": "hackathon",
@@ -79,22 +29,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32355",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Global Mathematical Modeling & Innovation Challenge",
-      "url": "https://gil-math-modeling.devpost.com/",
-      "date": "2026-12-27T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32060",
       "type": "hackathon",
       "source": "Devpost",
@@ -105,6 +39,22 @@
       "online": true,
       "prize": "$500",
       "org": "Silicon Hacks Team",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2026-12-28T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Hackspire AI",
       "tags": [
         "web"
       ],
@@ -128,6 +78,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1896074",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Make it Happen",
+      "url": "https://unstop.com/competitions/make-it-happen-gd-goenka-university-gurugram-1896074",
+      "date": "2026-12-29T05:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GD Goenka University, Gurugram",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1887611",
       "type": "hackathon",
       "source": "Unstop",
@@ -138,22 +104,6 @@
       "online": true,
       "prize": "",
       "org": "LGTM",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1894625",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "ISI International Mathematics Competition",
-      "url": "https://unstop.com/competitions/isi-international-mathematics-competition-indian-statistical-institute-1894625",
-      "date": "2026-12-29T18:31:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Statistical Institute",
       "tags": [
         "web"
       ],
@@ -193,22 +143,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1891304",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Pawstar'27",
-      "url": "https://unstop.com/competitions/pawstar27-pawstar27-haven-tails-1891304",
-      "date": "2026-12-30T17:41:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Haven Tails",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32335",
       "type": "hackathon",
       "source": "Devpost",
@@ -240,6 +174,22 @@
       "tags": [
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1894381",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "CloudQuest",
+      "url": "https://unstop.com/quiz/cloudquest-prayagraj-devhub-1894381",
+      "date": "2026-12-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Prayagraj DevHub",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -345,22 +295,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1886808",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "BRAIN BLITZ 1.0",
-      "url": "https://unstop.com/competitions/brain-blitz-10-kambium-institute-of-education-and-development-1886808",
-      "date": "2027-01-02T14:20:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Kambium Institute of Education and Development",
-      "tags": [
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31108",
       "type": "hackathon",
       "source": "Devpost",
@@ -377,54 +311,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1894010",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Statistella : A Data Analytics Competition",
-      "url": "https://unstop.com/competitions/statistella-bash-90-business-associates-special-hours-iit-bhu-1894010",
-      "date": "2027-01-03T06:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology, Banaras Hindu University (IIT - BHU)",
-      "tags": [
-        "data"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1893992",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Portfolium",
-      "url": "https://unstop.com/competitions/portfolium-bash-90-business-associates-special-hours-iit-bhu-1893992",
-      "date": "2027-01-03T06:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology, Banaras Hindu University (IIT - BHU)",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1893940",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Kotler's Maniac",
-      "url": "https://unstop.com/competitions/kotlers-maniac-bash-90-business-associates-special-hours-iit-bhu-1893940",
-      "date": "2027-01-03T08:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Technology, Banaras Hindu University (IIT - BHU)",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32067",
       "type": "hackathon",
       "source": "Devpost",
@@ -433,7 +319,7 @@
       "date": "2027-01-03T23:59:00.000Z",
       "location": "Online",
       "online": true,
-      "prize": "$CAD 1,540",
+      "prize": "$CAD 1,900",
       "org": "HackTheCure",
       "tags": [
         "health",
@@ -442,18 +328,21 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1888093",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Happy New Year 2027 Mega Quiz",
-      "url": "https://unstop.com/quiz/happy-new-year-2027-mega-quiz-mohamed-sathak-engineering-college-tamil-nadu-1888093",
-      "date": "2027-01-05T18:30:00.000Z",
+      "id": "devpost-32483",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "UEC BuildFest",
+      "url": "https://uec-buildfest.devpost.com/",
+      "date": "2027-01-03T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Mohamed Sathak Engineering College, Tamil Nadu",
+      "org": "not yet",
       "tags": [
-        "web"
+        "ai",
+        "blockchain",
+        "education",
+        "security"
       ],
       "rwanda": false
     },
@@ -524,32 +413,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1888814",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "CTF – Capture The Flag",
-      "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
-      "date": "2027-01-09T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1893952",
+      "id": "unstop-1895980",
       "type": "competition",
       "source": "Unstop",
-      "name": "Campus Placement Aptitude Challenge 1 - 2027",
-      "url": "https://unstop.com/quiz/campus-placement-aptitude-challenge-1-2027-campusfirst-india-1893952",
+      "name": "HumaneR Case Competition Infusion 2027",
+      "url": "https://unstop.com/competitions/humaner-case-competition-infusion-2027-infusion-2027-iim-rohtak-1895980",
       "date": "2027-01-09T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "CampusFirst India",
+      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "web"
       ],
@@ -761,22 +634,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1894845",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Marketing 101",
-      "url": "https://unstop.com/competitions/marketing-101-manipal-entrepreneurship-summit-2027-manipal-institute-of-technologymanipal-1894845",
-      "date": "2027-01-20T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Manipal Institute of Technology,Manipal",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32071",
       "type": "hackathon",
       "source": "Devpost",
@@ -791,6 +648,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896068",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Argus' Lens (Astrophotography)",
+      "url": "https://unstop.com/competitions/argus-lens-astrophotography-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1896068",
+      "date": "2027-01-21T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Netaji Subhas University of Technology (NSUT), Delhi",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -996,22 +869,6 @@
       "tags": [
         "ai",
         "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "feed-the-2027-unesco-prize-for-global-citizenship-education-50-000-usd",
-      "type": "competition",
-      "source": "Opportunities for Africans",
-      "name": "The 2027 UNESCO Prize for Global Citizenship Education (50,000 USD)",
-      "url": "https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education/",
-      "date": "2027-03-23T21:59:00.000Z",
-      "location": "",
-      "online": false,
-      "prize": "",
-      "org": "",
-      "tags": [
         "education"
       ],
       "rwanda": false
