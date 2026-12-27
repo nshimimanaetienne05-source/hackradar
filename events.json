@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:28:50.930Z",
+  "updated": "2026-12-27T04:42:42.323Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (40)",
@@ -10,56 +10,6 @@
     "Opportunities for Africans": "ok (2)"
   },
   "events": [
-    {
-      "id": "devpost-31787",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "GenHacks",
-      "url": "https://genhacks-open.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$CAD 1,050",
-      "org": "Shail & Sharaf",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32435",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "CiV Advent Mini-CTF Week",
-      "url": "https://civ-advent-mini-ctf-week.devpost.com/",
-      "date": "2026-12-26T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$10",
-      "org": "CiV",
-      "tags": [
-        "security"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1892667",
       "type": "hackathon",
@@ -130,6 +80,22 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2026-12-27T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Hackspire AI",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32395",
       "type": "hackathon",
       "source": "Devpost",
@@ -161,6 +127,22 @@
       "tags": [
         "ai",
         "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32355",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Global Mathematical Modeling & Innovation Challenge",
+      "url": "https://gil-math-modeling.devpost.com/",
+      "date": "2026-12-27T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GlobalInnovationLeague",
+      "tags": [
         "education"
       ],
       "rwanda": false
@@ -277,22 +259,6 @@
       "online": true,
       "prize": "",
       "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1893761",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Ranneeti",
-      "url": "https://unstop.com/competitions/ranneeti--1893761",
-      "date": "2026-12-31T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Raipur",
       "tags": [
         "web"
       ],
@@ -751,6 +717,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1892674",
+      "type": "pitch",
+      "source": "Unstop",
+      "name": "Startupshala Ideation Challenge",
+      "url": "https://unstop.com/competitions/startupshala-ideation-challenge-startupshala-1892674",
+      "date": "2027-01-16T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "StartUpShala",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1891199",
       "type": "hackathon",
       "source": "Unstop",
@@ -1100,6 +1082,23 @@
       "org": "",
       "tags": [
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-31974",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "PhysTech 2027: Physical Activity and Technology Hack Day",
+      "url": "https://phystech2027.devpost.com/",
+      "date": "2027-06-26T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Binnovative",
+      "tags": [
+        "health",
+        "web"
       ],
       "rwanda": false
     }
