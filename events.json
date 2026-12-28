@@ -1,33 +1,15 @@
 {
-  "updated": "2026-12-27T21:56:24.732Z",
+  "updated": "2026-12-28T05:07:00.861Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (39)",
-    "Unstop": "ok (13)",
+    "Unstop": "ok (19)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "devpost-32274",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "NeuroAI Hackathon",
-      "url": "https://neuroai-hackathon.devpost.com/",
-      "date": "2026-12-27T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$50",
-      "org": "NeuroAI Initiative",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-32060",
       "type": "hackathon",
@@ -279,22 +261,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1892710",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Guilty As Charged || GENESIS 2027",
-      "url": "https://unstop.com/competitions/guilty-as-charged-genesis-2027-fore-school-of-management-new-delhi-1892710",
-      "date": "2027-01-02T06:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "FORE School of Management (FSM), New Delhi",
-      "tags": [
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31108",
       "type": "hackathon",
       "source": "Devpost",
@@ -324,6 +290,22 @@
       "tags": [
         "health",
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32470",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "VentureForge: Winter Break Startup Challenge",
+      "url": "https://ventureforge.devpost.com/",
+      "date": "2027-01-03T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "GlobalInnovationLeague",
+      "tags": [
+        "fintech"
       ],
       "rwanda": false
     },
@@ -407,22 +389,6 @@
       "online": false,
       "prize": "",
       "org": "",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1895980",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "HumaneR Case Competition Infusion 2027",
-      "url": "https://unstop.com/competitions/humaner-case-competition-infusion-2027-infusion-2027-iim-rohtak-1895980",
-      "date": "2027-01-09T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Rohtak",
       "tags": [
         "web"
       ],
@@ -551,6 +517,102 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1896485",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "EcoVision Challenge",
+      "url": "https://unstop.com/competitions/ecovision-challenge-bizmark27-dtu-new-delhi-1896485",
+      "date": "2027-01-15T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896483",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Insight Ignition",
+      "url": "https://unstop.com/competitions/insight-ignition-bizmark27-dtu-new-delhi-1896483",
+      "date": "2027-01-15T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896481",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Biz Wiz Challenge",
+      "url": "https://unstop.com/competitions/biz-wiz-challenge-bizmark27-dtu-new-delhi-1896481",
+      "date": "2027-01-15T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896072",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Marketing Maestro",
+      "url": "https://unstop.com/competitions/marketing-maestro-bizmark27-dtu-new-delhi-1896072",
+      "date": "2027-01-15T18:30:07.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896284",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Al Pathfinders Challenge",
+      "url": "https://unstop.com/competitions/al-pathfinders-challenge-bizmark27-dtu-new-delhi-1896284",
+      "date": "2027-01-15T18:30:46.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896167",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Code with DCG",
+      "url": "https://unstop.com/competitions/code-with-dcg-bizmark27-dtu-new-delhi-1896167",
+      "date": "2027-01-15T18:30:50.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-30740",
       "type": "hackathon",
       "source": "Devpost",
@@ -565,6 +627,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896482",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Strategy Quiz-Off",
+      "url": "https://unstop.com/competitions/strategy-quiz-off-bizmark27-dtu-new-delhi-1896482",
+      "date": "2027-01-16T12:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Delhi Technological University (DTU), New Delhi",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -784,6 +862,22 @@
       "online": true,
       "prize": "$3,000",
       "org": "BranchOut!",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896214",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Lens Of Change",
+      "url": "https://unstop.com/competitions/lens-of-change-iit-dehi-1896214",
+      "date": "2027-02-05T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "IIT Dehi",
       "tags": [
         "web"
       ],
