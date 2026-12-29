@@ -1,64 +1,15 @@
 {
-  "updated": "2026-12-28T15:46:08.547Z",
+  "updated": "2026-12-29T01:32:44.888Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (39)",
-    "Unstop": "ok (24)",
+    "Devpost": "ok (36)",
+    "Unstop": "ok (12)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
-    "Opportunity Desk": "ok (1)",
+    "Opportunity Desk": "ok (3)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "devpost-32060",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Silicon Valley Buildathon",
-      "url": "https://silicon-valley-buildathon.devpost.com/",
-      "date": "2026-12-28T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$500",
-      "org": "Silicon Hacks Team",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-28T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32282",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "UrbanForge: Engineering Tomorrow's Cities",
-      "url": "https://urbanforge.devpost.com/",
-      "date": "2026-12-28T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-32228",
       "type": "hackathon",
@@ -73,6 +24,22 @@
       "tags": [
         "ai",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2026-12-29T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Hackspire AI",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -138,22 +105,6 @@
       "online": true,
       "prize": "",
       "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1897756",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Espresso - 100 Day DSA Challenge",
-      "url": "https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756",
-      "date": "2026-12-31T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Vellore Institute of Technology, Chennai Campus",
       "tags": [
         "web"
       ],
@@ -331,6 +282,22 @@
       "rwanda": false
     },
     {
+      "id": "feed-michael-elliott-award-for-excellence-in-african-storytelling-2027-5-000-cash-pri",
+      "type": "competition",
+      "source": "Opportunity Desk",
+      "name": "Michael Elliott Award for Excellence in African Storytelling 2027 ($5,000 cash prize)",
+      "url": "https://opportunitydesk.org/2026/12/28/michael-elliott-award-for-excellence-in-african-storytelling-2027/",
+      "date": "2027-01-08T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "feed-the-paradigm-initiative-pin-20-essay-competition-for-young-africans",
       "type": "competition",
       "source": "Opportunities for Africans",
@@ -347,18 +314,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1893075",
+      "id": "feed-k-12-formative-education-grant-competition-2027-up-to-40-000-in-grants",
       "type": "competition",
-      "source": "Unstop",
-      "name": "City Planning | IIT Bombay",
-      "url": "https://unstop.com/competitions/city-planning-iit-bombay-iit-bombay-1893075",
-      "date": "2027-01-10T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
+      "source": "Opportunity Desk",
+      "name": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
+      "url": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027/",
+      "date": "2027-01-10T21:59:00.000Z",
+      "location": "",
+      "online": false,
       "prize": "",
-      "org": "Indian Institute of Technology (IIT), Bombay",
+      "org": "",
       "tags": [
-        "web"
+        "education"
       ],
       "rwanda": false
     },
@@ -458,9 +425,25 @@
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Youth In AI",
+      "org": "AutoPilotMeeting.in",
       "tags": [
         "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896967",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+      "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Zetheta Algorithms Pvt. Ltd",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -470,6 +453,22 @@
       "source": "Unstop",
       "name": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Zetheta Algorithms Pvt. Ltd",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1897033",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
       "date": "2027-01-13T18:30:00.000Z",
       "location": "Online",
       "online": true,
@@ -515,38 +514,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1896967",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
-      "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
-      "date": "2027-01-13T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Zetheta Algorithms Pvt. Ltd",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1897033",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
-      "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
-      "date": "2027-01-13T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Zetheta Algorithms Pvt. Ltd",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-30764",
       "type": "hackathon",
       "source": "Devpost",
@@ -577,22 +544,6 @@
       "tags": [
         "ai",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1896145",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "RetroBiz Trivia",
-      "url": "https://unstop.com/competitions/retrobiz-trivia-bizmark27-dtu-new-delhi-1896145",
-      "date": "2027-01-15T18:30:55.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Delhi Technological University (DTU), New Delhi",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -660,6 +611,22 @@
       "tags": [
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1899726",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Ignition: online project competition, January 2027",
+      "url": "https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726",
+      "date": "2027-01-20T17:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "ONEWHO",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -830,38 +797,6 @@
       "online": true,
       "prize": "$3,000",
       "org": "BranchOut!",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1896214",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Lens Of Change",
-      "url": "https://unstop.com/competitions/lens-of-change-iit-dehi-1896214",
-      "date": "2027-02-05T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "IIT Dehi",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1893905",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "DevSprint India Hackathon",
-      "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905",
-      "date": "2027-02-05T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "DevHarbour",
       "tags": [
         "web"
       ],
