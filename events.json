@@ -1,31 +1,15 @@
 {
-  "updated": "2026-12-29T14:40:16.825Z",
+  "updated": "2026-12-29T23:11:38.458Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (34)",
-    "Unstop": "ok (21)",
+    "Unstop": "ok (22)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
-    "Opportunity Desk": "ok (1)",
-    "Opportunities for Africans": "ok (1)"
+    "Opportunity Desk": "ok (0)",
+    "Opportunities for Africans": "ok (0)"
   },
   "events": [
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-29T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "unstop-1901536",
       "type": "hackathon",
@@ -264,6 +248,55 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32495",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "BeyondTomorrow Summit",
+      "url": "https://beyondtomorrow-summit.devpost.com/",
+      "date": "2027-01-03T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$1,750",
+      "org": "beyond Tomorrow Summit",
+      "tags": [
+        "health",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1899832",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Coherence 8.0",
+      "url": "https://unstop.com/competitions/coherence-80-iim-kashipur-1899832",
+      "date": "2027-01-04T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Kashipur",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1902420",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Skillinf Open Challenge 2027",
+      "url": "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420",
+      "date": "2027-01-04T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Skillinf",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32430",
       "type": "hackathon",
       "source": "Devpost",
@@ -298,38 +331,6 @@
       "rwanda": false
     },
     {
-      "id": "feed-the-paradigm-initiative-pin-20-essay-competition-for-young-africans",
-      "type": "competition",
-      "source": "Opportunities for Africans",
-      "name": "The Paradigm Initiative PIN@20 Essay Competition for young Africans.",
-      "url": "https://www.opportunitiesforafricans.com/the-paradigm-initiative-pin20-essay-competition-for-young-africans/",
-      "date": "2027-01-08T21:59:00.000Z",
-      "location": "",
-      "online": false,
-      "prize": "",
-      "org": "",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "feed-k-12-formative-education-grant-competition-2027-up-to-40-000-in-grants",
-      "type": "competition",
-      "source": "Opportunity Desk",
-      "name": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
-      "url": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027/",
-      "date": "2027-01-10T21:59:00.000Z",
-      "location": "",
-      "online": false,
-      "prize": "",
-      "org": "",
-      "tags": [
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32343",
       "type": "hackathon",
       "source": "Devpost",
@@ -348,22 +349,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1901019",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Sudo Code",
-      "url": "https://unstop.com/hackathons/sudo-code-anil-neerukonda-institute-of-technology-and-sciences-1901019",
-      "date": "2027-01-11T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Anil Neerukonda Institute of Technology and Sciences",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1896177",
       "type": "hackathon",
       "source": "Unstop",
@@ -376,6 +361,23 @@
       "org": "Skill Learners",
       "tags": [
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1902796",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Hack Your Campus 2027 | Startup Grind KIIT",
+      "url": "https://unstop.com/competitions/hack-your-campus-2027-startup-grind-kiit-kalinga-institute-of-industrial-technology-kiit-bhubaneswar-1902796",
+      "date": "2027-01-11T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar",
+      "tags": [
+        "web",
+        "fintech"
       ],
       "rwanda": false
     },
@@ -496,52 +498,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1897019",
+      "id": "unstop-1901496",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "HealthTech 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
-      "url": "https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019",
-      "date": "2027-01-13T18:30:00.000Z",
+      "name": "CyberSecurity Innovation Challenge 2.0",
+      "url": "https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496",
+      "date": "2027-01-14T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Zetheta Algorithms Pvt. Ltd",
+      "org": "Pimpri Chinchwad College of Engineering (PCCOE), Pune",
       "tags": [
-        "health",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1897001",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
-      "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
-      "date": "2027-01-13T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Zetheta Algorithms Pvt. Ltd",
-      "tags": [
-        "web",
-        "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1896967",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Invest-Thon 2027 | Hackathon by Zetheta | ₹30,00,000 Worth of Internship Stipends",
-      "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
-      "date": "2027-01-13T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Zetheta Algorithms Pvt. Ltd",
-      "tags": [
-        "web"
+        "security"
       ],
       "rwanda": false
     },
