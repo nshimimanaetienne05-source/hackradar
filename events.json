@@ -1,32 +1,15 @@
 {
-  "updated": "2026-12-29T01:32:44.888Z",
+  "updated": "2026-12-29T14:40:16.825Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (36)",
-    "Unstop": "ok (12)",
+    "Devpost": "ok (34)",
+    "Unstop": "ok (21)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
-    "Opportunity Desk": "ok (3)",
+    "Opportunity Desk": "ok (1)",
     "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "devpost-32228",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "ConstructEd 2026",
-      "url": "https://constructed-2026.devpost.com/",
-      "date": "2026-12-29T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$500",
-      "org": "LeapOn",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-32134",
       "type": "hackathon",
@@ -44,16 +27,32 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1892385",
+      "id": "unstop-1901536",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "CodeQuest",
-      "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
-      "date": "2026-12-30T05:00:51.000Z",
+      "name": "Code Club Online Assessment (SY and TY)",
+      "url": "https://unstop.com/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536",
+      "date": "2026-12-30T14:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Anil Neerukonda Institute of Technology and Sciences",
+      "org": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1899725",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Code Club Online Assessment (FY)",
+      "url": "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
+      "date": "2026-12-30T14:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
       "tags": [
         "web"
       ],
@@ -91,22 +90,6 @@
       "tags": [
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1889920",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Craft N Code Gujarat",
-      "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920",
-      "date": "2026-12-31T18:29:17.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -191,6 +174,39 @@
       "prize": "",
       "org": "Binnovative",
       "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1901539",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Prompt to Prototype Hackathon",
+      "url": "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539",
+      "date": "2027-01-03T18:29:20.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Product Space",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1901533",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Build with AI Hackahton",
+      "url": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533",
+      "date": "2027-01-03T18:29:43.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Product Space",
+      "tags": [
+        "ai",
         "web"
       ],
       "rwanda": false
@@ -282,22 +298,6 @@
       "rwanda": false
     },
     {
-      "id": "feed-michael-elliott-award-for-excellence-in-african-storytelling-2027-5-000-cash-pri",
-      "type": "competition",
-      "source": "Opportunity Desk",
-      "name": "Michael Elliott Award for Excellence in African Storytelling 2027 ($5,000 cash prize)",
-      "url": "https://opportunitydesk.org/2026/12/28/michael-elliott-award-for-excellence-in-african-storytelling-2027/",
-      "date": "2027-01-08T21:59:00.000Z",
-      "location": "",
-      "online": false,
-      "prize": "",
-      "org": "",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "feed-the-paradigm-initiative-pin-20-essay-competition-for-young-africans",
       "type": "competition",
       "source": "Opportunities for Africans",
@@ -348,6 +348,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1901019",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Sudo Code",
+      "url": "https://unstop.com/hackathons/sudo-code-anil-neerukonda-institute-of-technology-and-sciences-1901019",
+      "date": "2027-01-11T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Anil Neerukonda Institute of Technology and Sciences",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1896177",
       "type": "hackathon",
       "source": "Unstop",
@@ -360,6 +376,22 @@
       "org": "Skill Learners",
       "tags": [
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1901421",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Global Investment Challenge",
+      "url": "https://unstop.com/quiz/global-investment-challenge-the-praxis-club-1901421",
+      "date": "2027-01-11T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "The Praxis Club",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -432,26 +464,10 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1896967",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
-      "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
-      "date": "2027-01-13T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Zetheta Algorithms Pvt. Ltd",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1897053",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "name": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053",
       "date": "2027-01-13T18:30:00.000Z",
       "location": "Online",
@@ -467,7 +483,7 @@
       "id": "unstop-1897033",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "name": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
       "date": "2027-01-13T18:30:00.000Z",
       "location": "Online",
@@ -483,7 +499,7 @@
       "id": "unstop-1897019",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "HealthTech 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "name": "HealthTech 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019",
       "date": "2027-01-13T18:30:00.000Z",
       "location": "Online",
@@ -500,7 +516,7 @@
       "id": "unstop-1897001",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "name": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
       "date": "2027-01-13T18:30:00.000Z",
       "location": "Online",
@@ -510,6 +526,22 @@
       "tags": [
         "web",
         "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896967",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Invest-Thon 2027 | Hackathon by Zetheta | ₹30,00,000 Worth of Internship Stipends",
+      "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Zetheta Algorithms Pvt. Ltd",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -566,18 +598,18 @@
       "rwanda": false
     },
     {
-      "id": "feed-hospital-partnerships-alliance-global-innovation-challenge-2027-up-to-1-5-millio",
-      "type": "pitch",
-      "source": "Opportunity Desk",
-      "name": "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
-      "url": "https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/",
-      "date": "2027-01-17T21:59:00.000Z",
-      "location": "",
-      "online": false,
+      "id": "unstop-1893727",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "The FDE Challenge 2027: AI Case Contest",
+      "url": "https://unstop.com/competitions/the-fde-challenge-2027-ai-case-contest-shine-projects-india-1893727",
+      "date": "2027-01-17T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
       "prize": "",
-      "org": "",
+      "org": "Shine Projects India",
       "tags": [
-        "health"
+        "ai"
       ],
       "rwanda": false
     },
