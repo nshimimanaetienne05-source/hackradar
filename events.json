@@ -1,80 +1,15 @@
 {
-  "updated": "2026-12-30T13:47:02.398Z",
+  "updated": "2026-12-30T23:48:00.640Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (34)",
-    "Unstop": "ok (21)",
+    "Unstop": "ok (25)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (0)",
-    "Opportunities for Africans": "ok (0)"
+    "Opportunities for Africans": "ok (1)"
   },
   "events": [
-    {
-      "id": "unstop-1899725",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Code Club Online Assessment (FY)",
-      "url": "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
-      "date": "2026-12-30T14:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1901536",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Code Club Online Assessment (SY and TY)",
-      "url": "https://unstop.com/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536",
-      "date": "2026-12-30T14:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-30359",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "CrackleHacks",
-      "url": "https://cracklehacks.devpost.com/",
-      "date": "2026-12-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$335",
-      "org": "Hyperlattice",
-      "tags": [
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-32231",
       "type": "hackathon",
@@ -90,6 +25,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2026-12-31T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Hackspire AI",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -211,6 +162,23 @@
       "rwanda": false
     },
     {
+      "id": "devpost-30359",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "CrackleHacks",
+      "url": "https://cracklehacks.devpost.com/",
+      "date": "2027-01-03T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$335",
+      "org": "Hyperlattice",
+      "tags": [
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32470",
       "type": "hackathon",
       "source": "Devpost",
@@ -259,6 +227,22 @@
         "blockchain",
         "education",
         "security"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1882664",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "AndroForge '27",
+      "url": "https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664",
+      "date": "2027-01-04T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Andropedia Community - SRMIST.RMP",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -313,6 +297,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1893409",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Impetus - Risk Analysis Competition",
+      "url": "https://unstop.com/competitions/impetus-risk-analysis-competition-prameya-2027-iim-amritsar-1893409",
+      "date": "2027-01-10T18:29:03.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Amritsar",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32343",
       "type": "hackathon",
       "source": "Devpost",
@@ -327,6 +327,39 @@
         "ai",
         "fintech",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1893580",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Insight Out - Equity Valuation Challenge",
+      "url": "https://unstop.com/competitions/insight-out-equity-valuation-challenge-prameya-2027-iim-amritsar-1893580",
+      "date": "2027-01-11T18:29:59.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Amritsar",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1902873",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Grand Hackathon – Technovation 2027",
+      "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
+      "date": "2027-01-11T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Career Point (CP) University, Kota",
+      "tags": [
+        "health",
+        "web"
       ],
       "rwanda": false
     },
@@ -364,22 +397,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1901421",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Global Investment Challenge",
-      "url": "https://unstop.com/quiz/global-investment-challenge-the-praxis-club-1901421",
-      "date": "2027-01-11T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "The Praxis Club",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32026",
       "type": "hackathon",
       "source": "Devpost",
@@ -394,6 +411,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1904168",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Arthashastra 8.0",
+      "url": "https://unstop.com/competitions/arthashastra-80-agnitraya-120-iim-kashipur-1904168",
+      "date": "2027-01-12T22:20:49.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Kashipur",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -546,6 +579,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1903578",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Campus Nation – National AI & Tech Quiz 2027",
+      "url": "https://unstop.com/quiz/campus-nation-national-ai-tech-quiz-2027-ies-college-of-technology-iesct-bhopal-1903578",
+      "date": "2027-01-14T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "IES College of Technology (IESCT), Bhopal",
+      "tags": [
+        "ai"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-30764",
       "type": "hackathon",
       "source": "Devpost",
@@ -580,6 +629,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1903930",
+      "type": "pitch",
+      "source": "Unstop",
+      "name": "AWT Pitch & Build 2027: Free Online Startup Pitch Competition",
+      "url": "https://unstop.com/competitions/awt-pitch-build-2027-free-online-startup-pitch-competition-angadi-world-technologies-private-limited-1903930",
+      "date": "2027-01-15T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Angadi World Technologies Private Limited",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-30740",
       "type": "hackathon",
       "source": "Devpost",
@@ -594,22 +659,6 @@
         "ai",
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1893727",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The FDE Challenge 2027: AI Case Contest",
-      "url": "https://unstop.com/competitions/the-fde-challenge-2027-ai-case-contest-shine-projects-india-1893727",
-      "date": "2027-01-17T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Shine Projects India",
-      "tags": [
-        "ai"
       ],
       "rwanda": false
     },
@@ -779,6 +828,38 @@
       "org": "Indian Institute of Information Technology (IIIT), Bhopal",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1854510",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "AI Builder Readiness Quiz: Principles of AI Before Building an AI Product",
+      "url": "https://unstop.com/quiz/ai-builder-readiness-quiz-principles-of-ai-before-building-an-ai-product-noobsync-innovations-1854510",
+      "date": "2027-01-30T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "NoobSync Innovations",
+      "tags": [
+        "ai"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "feed-the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists",
+      "type": "competition",
+      "source": "Opportunities for Africans",
+      "name": "The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists",
+      "url": "https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists/",
+      "date": "2027-01-31T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
+        "fintech"
       ],
       "rwanda": false
     },
