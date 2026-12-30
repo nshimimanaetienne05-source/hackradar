@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T05:19:55.877Z",
+  "updated": "2026-12-30T13:47:02.398Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (35)",
-    "Unstop": "ok (23)",
+    "Devpost": "ok (34)",
+    "Unstop": "ok (21)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (0)",
@@ -11,11 +11,11 @@
   },
   "events": [
     {
-      "id": "unstop-1901536",
+      "id": "unstop-1899725",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Code Club Online Assessment (SY and TY)",
-      "url": "https://unstop.com/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536",
+      "name": "Code Club Online Assessment (FY)",
+      "url": "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
       "date": "2026-12-30T14:30:00.000Z",
       "location": "Online",
       "online": true,
@@ -27,11 +27,11 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1899725",
+      "id": "unstop-1901536",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Code Club Online Assessment (FY)",
-      "url": "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
+      "name": "Code Club Online Assessment (SY and TY)",
+      "url": "https://unstop.com/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536",
       "date": "2026-12-30T14:30:00.000Z",
       "location": "Online",
       "online": true,
@@ -55,24 +55,6 @@
       "org": "Hackspire AI",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32335",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "NeuroQuest - Exploring the Science of the Mind",
-      "url": "https://neuro-quest.devpost.com/",
-      "date": "2026-12-30T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "GlobalInnovationLeague",
-      "tags": [
-        "health",
-        "ai",
-        "education"
       ],
       "rwanda": false
     },
@@ -102,7 +84,7 @@
       "date": "2026-12-31T23:59:00.000Z",
       "location": "Online",
       "online": true,
-      "prize": "$15,000",
+      "prize": "$14,375",
       "org": "Zyrelyx",
       "tags": [
         "ai",
@@ -277,22 +259,6 @@
         "blockchain",
         "education",
         "security"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1899832",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Coherence 8.0",
-      "url": "https://unstop.com/competitions/coherence-80-iim-kashipur-1899832",
-      "date": "2027-01-04T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Kashipur",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -526,6 +492,39 @@
       "org": "Zetheta Algorithms Pvt. Ltd",
       "tags": [
         "health",
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1897001",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
+      "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Zetheta Algorithms Pvt. Ltd",
+      "tags": [
+        "web",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1896967",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Invest-Thon 2027 | Hackathon by Zetheta | ₹30,00,000 Worth of Internship Stipends",
+      "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Zetheta Algorithms Pvt. Ltd",
+      "tags": [
         "web"
       ],
       "rwanda": false
