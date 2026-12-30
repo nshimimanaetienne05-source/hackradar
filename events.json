@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29T23:11:38.458Z",
+  "updated": "2026-12-30T05:19:55.877Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (34)",
-    "Unstop": "ok (22)",
+    "Devpost": "ok (35)",
+    "Unstop": "ok (23)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (0)",
@@ -37,6 +37,22 @@
       "online": true,
       "prize": "",
       "org": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2026-12-30T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Hackspire AI",
       "tags": [
         "web"
       ],
@@ -229,6 +245,23 @@
       "rwanda": false
     },
     {
+      "id": "devpost-32495",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "BeyondTomorrow Summit",
+      "url": "https://beyondtomorrow-summit.devpost.com/",
+      "date": "2027-01-03T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$1,750",
+      "org": "beyond Tomorrow Summit",
+      "tags": [
+        "health",
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32483",
       "type": "hackathon",
       "source": "Devpost",
@@ -244,23 +277,6 @@
         "blockchain",
         "education",
         "security"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32495",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "BeyondTomorrow Summit",
-      "url": "https://beyondtomorrow-summit.devpost.com/",
-      "date": "2027-01-03T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$1,750",
-      "org": "beyond Tomorrow Summit",
-      "tags": [
-        "health",
-        "fintech"
       ],
       "rwanda": false
     },
@@ -493,6 +509,23 @@
       "prize": "",
       "org": "Zetheta Algorithms Pvt. Ltd",
       "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1897019",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "HealthTech 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
+      "url": "https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Zetheta Algorithms Pvt. Ltd",
+      "tags": [
+        "health",
         "web"
       ],
       "rwanda": false
