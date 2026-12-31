@@ -1,65 +1,15 @@
 {
-  "updated": "2026-12-31T13:59:14.619Z",
+  "updated": "2026-12-31T23:14:16.332Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (35)",
-    "Unstop": "ok (18)",
+    "Devpost": "ok (32)",
+    "Unstop": "ok (15)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (0)",
-    "Opportunities for Africans": "ok (1)"
+    "Opportunities for Africans": "ok (3)"
   },
   "events": [
-    {
-      "id": "devpost-32231",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Zyrelyx Global AI Hackathon",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "date": "2026-12-31T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$14,375",
-      "org": "Zyrelyx",
-      "tags": [
-        "ai",
-        "web",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32134",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "date": "2026-12-31T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Hackspire AI",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32267",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "Global Open source competition (Elite Coders Winter of Code)",
-      "url": "https://ecwoc.devpost.com/",
-      "date": "2026-12-31T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "elite coders",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-27097",
       "type": "hackathon",
@@ -228,25 +178,6 @@
       "rwanda": false
     },
     {
-      "id": "devpost-32483",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "UEC BuildFest",
-      "url": "https://uec-buildfest.devpost.com/",
-      "date": "2027-01-03T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "not yet",
-      "tags": [
-        "ai",
-        "blockchain",
-        "education",
-        "security"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1903973",
       "type": "hackathon",
       "source": "Unstop",
@@ -325,6 +256,23 @@
         "health",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1902873",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Grand Hackathon – Technovation 2027",
+      "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
+      "date": "2027-01-07T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Career Point (CP) University, Kota",
+      "tags": [
+        "health",
+        "web"
       ],
       "rwanda": false
     },
@@ -412,40 +360,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1907993",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "MindMatrix - AI or not Quiz",
-      "url": "https://unstop.com/quiz/mindmatrix-ai-or-not-quiz-texlence-2027-techno-product-management-festival-xavier-school-of-management-xlri-1907993",
-      "date": "2027-01-11T05:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Xavier School of Management (XLRI)",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1902873",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Grand Hackathon – Technovation 2027",
-      "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
-      "date": "2027-01-11T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Career Point (CP) University, Kota",
-      "tags": [
-        "health",
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-32026",
       "type": "hackathon",
       "source": "Devpost",
@@ -494,38 +408,6 @@
       "org": "NUS Fintech Society",
       "tags": [
         "fintech"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1801661",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "SynapseForge 2026: Autonomous AI & Code Sprint",
-      "url": "https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661",
-      "date": "2027-01-13T10:31:06.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "AutoPilotMeeting.in",
-      "tags": [
-        "ai"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1907706",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "ProDigi 7.0",
-      "url": "https://unstop.com/competitions/prodigi-70-texlence-2027-techno-product-management-festival-xavier-school-of-management-xlri-1907706",
-      "date": "2027-01-13T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Xavier School of Management (XLRI)",
-      "tags": [
-        "education"
       ],
       "rwanda": false
     },
@@ -647,16 +529,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1899726",
+      "id": "unstop-1899652",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Ignition: online project competition, January 2027",
-      "url": "https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726",
-      "date": "2027-01-20T17:30:00.000Z",
+      "name": "Build for Viksit Bharat",
+      "url": "https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652",
+      "date": "2027-01-19T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "ONEWHO",
+      "org": "Knownshare",
       "tags": [
         "web"
       ],
@@ -677,6 +559,25 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32483",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "UEC BuildFest",
+      "url": "https://uec-buildfest.devpost.com/",
+      "date": "2027-01-20T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "not yet",
+      "tags": [
+        "ai",
+        "blockchain",
+        "education",
+        "security"
       ],
       "rwanda": false
     },
@@ -751,22 +652,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1898100",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "HACKAXIOS 2K27",
-      "url": "https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100",
-      "date": "2027-01-30T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Information Technology (IIIT), Bhopal",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "feed-the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists",
       "type": "competition",
       "source": "Opportunities for Africans",
@@ -835,6 +720,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1905771",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "AdaptBuildX",
+      "url": "https://unstop.com/hackathons/adaptbuildx-campus-code-1905771",
+      "date": "2027-02-04T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Campus Code",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1906973",
       "type": "competition",
       "source": "Unstop",
@@ -847,6 +748,22 @@
       "org": "GradRight Inc.",
       "tags": [
         "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "feed-africatech-prize-2027-for-african-startups-to-pitch-at-vivatech-in-paris-france-",
+      "type": "pitch",
+      "source": "Opportunities for Africans",
+      "name": "AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France (€1,500 travel support plus accommodation during VivaTech 2027)",
+      "url": "https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech/",
+      "date": "2027-02-10T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
+        "fintech"
       ],
       "rwanda": false
     },
@@ -880,6 +797,22 @@
       "org": "Teens in AI",
       "tags": [
         "ai",
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "feed-unido-ilo-african-skills-hubs-competition-2027-pan-african-initiative-for-innova",
+      "type": "competition",
+      "source": "Opportunities for Africans",
+      "name": "UNIDO-ILO African Skills Hubs Competition 2027 Pan-African Initiative for Innovative Skills Development Hubs (US$10,000 in Funding)",
+      "url": "https://www.opportunitiesforafricans.com/unido-ilo-african-skills-hubs-competition-2027/",
+      "date": "2027-02-28T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
         "web"
       ],
       "rwanda": false
