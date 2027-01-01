@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T05:44:05.120Z",
+  "updated": "2027-01-01T14:38:16.649Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (34)",
-    "Unstop": "ok (24)",
+    "Devpost": "ok (35)",
+    "Unstop": "ok (20)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
-    "Opportunity Desk": "ok (0)",
+    "Opportunity Desk": "ok (3)",
     "Opportunities for Africans": "ok (3)"
   },
   "events": [
@@ -38,23 +38,6 @@
       "prize": "",
       "org": "Hackspire AI",
       "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1901533",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Build with AI Hackahton",
-      "url": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533",
-      "date": "2027-01-03T18:29:43.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Product Space",
-      "tags": [
-        "ai",
         "web"
       ],
       "rwanda": false
@@ -127,22 +110,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1903973",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Bharat Edge Builders 2027",
-      "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973",
-      "date": "2027-01-04T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "IITI Drishti CPS Foundation (IIT Indore)",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1882664",
       "type": "hackathon",
       "source": "Unstop",
@@ -153,38 +120,6 @@
       "online": true,
       "prize": "",
       "org": "Andropedia Community - SRMIST.RMP",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1902420",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Skillinf Open Challenge 2027",
-      "url": "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420",
-      "date": "2027-01-04T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Skillinf",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1899795",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Artha Quiz 2027",
-      "url": "https://unstop.com/quiz/artha-quiz-2027--1899795",
-      "date": "2027-01-04T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Indian Institute of Management (IIM), Visakhapatnam",
       "tags": [
         "web"
       ],
@@ -259,22 +194,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1907635",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "TERRA NOVA Powered By Starscapes",
-      "url": "https://unstop.com/competitions/terra-nova-powered-by-starscapes-manipal-university-mu-jaipur-1907635",
-      "date": "2027-01-08T19:00:08.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Manipal University (MU), Jaipur",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1907549",
       "type": "hackathon",
       "source": "Unstop",
@@ -285,22 +204,6 @@
       "online": true,
       "prize": "",
       "org": "BuilderUnionLabs",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1877981",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Trumble",
-      "url": "https://unstop.com/competitions/trumble-parsec-70-iit-dharwad-1877981",
-      "date": "2027-01-10T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "IIT Dharwad",
       "tags": [
         "web"
       ],
@@ -394,34 +297,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1906766",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The Sciene of Art - Battle of the Blueprint",
-      "url": "https://unstop.com/competitions/the-sciene-of-art-battle-of-the-blueprint-rak-ceramics-india-1906766",
-      "date": "2027-01-13T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "RAK Ceramics India",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1901496",
+      "id": "unstop-1909340",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "CyberSecurity Innovation Challenge 2.0",
-      "url": "https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496",
+      "name": "National Space Hackathon 2027",
+      "url": "https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340",
       "date": "2027-01-14T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Pimpri Chinchwad College of Engineering (PCCOE), Pune",
+      "org": "Indian Institute of Technology (IIT), Delhi",
       "tags": [
-        "security"
+        "web"
       ],
       "rwanda": false
     },
@@ -497,6 +384,38 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1908917",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Job Readiness Challenge 2027: 15 questions and your CV",
+      "url": "https://unstop.com/quiz/job-readiness-challenge-2027-15-questions-and-your-cv-stuket-1908917",
+      "date": "2027-01-17T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Stuket",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1908950",
+      "type": "pitch",
+      "source": "Unstop",
+      "name": "Growth Challenge 2027: market a real startup, alone or as a team",
+      "url": "https://unstop.com/competitions/stuket-growth-challenge-2027-a-live-marketing-project-for-student-teams-stuketin-1908950",
+      "date": "2027-01-17T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Stuket",
+      "tags": [
+        "fintech"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32103",
       "type": "hackathon",
       "source": "Devpost",
@@ -507,6 +426,22 @@
       "online": true,
       "prize": "",
       "org": "Syntax Hacks Team",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1909377",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "DAWN 2027",
+      "url": "https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377",
+      "date": "2027-01-18T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "STAMPERS",
       "tags": [
         "web"
       ],
@@ -526,22 +461,6 @@
       "tags": [
         "web",
         "education"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1899652",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Build for Viksit Bharat",
-      "url": "https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652",
-      "date": "2027-01-19T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Knownshare",
-      "tags": [
-        "web"
       ],
       "rwanda": false
     },
@@ -597,6 +516,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1908983",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "AI and Jobs Quiz 2027: 15 questions in 7 minutes",
+      "url": "https://unstop.com/quiz/ai-and-jobs-quiz-2027-15-questions-in-7-minutes-stuket-1908983",
+      "date": "2027-01-24T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Stuket",
+      "tags": [
+        "ai"
       ],
       "rwanda": false
     },
@@ -669,6 +604,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1908346",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Call for Articles - TJEF Volume 12, Issue 1",
+      "url": "https://unstop.com/competitions/call-for-articles-tjef-volume-12-issue-1-t-a-pai-management-institute-tapmi-manipal-1908346",
+      "date": "2027-01-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "T. A. Pai Management Institute (TAPMI), Manipal",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1861185",
       "type": "competition",
       "source": "Unstop",
@@ -706,38 +657,6 @@
       "source": "Unstop",
       "name": "Bulls and Bears",
       "url": "https://unstop.com/competitions/bulls-and-bears-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861175",
-      "date": "2027-01-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
-      "tags": [
-        "climate"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1861071",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Meme Mania",
-      "url": "https://unstop.com/competitions/meme-mania-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861071",
-      "date": "2027-01-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
-      "tags": [
-        "climate"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1860970",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "EcoBiz - A Sustainable Idea",
-      "url": "https://unstop.com/competitions/ecobiz-a-sustainable-idea-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderaba-1860970",
       "date": "2027-01-31T18:29:00.000Z",
       "location": "Online",
       "online": true,
@@ -822,7 +741,7 @@
       "source": "Unstop",
       "name": "AdaptBuildX",
       "url": "https://unstop.com/hackathons/adaptbuildx-campus-code-1905771",
-      "date": "2027-02-04T18:29:00.000Z",
+      "date": "2027-02-04T18:29:19.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
@@ -833,18 +752,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1906973",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "GradRight English Proficiency Challenge",
-      "url": "https://unstop.com/competitions/gradright-english-proficiency-challenge-gradright-inc-1906973",
-      "date": "2027-02-04T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
+      "id": "feed-africatech-prize-2027-for-african-startups",
+      "type": "pitch",
+      "source": "Opportunity Desk",
+      "name": "AfricaTech Prize 2027 for African Startups",
+      "url": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
+      "date": "2027-02-10T21:59:00.000Z",
+      "location": "",
+      "online": false,
       "prize": "",
-      "org": "GradRight Inc.",
+      "org": "",
       "tags": [
-        "web"
+        "fintech"
       ],
       "rwanda": false
     },
@@ -882,6 +801,22 @@
       "rwanda": false
     },
     {
+      "id": "feed-seeding-the-future-global-food-system-challenge-2027-250-000-prize",
+      "type": "competition",
+      "source": "Opportunity Desk",
+      "name": "Seeding The Future Global Food System Challenge 2027 ($250,000 prize)",
+      "url": "https://opportunitydesk.org/2027/01/01/seeding-the-future-global-food-system-challenge-2027/",
+      "date": "2027-02-15T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-31905",
       "type": "hackathon",
       "source": "Devpost",
@@ -911,6 +846,22 @@
       "org": "MES Institute of Management & Career Courses (IMCC), Pune",
       "tags": [
         "health"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "feed-african-skills-hubs-competition-2027-10-000-award",
+      "type": "competition",
+      "source": "Opportunity Desk",
+      "name": "African Skills Hubs Competition 2027 ($10,000 award)",
+      "url": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
+      "date": "2027-02-28T21:59:00.000Z",
+      "location": "",
+      "online": false,
+      "prize": "",
+      "org": "",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -961,6 +912,22 @@
         "ai",
         "web",
         "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32506",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Marina Winter STEM Challenge 2027",
+      "url": "https://marina-stem-winter-2027.devpost.com/",
+      "date": "2027-03-20T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$25",
+      "org": "Hack Club Marina Chapter",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
