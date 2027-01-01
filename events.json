@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:38:16.649Z",
+  "updated": "2027-01-01T23:19:41.278Z",
   "sources": {
     "HackRadar": "ok (0)",
     "Devpost": "ok (35)",
@@ -106,6 +106,22 @@
       "org": "GlobalInnovationLeague",
       "tags": [
         "fintech"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1903973",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Bharat Edge Builders 2027",
+      "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973",
+      "date": "2027-01-04T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "IITI Drishti CPS Foundation (IIT Indore)",
+      "tags": [
+        "web"
       ],
       "rwanda": false
     },
@@ -830,22 +846,6 @@
       "tags": [
         "ai",
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1906321",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Navonmesh 27",
-      "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
-      "date": "2027-02-26T18:30:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "MES Institute of Management & Career Courses (IMCC), Pune",
-      "tags": [
-        "health"
       ],
       "rwanda": false
     },
