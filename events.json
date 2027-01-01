@@ -1,66 +1,15 @@
 {
-  "updated": "2026-12-31T23:14:16.332Z",
+  "updated": "2027-01-01T05:44:05.120Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (32)",
-    "Unstop": "ok (15)",
+    "Devpost": "ok (34)",
+    "Unstop": "ok (24)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (0)",
     "Opportunities for Africans": "ok (3)"
   },
   "events": [
-    {
-      "id": "devpost-27097",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "evensonarisnord",
-      "url": "https://evensonarisnord.devpost.com/",
-      "date": "2026-12-31T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$150",
-      "org": "HoustonHacks2026",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-31734",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-      "url": "https://305codefestdec2026.devpost.com/",
-      "date": "2026-12-31T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "COLORSTACKatFIU",
-      "tags": [
-        "web",
-        "education",
-        "security"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "devpost-32350",
-      "type": "hackathon",
-      "source": "Devpost",
-      "name": "CSAI RESEARCH | WINTER 26",
-      "url": "https://csai-research-winter-26.devpost.com/",
-      "date": "2026-12-31T23:59:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "$1,000",
-      "org": "Cal Poly San Luis Obispo",
-      "tags": [
-        "ai",
-        "education"
-      ],
-      "rwanda": false
-    },
     {
       "id": "devpost-31108",
       "type": "hackathon",
@@ -78,16 +27,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1901539",
+      "id": "devpost-32134",
       "type": "hackathon",
-      "source": "Unstop",
-      "name": "Prompt to Prototype Hackathon",
-      "url": "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539",
-      "date": "2027-01-03T18:29:20.000Z",
+      "source": "Devpost",
+      "name": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "date": "2027-01-02T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Product Space",
+      "org": "Hackspire AI",
       "tags": [
         "web"
       ],
@@ -226,6 +175,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1899795",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Artha Quiz 2027",
+      "url": "https://unstop.com/quiz/artha-quiz-2027--1899795",
+      "date": "2027-01-04T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Indian Institute of Management (IIM), Visakhapatnam",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "devpost-32430",
       "type": "hackathon",
       "source": "Devpost",
@@ -277,16 +242,16 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1907788",
+      "id": "devpost-32237",
       "type": "hackathon",
-      "source": "Unstop",
-      "name": "kAIzen - A GenAI Product Hackathon",
-      "url": "https://unstop.com/competitions/kaizen-a-genai-product-hackathon-texlence-2027-techno-product-management-festival-xavier-school-of-manageme-1907788",
-      "date": "2027-01-08T05:30:00.000Z",
+      "source": "Devpost",
+      "name": "New years goal hackothon",
+      "url": "https://thanksgiving-code.devpost.com/",
+      "date": "2027-01-07T23:59:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Xavier School of Management (XLRI)",
+      "org": "shrimat koti",
       "tags": [
         "web",
         "education"
@@ -412,6 +377,23 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1908207",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+      "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Mockagent",
+      "tags": [
+        "ai",
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1906766",
       "type": "competition",
       "source": "Unstop",
@@ -489,6 +471,25 @@
       "prize": "",
       "org": "nill",
       "tags": [
+        "ai",
+        "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32031",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "Steel City Codes Healthcare Hackathon",
+      "url": "https://scc-healthcare-hackathon.devpost.com/",
+      "date": "2027-01-15T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$680",
+      "org": "Steel City Codes",
+      "tags": [
+        "health",
         "ai",
         "web",
         "education"
@@ -652,6 +653,102 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1907017",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "QuillCTF January 2027",
+      "url": "https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017",
+      "date": "2027-01-28T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "QuillAudits",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1861185",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "The Big Brand Theory",
+      "url": "https://unstop.com/competitions/the-big-brand-theory-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861185",
+      "date": "2027-01-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
+      "tags": [
+        "climate"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1861348",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Quiz Quest",
+      "url": "https://unstop.com/quiz/quiz-quest-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861348",
+      "date": "2027-01-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
+      "tags": [
+        "climate"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1861175",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Bulls and Bears",
+      "url": "https://unstop.com/competitions/bulls-and-bears-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861175",
+      "date": "2027-01-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
+      "tags": [
+        "climate"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1861071",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Meme Mania",
+      "url": "https://unstop.com/competitions/meme-mania-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861071",
+      "date": "2027-01-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
+      "tags": [
+        "climate"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1860970",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "EcoBiz - A Sustainable Idea",
+      "url": "https://unstop.com/competitions/ecobiz-a-sustainable-idea-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderaba-1860970",
+      "date": "2027-01-31T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
+      "tags": [
+        "climate"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "feed-the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists",
       "type": "competition",
       "source": "Opportunities for Africans",
@@ -802,6 +899,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1906321",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "Navonmesh 27",
+      "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
+      "date": "2027-02-26T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "MES Institute of Management & Career Courses (IMCC), Pune",
+      "tags": [
+        "health"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "feed-unido-ilo-african-skills-hubs-competition-2027-pan-african-initiative-for-innova",
       "type": "competition",
       "source": "Opportunities for Africans",
@@ -812,6 +925,22 @@
       "online": false,
       "prize": "",
       "org": "",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-32209",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "JanHacks™ 2027",
+      "url": "https://janhacks-2027.devpost.com/",
+      "date": "2027-03-01T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "JanHacks",
       "tags": [
         "web"
       ],
@@ -831,6 +960,23 @@
       "tags": [
         "ai",
         "web",
+        "education"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "devpost-31134",
+      "type": "hackathon",
+      "source": "Devpost",
+      "name": "MACHINE AGE",
+      "url": "https://machineage.devpost.com/",
+      "date": "2027-03-31T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$10,000",
+      "org": "Paramam",
+      "tags": [
+        "ai",
         "education"
       ],
       "rwanda": false
