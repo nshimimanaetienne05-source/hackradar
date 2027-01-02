@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-02T05:10:18.682Z",
+  "updated": "2027-01-02T13:10:29.540Z",
   "sources": {
     "HackRadar": "ok (0)",
-    "Devpost": "ok (37)",
-    "Unstop": "ok (20)",
+    "Devpost": "ok (38)",
+    "Unstop": "ok (16)",
     "MLH": "ok (24)",
     "Lablab.ai": "failed: No upcoming events found (page layout may have changed) (kept 0 old)",
     "Opportunity Desk": "ok (3)",
@@ -110,22 +110,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1903973",
-      "type": "hackathon",
-      "source": "Unstop",
-      "name": "Bharat Edge Builders 2027",
-      "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973",
-      "date": "2027-01-04T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "IITI Drishti CPS Foundation (IIT Indore)",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "unstop-1882664",
       "type": "hackathon",
       "source": "Unstop",
@@ -176,18 +160,17 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1902873",
-      "type": "hackathon",
+      "id": "unstop-1909423",
+      "type": "competition",
       "source": "Unstop",
-      "name": "Grand Hackathon – Technovation 2027",
-      "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
-      "date": "2027-01-07T18:30:00.000Z",
+      "name": "Consulting Knights 2027",
+      "url": "https://unstop.com/competitions/consulting-knights-2027-iim-kashipur-1909423",
+      "date": "2027-01-07T18:29:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Career Point (CP) University, Kota",
+      "org": "Indian Institute of Management (IIM), Kashipur",
       "tags": [
-        "health",
         "web"
       ],
       "rwanda": false
@@ -210,17 +193,18 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1907549",
+      "id": "unstop-1910706",
       "type": "hackathon",
       "source": "Unstop",
-      "name": "Vibe Coding Hackathon 2027",
-      "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549",
-      "date": "2027-01-09T18:29:00.000Z",
+      "name": "PROMPT TO PRODUCT 2K27 – AI-Assisted Software Development Challenge",
+      "url": "https://unstop.com/hackathons/prompt-to-product-2k27-ai-assisted-software-development-challenge-jadavpur-university-kolkata-1910706",
+      "date": "2027-01-09T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "BuilderUnionLabs",
+      "org": "Jadavpur University (JU), Kolkata",
       "tags": [
+        "ai",
         "web"
       ],
       "rwanda": false
@@ -296,6 +280,22 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1911304",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "BIRTS INNOVATE 2027",
+      "url": "https://unstop.com/hackathons/birts-innovate-2027-bansal-institute-of-research-technology-science-1911304",
+      "date": "2027-01-13T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Bansal Institute of Research, Technology & Science",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1908207",
       "type": "hackathon",
       "source": "Unstop",
@@ -323,6 +323,22 @@
       "online": true,
       "prize": "",
       "org": "Indian Institute of Technology (IIT), Delhi",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1909863",
+      "type": "competition",
+      "source": "Unstop",
+      "name": "Code Quest 2027",
+      "url": "https://unstop.com/quiz/code-quest-2027-vsb-college-of-engineering-technical-campus-coimbatore-1909863",
+      "date": "2027-01-14T18:30:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "VSB College of Engineering & Technical Campus, Coimbatore",
       "tags": [
         "web"
       ],
@@ -412,22 +428,6 @@
       "org": "Stuket",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1908950",
-      "type": "pitch",
-      "source": "Unstop",
-      "name": "Growth Challenge 2027: market a real startup, alone or as a team",
-      "url": "https://unstop.com/competitions/stuket-growth-challenge-2027-a-live-marketing-project-for-student-teams-stuketin-1908950",
-      "date": "2027-01-17T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Stuket",
-      "tags": [
-        "fintech"
       ],
       "rwanda": false
     },
@@ -536,22 +536,6 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1908983",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "AI and Jobs Quiz 2027: 15 questions in 7 minutes",
-      "url": "https://unstop.com/quiz/ai-and-jobs-quiz-2027-15-questions-in-7-minutes-stuket-1908983",
-      "date": "2027-01-24T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "Stuket",
-      "tags": [
-        "ai"
-      ],
-      "rwanda": false
-    },
-    {
       "id": "devpost-31893",
       "type": "hackathon",
       "source": "Devpost",
@@ -604,6 +588,23 @@
       "rwanda": false
     },
     {
+      "id": "unstop-1909602",
+      "type": "hackathon",
+      "source": "Unstop",
+      "name": "AgentSprint India 2027: AI Agent Hackathon",
+      "url": "https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hackathon-studio-hexraei-1909602",
+      "date": "2027-01-28T18:29:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "",
+      "org": "Studio Hexraei",
+      "tags": [
+        "ai",
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
       "id": "unstop-1907017",
       "type": "hackathon",
       "source": "Unstop",
@@ -616,70 +617,6 @@
       "org": "QuillAudits",
       "tags": [
         "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1908346",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Call for Articles - TJEF Volume 12, Issue 1",
-      "url": "https://unstop.com/competitions/call-for-articles-tjef-volume-12-issue-1-t-a-pai-management-institute-tapmi-manipal-1908346",
-      "date": "2027-01-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "T. A. Pai Management Institute (TAPMI), Manipal",
-      "tags": [
-        "web"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1861185",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "The Big Brand Theory",
-      "url": "https://unstop.com/competitions/the-big-brand-theory-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861185",
-      "date": "2027-01-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
-      "tags": [
-        "climate"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1861348",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Quiz Quest",
-      "url": "https://unstop.com/quiz/quiz-quest-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861348",
-      "date": "2027-01-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
-      "tags": [
-        "climate"
-      ],
-      "rwanda": false
-    },
-    {
-      "id": "unstop-1861175",
-      "type": "competition",
-      "source": "Unstop",
-      "name": "Bulls and Bears",
-      "url": "https://unstop.com/competitions/bulls-and-bears-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861175",
-      "date": "2027-01-31T18:29:00.000Z",
-      "location": "Online",
-      "online": true,
-      "prize": "",
-      "org": "National Institute of Agricultural Extension Management (MANAGE), Hyderabad",
-      "tags": [
-        "climate"
       ],
       "rwanda": false
     },
@@ -752,16 +689,32 @@
       "rwanda": false
     },
     {
-      "id": "unstop-1905771",
+      "id": "devpost-32517",
       "type": "hackathon",
+      "source": "Devpost",
+      "name": "CSC Kickstartathon",
+      "url": "https://csc-kickstartathon.devpost.com/",
+      "date": "2027-02-01T23:59:00.000Z",
+      "location": "Online",
+      "online": true,
+      "prize": "$350",
+      "org": "The Webb Schools CSC",
+      "tags": [
+        "web"
+      ],
+      "rwanda": false
+    },
+    {
+      "id": "unstop-1909750",
+      "type": "competition",
       "source": "Unstop",
-      "name": "AdaptBuildX",
-      "url": "https://unstop.com/hackathons/adaptbuildx-campus-code-1905771",
-      "date": "2027-02-04T18:29:19.000Z",
+      "name": "Kahani Apno Ki – Every Life Has a Story Worth Telling",
+      "url": "https://unstop.com/competitions/kahani-apno-ki-every-life-has-a-story-worth-telling-devadiya-foundation-1909750",
+      "date": "2027-02-05T18:30:00.000Z",
       "location": "Online",
       "online": true,
       "prize": "",
-      "org": "Campus Code",
+      "org": "Devadiya Foundation",
       "tags": [
         "web"
       ],
